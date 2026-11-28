@@ -1,6 +1,231 @@
 {
-  "updated_at": "2026-11-29T00:19:34+08:00",
+  "updated_at": "2026-11-29T06:12:59+08:00",
   "items": [
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+      "summary": "The quake was centered 3 miles (5 kilometers) southwest of Manhattan Beach, a tony coastal city southwest of downtown Los Angeles.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/california-magnitude-5-earthquake.html",
+      "published_at": "2026-11-29T06:06:55+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Cair-Minnesota mourns death of Somali American Uber driver after brutal attack",
+      "summary": "Mohamed Yusuf passes away from injuries sustained during attack that family says ‘appears to be a hate crime’ The Minnesota chapter of the Council on American-Islamic Relations (Cair-Minnesota), the country’s largest",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
+      "published_at": "2026-11-29T05:47:15+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "法国多地数万人上街 呼吁制止针对女性的暴力",
+      "summary": "法国数万人周六(11月28日）在巴黎、里昂、马赛等地举行游行，反对针对女性的暴力。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261128-%E6%B3%95%E5%9B%BD%E5%A4%9A%E5%9C%B0%E6%95%B0%E4%B8%87%E4%BA%BA%E4%B8%8A%E8%A1%97-%E5%91%BC%E5%90%81%E5%88%B6%E6%AD%A2%E9%92%88%E5%AF%B9%E5%A5%B3%E6%80%A7%E7%9A%84%E6%9A%B4%E5%8A%9B",
+      "published_at": "2026-11-29T05:43:54+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
+      "summary": "The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
+      "published_at": "2026-11-29T05:38:23+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "法英等八国敦促巴勒斯坦明年第一季度举行总统和立法选举",
+      "summary": "法国、英国等八国周六（11月28日）发表联合声明，敦促巴勒斯坦民族权力机构于“2027年第一季度”举行总统和立法选举，指出“重振巴勒斯坦民主与维护两国方案密不可分”。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261128-%E6%B3%95%E8%8B%B1%E7%AD%89%E5%85%AB%E5%9B%BD%E6%95%A6%E4%BF%83%E5%B7%B4%E5%8B%92%E6%96%AF%E5%9D%A6%E6%98%8E%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%BA%A6%E4%B8%BE%E8%A1%8C%E6%80%BB%E7%BB%9F%E5%92%8C%E7%AB%8B%E6%B3%95%E9%80%89%E4%B8%BE",
+      "published_at": "2026-11-29T05:33:21+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Hong Kong’s dim sum bond boom reflects China’s growing yuan ambitions",
+      "summary": "Hong Kong’s bond market has reached a milestone that marks a significant shift.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375896/hong-kongs-dim-sum-bond-boom-reflects-chinas-growing-yuan-ambitions",
+      "published_at": "2026-11-29T05:30:07+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "published_at": "2026-11-29T05:25:53+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "台湾地方选举：民进党赢得10县市 国民党守住台北",
+      "summary": "台湾九合一地方选举周日（11月29日）凌晨完成开票。执政的民进党拿下10个县市，席次较四年前翻倍，并夺回台湾人口第二多的城市台中。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E9%80%89%E4%B8%BE-%E6%B0%91%E8%BF%9B%E5%85%9A%E8%B5%A2%E5%BE%9710%E5%8E%BF%E5%B8%82-%E5%9B%BD%E6%B0%91%E5%85%9A%E5%AE%88%E4%BD%8F%E5%8F%B0%E5%8C%97",
+      "published_at": "2026-11-29T05:25:14+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-29T05:24:22+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "基辅无惧开辟新战线 欧洲国家举棋不定",
+      "summary": "乌克兰近日在波罗的海和地中海袭击了俄罗斯船只，甚至将行动范围扩大到了利比亚的班加西港。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9F%BA%E8%BE%85%E6%97%A0%E6%83%A7%E5%BC%80%E8%BE%9F%E6%96%B0%E6%88%98%E7%BA%BF-%E6%AC%A7%E6%B4%B2%E5%9B%BD%E5%AE%B6%E4%B8%BE%E6%A3%8B%E4%B8%8D%E5%AE%9A",
+      "published_at": "2026-11-29T05:18:49+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Tua Tagovailoa released by Falcons after just three passes thrown for Atlanta",
+      "summary": "Tagovailoa made one appearance for Atlanta this season Oblique injury kept him out of Atlanta’s season opener Quarterback spent his first six NFL seasons with Miami Tua Tagovailoa’s time with the Atlanta Falcons is over",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/atlanta-falcons-release-tua-tagovailoa",
+      "published_at": "2026-11-29T05:11:53+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "德国财团向中国发起原材料争夺战",
+      "summary": "据德国《焦点》周刊报道，中国利用其在原材料出口领域的市场主导地位，对西方工业施加压力。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%BE%B7%E5%9B%BD%E8%B4%A2%E5%9B%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%8F%91%E8%B5%B7%E5%8E%9F%E6%9D%90%E6%96%99%E4%BA%89%E5%A4%BA%E6%88%98",
+      "published_at": "2026-11-29T05:07:48+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
+      "summary": "Dozens of Brazilians were sent to the front lines with little training, and the high salaries they were promised, they say, turned out to be illusory.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
+      "published_at": "2026-11-29T05:06:13+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+      "summary": "The US job market in November likely extended a stretch of solid hiring in the wake of robust economic activity, allowing the Federal Reserve to focus squarely on efforts aimed at squeezing inflation.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+      "published_at": "2026-11-29T05:00:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+      "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+      "published_at": "2026-11-29T04:59:35+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+      "summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+      "published_at": "2026-11-29T04:25:09+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "summary": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+      "published_at": "2026-11-29T04:20:41+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+      "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+      "published_at": "2026-11-29T04:00:47+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+      "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "published_at": "2026-11-29T02:37:22+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
+      "summary": "Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
+      "published_at": "2026-11-29T01:40:16+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+      "published_at": "2026-11-29T01:39:53+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "台灣「九合一」選舉分析：沈伯洋「洋流」為何仍不敵蔣萬安？",
+      "summary": "台灣「九合一」選舉結果大致出爐。國民黨守住台北、新北，但民進黨爆冷奪下台中，並成功跨越「濁水溪」。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/台灣「九合一」選舉分析：沈伯洋「洋流」為何仍不敵蔣萬安？/a-80086919?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-11-29T01:35:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+      "summary": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+      "published_at": "2026-11-29T01:09:41+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+      "summary": "The Supreme Court will hear arguments Wednesday over whether state and local assault weapons bans violate the Second Amendment's right \"to keep and bear arms.\"",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
+      "published_at": "2026-11-29T00:25:40+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Busiest Weekend For Holiday Shopping",
+      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
+      "published_at": "2026-11-29T00:16:58+08:00"
+    },
     {
       "region": "欧洲",
       "category": "科技",
@@ -9,15 +234,6 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-11-29T00:01:09+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-      "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-      "published_at": "2026-11-29T00:00:44+08:00"
     },
     {
       "region": "欧洲",
@@ -38,24 +254,6 @@
       "published_at": "2026-11-28T23:59:39+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "New York City: Macy’s 100th Thanksgiving Day Parade takes place after historic weather delay",
-      "summary": "Heavy rain and strong winds forced organisers to postpone the iconic New York parade for the first time in its history, disrupting preparations for its landmark 100th edition.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/11/28/new-york-city-macys-100th-thanksgiving-day-parade-takes-place-after-historic-weather-delay",
-      "published_at": "2026-11-28T23:48:12+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-      "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-      "published_at": "2026-11-28T23:43:34+08:00"
-    },
-    {
       "region": "中国",
       "category": "政治",
       "title": "高市称将果断强化安保政策，但日本五年防卫费却拟压缩至低于60万亿日元，引发美方与执政联盟不满",
@@ -63,33 +261,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E9%AB%98%E5%B8%82%E7%A7%B0%E5%B0%86%E6%9E%9C%E6%96%AD%E5%BC%BA%E5%8C%96%E5%AE%89%E4%BF%9D%E6%94%BF%E7%AD%96%EF%BC%8C%E4%BD%86%E6%97%A5%E6%9C%AC%E4%BA%94%E5%B9%B4%E9%98%B2%E5%8D%AB%E8%B4%B9%E5%8D%B4%E6%8B%9F%E5%8E%8B%E7%BC%A9%E8%87%B3%E4%B8%8D%E5%88%B060%E4%B8%87%E4%BA%BF%E6%97%A5%E5%85%83%EF%BC%8C%E5%BC%95%E5%8F%91%E7%BE%8E%E6%96%B9%E4%B8%8E%E6%89%A7%E6%94%BF%E8%81%94%E7%9B%9F%E5%9D%87%E8%A1%A8%E4%B8%8D%E6%BB%A1",
       "published_at": "2026-11-28T23:38:04+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-      "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-      "published_at": "2026-11-28T23:29:38+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
-      "summary": "Around 20 people were killed when a Myanmar military air strike hit a wedding venue in a conflict area on Saturday, witnesses said, the second mass casualty incident in the country in three days.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
-      "published_at": "2026-11-28T23:25:22+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
-      "summary": "New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptions The rescheduled Macy’s Thanksgiving Day parade kicked off on Saturday in New York City after severe",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-      "published_at": "2026-11-28T23:20:13+08:00"
     },
     {
       "region": "欧洲",
@@ -102,48 +273,12 @@
     },
     {
       "region": "中国",
-      "category": "社会",
-      "title": "Hong Kong hygiene authorities report staff to police over alleged leave abuse",
-      "summary": "Hong Kong’s hygiene authorities have reported several of its officers to police on suspicion of fraudulently obtaining time off from duty after television footage showed staff grocery shopping and working out at a gym",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376151/hong-kong-hygiene-authorities-report-staff-police-over-alleged-leave-abuse",
-      "published_at": "2026-11-28T22:51:45+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-      "summary": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-      "published_at": "2026-11-28T22:34:57+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-      "summary": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-      "published_at": "2026-11-28T22:28:45+08:00"
-    },
-    {
-      "region": "中国",
       "category": "科技",
       "title": "彭博：在与黄乐有密切关联的中国数据中心内，首次发现英伟达最先进的Blackwell芯片",
       "summary": "彭博社周五（11月27日）披露，在上海一座与黄乐及Megaspeed有关联的数据中心里，发现了由两家中国企业部署了英伟达最先进的Blackwell系列芯片产品，而在没有美国政府许可的情况下，向中国出口这类产品始终属于违法行为。",
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E5%BD%AD%E5%8D%9A-%E5%9C%A8%E4%B8%8E%E9%BB%84%E4%B9%90%E6%9C%89%E5%AF%86%E5%88%87%E5%85%B3%E8%81%94%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%86%85%EF%BC%8C%E9%A6%96%E6%AC%A1%E5%8F%91%E7%8E%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9C%80%E5%85%88%E8%BF%9B%E7%9A%84blackwell%E8%8A%AF%E7%89%87",
       "published_at": "2026-11-28T22:19:06+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
-      "summary": "At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it had downed a near-record number of Ukrainian drones during the night.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376148/ukraine-reports-least-9-killed-russia-shoots-down-over-1200-drones",
-      "published_at": "2026-11-28T22:09:55+08:00"
     },
     {
       "region": "欧洲",
@@ -164,33 +299,6 @@
       "published_at": "2026-11-28T22:00:01+08:00"
     },
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
-      "summary": "The investment bank highlighted picks across the technology universe.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
-      "published_at": "2026-11-28T21:56:15+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-      "summary": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-      "published_at": "2026-11-28T21:46:46+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-      "summary": "The Supreme Court will hear arguments Wednesday over whether state and local assault weapons bans violate the Second Amendment's right \"to keep and bear arms.\"",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
-      "published_at": "2026-11-28T21:38:18+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "经济",
       "title": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
@@ -198,24 +306,6 @@
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
       "published_at": "2026-11-28T21:22:35+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "16 years after Sandy Hook school massacre, US court case targets assault weapons ban",
-      "summary": "In a country of frequent ⁠mass shootings, the December 14, 2012, massacre at Sandy Hook Elementary School in Newtown, Connecticut, has stood out.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376146/16-years-after-sandy-hook-school-massacre-us-court-case-targets-assault-weapons-ban",
-      "published_at": "2026-11-28T21:12:38+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues",
-      "summary": "OpenAI accuses Apple of stealing trade secrets through a former employee, months after Apple has launched a similar lawsuit against the ChatGPT provider.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
-      "published_at": "2026-11-28T21:05:25+08:00"
     },
     {
       "region": "中国",
@@ -227,28 +317,10 @@
       "published_at": "2026-11-28T21:04:00+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
-      "summary": "Exclusive: Hard-right MP claimed photo featuring Joseph Ashong was sign of discrimination against white Britons A newly qualified black barrister who took part in a group photo that went viral after Rupert Lowe cited",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/law/2026/nov/28/black-barrister-tells-of-racist-abuse-after-rupert-lowe-viral-tweet",
-      "published_at": "2026-11-28T21:00:40+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-      "summary": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-      "published_at": "2026-11-28T21:00:02+08:00"
-    },
-    {
       "region": "中国",
       "category": "政治",
       "title": "台灣地方選舉：蔣萬安擊敗「洋流」連任台北市長",
-      "summary": "2026年11月28日，台灣舉行「九合一」選舉，並同步舉行核電公投。這場選舉可能改變台灣政治版圖，並牽動2028年總統大選佈局。",
+      "summary": "2026年11月28日，台灣舉行「九合一」選舉，台北市長選戰最受矚目。晚間近8點，民進黨籍候選人沈伯洋自行宣布敗選，並恭喜國民黨籍的蔣萬安連任。",
       "source": "德国之声",
       "url": "https://www.dw.com/zh/台灣地方選舉：蔣萬安擊敗「洋流」連任台北市長/live-80083720?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2026-11-28T20:57:00+08:00"
@@ -270,24 +342,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E9%80%89%E4%B8%BE-%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%89%BF%E8%AE%A4%E5%9C%A8%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%BF%E9%80%89%E4%B8%BE%E4%B8%AD%E8%B4%A5%E9%80%89",
       "published_at": "2026-11-28T20:17:41+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Christmas market 'absolutely vital' for businesses",
-      "summary": "The Truro market began on 21 November.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T20:09:09+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Poundland closure 'big loss' for former mining town",
-      "summary": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T20:07:08+08:00"
     },
     {
       "region": "中国",
@@ -327,39 +381,12 @@
     },
     {
       "region": "中国",
-      "category": "社会",
-      "title": "从女性主义书店到酷儿影展 在中国谈性别为什么越来越难？",
-      "summary": "近一个月来，中国多名关注性别议题的人士与相关活动接连传出遭到官方施压。 11月上旬，成都一家女性主义书店店主遭警方带往派出所问话。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD/20261128-%E4%BB%8E%E5%A5%B3%E6%80%A7%E4%B8%BB%E4%B9%89%E4%B9%A6%E5%BA%97%E5%88%B0%E9%85%B7%E5%84%BF%E5%BD%B1%E5%B1%95-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%B0%88%E6%80%A7%E5%88%AB%E4%B8%BA%E4%BB%80%E4%B9%88%E8%B6%8A%E6%9D%A5%E8%B6%8A%E9%9A%BE",
-      "published_at": "2026-11-28T19:35:05+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "选举风云：西班牙左右阵营角力，台湾面临外部干预挑战",
-      "summary": "法国媒体周六关注了多个不同领域的新闻，从欧洲的政治局势，到亚洲的选举与信息安全，再到法国国内的经济形势。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261128-%E9%80%89%E4%B8%BE%E9%A3%8E%E4%BA%91-%E8%A5%BF%E7%8F%AD%E7%89%99%E5%B7%A6%E5%8F%B3%E9%98%B5%E8%90%A5%E8%A7%92%E5%8A%9B%EF%BC%8C%E5%8F%B0%E6%B9%BE%E9%9D%A2%E4%B8%B4%E5%A4%96%E9%83%A8%E5%B9%B2%E9%A2%84%E6%8C%91%E6%88%98",
-      "published_at": "2026-11-28T19:34:36+08:00"
-    },
-    {
-      "region": "中国",
       "category": "经济",
       "title": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
       "summary": "India’s government expects the economy to remain robust in the coming months, supported by resilient consumption and a gradual pickup in private investment, even as inflation and geopolitical tensions pose risks to the",
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
       "published_at": "2026-11-28T19:23:11+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "台湾九合一大选陆续开票中 备受瞩目双北市长选战拉锯由蒋万安与李四川领先",
-      "summary": "目前，全台1.8万多处投开票所正陆续开票中。不过，目前已有四位国民党候选人自行宣布当选。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261128-%E5%8F%B0%E6%B9%BE%E4%B9%9D%E5%90%88%E4%B8%80%E5%A4%A7%E9%80%89%E9%99%86%E7%BB%AD%E5%BC%80%E7%A5%A8%E4%B8%AD-%E5%A4%87%E5%8F%97%E7%9E%A9%E7%9B%AE%E5%8F%8C%E5%8C%97%E5%B8%82%E9%95%BF%E9%80%89%E6%88%98%E6%8B%89%E9%94%AF%E7%94%B1%E8%92%8B%E4%B8%87%E5%AE%89%E4%B8%8E%E6%9D%8E%E5%9B%9B%E5%B7%9D%E9%A2%86%E5%85%88",
-      "published_at": "2026-11-28T19:21:31+08:00"
     },
     {
       "region": "美国",
@@ -371,24 +398,6 @@
       "published_at": "2026-11-28T19:06:45+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-      "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected A serious cyber incident that forced ministers to take down online benefits and pension services was “probably",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-      "published_at": "2026-11-28T18:52:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "欧盟议会要求释放澳门民主派人士，中国表示强烈反对",
-      "summary": "中国与欧盟之间再因澳门人权问题出现外交争议。中国驻欧盟使团周五表示，坚决反对欧洲议会通过的一项决议。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261128-%E6%AC%A7%E7%9B%9F%E8%AE%AE%E4%BC%9A%E8%A6%81%E6%B1%82%E9%87%8A%E6%94%BE%E6%BE%B3%E9%97%A8%E6%B0%91%E4%B8%BB%E6%B4%BE%E4%BA%BA%E5%A3%AB%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E5%BC%BA%E7%83%88%E5%8F%8D%E5%AF%B9",
-      "published_at": "2026-11-28T18:01:51+08:00"
-    },
-    {
       "region": "中国",
       "category": "科技",
       "title": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines",
@@ -396,15 +405,6 @@
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
       "published_at": "2026-11-28T17:38:43+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "金正恩又要访华？韩国情报机构称密切关注",
-      "summary": "韩国国家情报院周六表示，正在密切关注朝鲜领导人金正恩可能访华的“各种动向”。韩国KBS援引外交消息人士报道，习近平本月与李在明会晤时曾说金正恩可能访华，韩国总统府称习近平没有提及此事但表示密切关注。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/金正恩又要访华？韩国情报机构称密切关注/a-80083800?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-11-28T17:23:00+08:00"
     }
   ]
 }
