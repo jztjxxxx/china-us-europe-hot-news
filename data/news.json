@@ -1,6 +1,159 @@
 {
-  "updated_at": "2026-11-29T06:12:59+08:00",
+  "updated_at": "2026-11-29T11:54:18+08:00",
   "items": [
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Looking for the Formula to Stop an Apocalypse",
+      "summary": "Mike Winer and his colleagues are trying to build a mathematical safeguard to keep A.I. under human control.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/22/magazine/looking-for-the-formula-to-stop-an-apocalypse.html",
+      "published_at": "2026-11-29T11:49:44+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+      "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+      "published_at": "2026-11-29T11:06:38+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "‘That is love’: Chinese mother shares toddler’s final 11 days to urge genetic screening",
+      "summary": "A mother in central China has moved millions of people online by documenting the final 11 days of her two-year-old son’s life.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376161/love-chinese-mother-shares-toddlers-final-11-days-urge-genetic-screening",
+      "published_at": "2026-11-29T10:46:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Michigan’s Chick-fil-A sandwiches go up in smoke after record loss to Ohio State",
+      "summary": "Wolverines suffer worst loss in 122 rivalry meetings Postgame sandwich warmer catches fire at stadium Kyle Whittingham’s future remains uncertain Leave it to a warming container outside the locker room to encapsulate a",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/michigan-ohio-state-45-0-kyle-whittingham-locker-room-fire",
+      "published_at": "2026-11-29T10:22:49+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "published_at": "2026-11-29T10:03:19+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake",
+      "summary": "A magnitude 5.0 earthquake hit southern California on Saturday, followed by more than 40 aftershocks.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-29T10:00:28+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Why did the latest URA project tender come in at least 22% below market valuation?",
+      "summary": "The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation",
+      "published_at": "2026-11-29T10:00:17+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Genocide ruling leaves Suu Kyi and Myanmar’s NUG with a tougher pitch abroad",
+      "summary": "Aung San Suu Kyi defended Myanmar’s army at the UN’s top court in 2019. Seven years later, that same court has now ruled that the army committed genocide against the Rohingya.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/week-asia/politics/article/3376069/genocide-ruling-leaves-suu-kyi-and-myanmars-nug-tougher-pitch-abroad",
+      "published_at": "2026-11-29T10:00:15+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Must teachers have children? How Chinese schools are facing a rise in ‘irrational’ demands",
+      "summary": "Claims that Chinese teachers are being hit by a surge in “irrational” complaints from parents have thrust the country’s deep-seated educational anxieties back into the spotlight.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/politics/article/3376047/must-teachers-have-children-how-chinese-schools-are-facing-rise-irrational-demands",
+      "published_at": "2026-11-29T10:00:13+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes",
+      "summary": "Zelenskyy’s decree also bans reporting about construction and condition of ‘protective structures’ at critical sites.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ukraine-war-briefing-kyiv-restricts-media-reporting-of-damage-to-key-infrastructure-from-russian-strikes",
+      "published_at": "2026-11-29T09:57:49+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "China’s green energy trading revolution",
+      "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "published_at": "2026-11-29T09:16:40+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "How do Hong Kong surgeons avoid operating theatre blunders?",
+      "summary": "Just before performing an operation, Hong Kong surgeon Dr Alan Sihoe Dart-loon always makes a last-minute check of the patient’s medical scans while waiting for the anaesthesia to take effect.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376129/how-do-hong-kong-surgeons-avoid-operating-theatre-blunders",
+      "published_at": "2026-11-29T09:00:16+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+      "summary": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+      "published_at": "2026-11-29T09:00:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
+      "summary": "The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
+      "published_at": "2026-11-29T08:58:45+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Iran used Musk’s Starlink in attacks on US forces, report says",
+      "summary": "Iran used SpaceX’s Starlink satellite ⁠internet services ⁠in attacks on US forces ⁠after the United States and Israel launched strikes against Iran, The Washington Post said in a report on Saturday, citing sources.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
+      "published_at": "2026-11-29T07:54:42+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+      "summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+      "published_at": "2026-11-29T06:43:59+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "国民党守住双北 民进党夺走台中",
+      "summary": "台湾本次地方选举，因受民进党台北市长候选人沈伯洋带动的“洋流”效应激荡，加之一些民调烘托，舆情风雨飘摇，在野的国民党执政的台北和新北两市似摇摇欲坠，结果，国民党守住台北和新北，蒋万安成功连任，沈伯洋坦承败北，国民党新北市长候选人李四川亦胜出。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9B%BD%E6%B0%91%E5%85%9A%E5%AE%88%E4%BD%8F%E5%8F%8C%E5%8C%97-%E6%B0%91%E8%BF%9B%E5%85%9A%E5%A4%BA%E8%B5%B0%E5%8F%B0%E4%B8%AD",
+      "published_at": "2026-11-29T06:33:17+08:00"
+    },
     {
       "region": "美国",
       "category": "市场",
@@ -11,15 +164,6 @@
       "published_at": "2026-11-29T06:06:55+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "Cair-Minnesota mourns death of Somali American Uber driver after brutal attack",
-      "summary": "Mohamed Yusuf passes away from injuries sustained during attack that family says ‘appears to be a hate crime’ The Minnesota chapter of the Council on American-Islamic Relations (Cair-Minnesota), the country’s largest",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
-      "published_at": "2026-11-29T05:47:15+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "社会",
       "title": "法国多地数万人上街 呼吁制止针对女性的暴力",
@@ -27,15 +171,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261128-%E6%B3%95%E5%9B%BD%E5%A4%9A%E5%9C%B0%E6%95%B0%E4%B8%87%E4%BA%BA%E4%B8%8A%E8%A1%97-%E5%91%BC%E5%90%81%E5%88%B6%E6%AD%A2%E9%92%88%E5%AF%B9%E5%A5%B3%E6%80%A7%E7%9A%84%E6%9A%B4%E5%8A%9B",
       "published_at": "2026-11-29T05:43:54+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
-      "summary": "The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
-      "published_at": "2026-11-29T05:38:23+08:00"
     },
     {
       "region": "欧洲",
@@ -74,15 +209,6 @@
       "published_at": "2026-11-29T05:25:14+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T05:24:22+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "社会",
       "title": "基辅无惧开辟新战线 欧洲国家举棋不定",
@@ -90,15 +216,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9F%BA%E8%BE%85%E6%97%A0%E6%83%A7%E5%BC%80%E8%BE%9F%E6%96%B0%E6%88%98%E7%BA%BF-%E6%AC%A7%E6%B4%B2%E5%9B%BD%E5%AE%B6%E4%B8%BE%E6%A3%8B%E4%B8%8D%E5%AE%9A",
       "published_at": "2026-11-29T05:18:49+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Tua Tagovailoa released by Falcons after just three passes thrown for Atlanta",
-      "summary": "Tagovailoa made one appearance for Atlanta this season Oblique injury kept him out of Atlanta’s season opener Quarterback spent his first six NFL seasons with Miami Tua Tagovailoa’s time with the Atlanta Falcons is over",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/2026/nov/28/atlanta-falcons-release-tua-tagovailoa",
-      "published_at": "2026-11-29T05:11:53+08:00"
     },
     {
       "region": "欧洲",
@@ -110,15 +227,6 @@
       "published_at": "2026-11-29T05:07:48+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
-      "summary": "Dozens of Brazilians were sent to the front lines with little training, and the high salaries they were promised, they say, turned out to be illusory.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-      "published_at": "2026-11-29T05:06:13+08:00"
-    },
-    {
       "region": "美国",
       "category": "经济",
       "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
@@ -126,33 +234,6 @@
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
       "published_at": "2026-11-29T05:00:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-      "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-      "published_at": "2026-11-29T04:59:35+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
-      "summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-      "published_at": "2026-11-29T04:25:09+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-      "summary": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "published_at": "2026-11-29T04:20:41+08:00"
     },
     {
       "region": "欧洲",
@@ -184,15 +265,6 @@
     {
       "region": "中国",
       "category": "政治",
-      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-      "published_at": "2026-11-29T01:39:53+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
       "title": "台灣「九合一」選舉分析：沈伯洋「洋流」為何仍不敵蔣萬安？",
       "summary": "台灣「九合一」選舉結果大致出爐。國民黨守住台北、新北，但民進黨爆冷奪下台中，並成功跨越「濁水溪」。",
       "source": "德国之声",
@@ -207,24 +279,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
       "published_at": "2026-11-29T01:09:41+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-      "summary": "The Supreme Court will hear arguments Wednesday over whether state and local assault weapons bans violate the Second Amendment's right \"to keep and bear arms.\"",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
-      "published_at": "2026-11-29T00:25:40+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Busiest Weekend For Holiday Shopping",
-      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
-      "published_at": "2026-11-29T00:16:58+08:00"
     },
     {
       "region": "欧洲",
@@ -243,15 +297,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
       "published_at": "2026-11-29T00:00:43+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Suspended lights plunge from ceiling of Hong Kong estate’s clubhouse playroom",
-      "summary": "A suspended light installation in a clubhouse playroom in northern Hong Kong plunged to the ground on Saturday afternoon, raising safety concerns among parents and other residents, the South China Morning Post has",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376155/suspended-lights-plunge-ceiling-hong-kong-estates-clubhouse-playroom",
-      "published_at": "2026-11-28T23:59:39+08:00"
     },
     {
       "region": "中国",
@@ -335,22 +380,13 @@
       "published_at": "2026-11-28T20:41:48+08:00"
     },
     {
-      "region": "中国",
-      "category": "政治",
-      "title": "台湾地方选举：沈伯洋承认在台北市长选举中败选",
-      "summary": "民进党台北市长候选人沈伯洋周六（11月28日）承认败选，输给了国民党候选人蒋万安。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261128-%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E9%80%89%E4%B8%BE-%E6%B2%88%E4%BC%AF%E6%B4%8B%E6%89%BF%E8%AE%A4%E5%9C%A8%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%BF%E9%80%89%E4%B8%BE%E4%B8%AD%E8%B4%A5%E9%80%89",
-      "published_at": "2026-11-28T20:17:41+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-      "summary": "India’s markets regulator is weighing a specialized trading platform as part of efforts to rein in the grey market for shares of companies headed for initial public offerings.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-      "published_at": "2026-11-28T19:56:38+08:00"
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Christmas market 'absolutely vital' for businesses",
+      "summary": "The Truro market began on 21 November.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-28T20:09:09+08:00"
     },
     {
       "region": "中国",
@@ -360,42 +396,6 @@
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/newsletters/2026-11-28/the-west-s-impossible-choice-with-china-s-exports-new-economy",
       "published_at": "2026-11-28T19:45:01+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "绕开俄罗斯？“中间走廊”既是新通道 也带来新依赖",
-      "summary": "\"中间走廊\"旨在连接欧洲与亚洲，减少中亚国家对俄罗斯的依赖。然而，地缘政治层面的愿景面临着高昂成本、物流挑战和安全风险等现实考验。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/绕开俄罗斯？-中间走廊-既是新通道-也带来新依赖/a-80084265?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-11-28T19:41:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-28T19:35:34+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
-      "summary": "India’s government expects the economy to remain robust in the coming months, supported by resilient consumption and a gradual pickup in private investment, even as inflation and geopolitical tensions pose risks to the",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
-      "published_at": "2026-11-28T19:23:11+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "US military denied any issues with computing platform after hack reported",
-      "summary": "Without denying having been hacked, the US military said its Cloud One computer platform was secured following media reports of US Air Force platform hack.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported",
-      "published_at": "2026-11-28T19:06:45+08:00"
     },
     {
       "region": "中国",
