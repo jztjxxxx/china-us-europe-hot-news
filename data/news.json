@@ -1,59 +1,275 @@
 {
-  "updated_at": "2026-11-30T06:13:49+08:00",
+  "updated_at": "2026-11-30T12:27:07+08:00",
   "items": [
     {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Spain’s rightwing parties set to win majority as Trump celebrates ‘great news’ of socialist Sánchez’s defeat – Europe live",
-      "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-      "published_at": "2026-11-30T06:07:48+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
-      "summary": "Prime Minister Pedro Sánchez, Europe’s most prominent left-wing leader, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
-      "published_at": "2026-11-30T06:05:45+08:00"
+      "region": "中国",
+      "category": "市场",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+      "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "published_at": "2026-11-30T12:20:43+08:00"
     },
     {
       "region": "美国",
+      "category": "政治",
+      "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+      "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "published_at": "2026-11-30T12:12:00+08:00"
+    },
+    {
+      "region": "中国",
       "category": "科技",
-      "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
-      "summary": "The cloud-computing giant is gearing up to sell chips to other companies but must persuade them its silicon is good enough.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
-      "published_at": "2026-11-30T06:00:05+08:00"
+      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+      "published_at": "2026-11-30T12:11:36+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "NFL week 12: Seahawks v 49ers latest, Texans edge Ravens in overtime – live",
-      "summary": "Week 12 roundup: Giants comeback denies Colts How Rodgers exposed NFL’s underbelly | Mail Graham It’s GOOD! Ravens 0-3 Texans 11:30, 1st quarter K Fairbairn 41 yard field goal Continue reading...",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live",
-      "published_at": "2026-11-30T05:58:10+08:00"
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T12:09:56+08:00"
     },
     {
-      "region": "美国",
+      "region": "中国",
+      "category": "市场",
+      "title": "Beijing’s unprecedented tone on stocks excites investors with hopes of state buyer support",
+      "summary": "China’s state media outlets and investment community hailed a recent State Council meeting that struck an unprecedented tone on the nation’s stock market, as top leaders pledged more boosting measures and acknowledged",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/china-business/article/3376237/beijings-unprecedented-tone-stocks-excites-investors-hopes-state-buyer-support",
+      "published_at": "2026-11-30T12:01:02+08:00"
+    },
+    {
+      "region": "中国",
       "category": "社会",
-      "title": "NFL roundup: Giants stage late comeback over Colts; Cousins beats former team Atlanta",
-      "summary": "Jaguars maintain control of AFC South with win Joe Burrow’s Bengals win in Cincinnati downpour Minnesota’s defense returned to form by flustering Michael Penix Jr into three fourth-quarter turnovers, and the Vikings",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/2026/nov/29/nfl-roundup-sunday-football-scores",
-      "published_at": "2026-11-30T05:42:20+08:00"
+      "title": "All the rare earth elements in deep-sea fish teeth: where do they all come from?",
+      "summary": "That deep-sea basins are rich in rare earth elements is surprising enough – even more so when their most important hosts turn out to be fossilised fish teeth and bones.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/science/article/3375899/all-rare-earth-elements-deep-sea-fish-teeth-where-do-they-all-come",
+      "published_at": "2026-11-30T12:00:14+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "How Hong Kong helps multigenerational families create a structured family office for the future",
+      "summary": "[The content of this article has been produced by our advertising partner.] For families who have created significant wealth, succession is rarely a matter of transferring assets alone.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/presented/business/topics/growing-family-offices-hong-kong/article/3375188/how-hong-kong-helps-multigenerational-families-create-structured-family-office-future",
+      "published_at": "2026-11-30T12:00:13+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Intruder stabs South Korean school staff days after being sacked for stalking",
+      "summary": "An intruder broke into a South Korean middle school in Sejong City on Monday morning and attacked staff with a knife, leaving multiple people injured, according to local authorities.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3376236/intruder-stabs-south-korean-school-staff-days-after-being-sacked-stalking",
+      "published_at": "2026-11-30T11:55:14+08:00"
     },
     {
       "region": "美国",
       "category": "市场",
-      "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
-      "summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+      "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
+      "summary": "The Nasdaq Composite surged 6.7% last week.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
-      "published_at": "2026-11-30T05:37:56+08:00"
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "published_at": "2026-11-30T11:40:26+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Japan’s 2-Year Bond Sale Sees Weaker Demand as Ueda Signals Hike",
+      "summary": "Japan’s two-year government bond auction on Monday saw weaker demand as risk-off sentiment eased, while Bank of Japan Governor Kazuo Ueda gave further backing to widespread expectations for a December hike.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/japan-s-two-year-bond-sale-demand-weaker-than-12-month-average",
+      "published_at": "2026-11-30T11:39:12+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Hong Kong arts, sports funding should yield return on investment: tourism chief",
+      "summary": "Hong Kong should treat public funding for arts, culture and sports as a return-generating investment rather than a traditional subsidy, the city’s tourism chief has said.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376231/hong-kong-arts-sports-funding-should-yield-return-investment-tourism-chief",
+      "published_at": "2026-11-30T11:38:24+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Juszczyk says Emmanwori threatened ‘to spit on my wife’ before 49ers-Seahawks scuffle",
+      "summary": "Seattle safety calls opponent ‘ultra soft’ after comments San Francisco won contest 20-17 The intensity of the rivalry between the Seattle Seahawks and San Francisco 49ers boiled over postgame with pushing and shoving",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/kyle-juszczyk-nick-emmanwori-comments-49ers-seahawks-nfl",
+      "published_at": "2026-11-30T11:37:26+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Cooperation key to global security amid borderless crime, John Lee tells Interpol assembly",
+      "summary": "Cooperation and collaboration are vital for global security in the age of borderless crime, with Hong Kong’s role as a superconnector facilitating concrete action between law enforcement agencies, the city leader has",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376228/cooperation-key-global-security-amid-borderless-crime-john-lee-tells-interpol-assembly",
+      "published_at": "2026-11-30T11:26:40+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+      "summary": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "published_at": "2026-11-30T11:14:50+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "A.I. Is His Wingman",
+      "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+      "published_at": "2026-11-30T10:41:43+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+      "summary": "Australia’s financial system is facing a heightened risk of operational disruptions, a senior Reserve Bank official said, just weeks after a Microsoft Corp. software outage disrupted firms across the world.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/operational-risk-to-australian-financial-system-rising-rba-says",
+      "published_at": "2026-11-30T10:20:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Traveling to Bhutan in 2026: Wood-Fired Pizzas and Monks With Cellphones",
+      "summary": "The view of the Himalayan country as ancient and immutable is being challenged by young Bhutanese who are opening restaurants and shops, and getting beyond “gross national happiness.” A traveler explores.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html",
+      "published_at": "2026-11-30T09:56:36+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Hong Kong must tackle data breaches if it wants to be an AI centre",
+      "summary": "Hong Kong recently came in 11th out of 70 economies in the IMD World Digital and AI Ranking. We are ranked fourth in Asia.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376099/hong-kong-must-tackle-data-breaches-if-it-wants-be-ai-centre",
+      "published_at": "2026-11-30T09:30:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Shiffrin claims 100th World Cup slalom podium as Rast wins at Killington",
+      "summary": "Shiffrin first to reach 100 podiums in one discipline Rast beats Colturi by 0.09sec after strong second run Third place ends Shiffrin’s five-race slalom win streak Switzerland’s Camille Rast used a storming second run",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/mikaela-shiffrin-100th-world-cup-slalom-podium-camille-rast-killington",
+      "published_at": "2026-11-30T09:30:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Flights delayed across US on one of busiest travel days of the year",
+      "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T09:28:40+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Half-Point Fed Hike Priced In: UBP's Casanova",
+      "summary": "UBP Senior Economist for Asia Carlos Casanova says markets have almost fully priced in a quarter-point Federal Reserve rate hike in December, leaving a potential 50-basis-point move as the key question for risk assets.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/half-point-fed-hike-priced-in-ubp-s-casanova-video",
+      "published_at": "2026-11-30T08:56:26+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "NFL roundup: 49ers roar back to beat Seahawks without Purdy; Cousins downs former team Atlanta",
+      "summary": "Jaguars maintain control of AFC South with win Joe Burrow’s Bengals win in Cincinnati downpour Giants stage late comeback over Colts Mac Jones threw two touchdown passes in his first start of the season and the San",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/nfl-roundup-sunday-football-scores",
+      "published_at": "2026-11-30T08:49:24+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "NFL week 12: Niners roar back to stun Seahawks, Texans edge Ravens in OT – as it happened",
+      "summary": "San Francisco’s defense led a comeback from 17-3 down to win a key NFC West clash while Houston inflicted a seventh straight defeat on Baltimore It’s GOOD!",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live",
+      "published_at": "2026-11-30T08:40:57+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T08:02:13+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "What's a tax code? And why you should check yours",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T08:01:31+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Service Charge Bills for London Flats Top £3,000 for First Time",
+      "summary": "Service charges on London apartments rose 5.4% in 2026, according to data from real estate agent Hamptons, topping £3,000 ($3,930) a year on average for the first time.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/service-charge-bills-for-london-flats-top-3-000-for-first-time",
+      "published_at": "2026-11-30T08:01:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Gold Edges Higher as Risk Appetite Recovers Before US Jobs Data",
+      "summary": "Gold edged higher as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
+      "published_at": "2026-11-30T07:58:25+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "published_at": "2026-11-30T07:43:42+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "西班牙变天了 右翼或与极右翼联合执政",
+      "summary": "西班牙执政的左翼社会党在周日举行的立法大选中败北，右翼人民党领先，与极右翼呼声党联合可在国会获得绝对多数。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261129-%E8%A5%BF%E7%8F%AD%E7%89%99%E5%8F%98%E5%A4%A9%E4%BA%86-%E5%8F%B3%E7%BF%BC%E6%88%96%E4%B8%8E%E6%9E%81%E5%8F%B3%E7%BF%BC%E8%81%94%E5%90%88%E6%89%A7%E6%94%BF",
+      "published_at": "2026-11-30T06:58:44+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "黄仁勋周二起就中国获取英伟达先进芯片接受美国国会质询",
+      "summary": "英伟达首席执行官黄仁勋戏剧般复职一周后，周二将出席美国国会闭门听证会，就中国获取英伟达人工智能芯片一事接受质询。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261129-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%91%A8%E4%BA%8C%E8%B5%B7%E5%B0%B1%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E6%8E%A5%E5%8F%97%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%B4%A8%E8%AF%A2",
+      "published_at": "2026-11-30T06:34:42+08:00"
     },
     {
       "region": "美国",
@@ -92,51 +308,6 @@
       "published_at": "2026-11-30T05:12:29+08:00"
     },
     {
-      "region": "美国",
-      "category": "科技",
-      "title": "Japanese companies hit by surge in cyber attacks",
-      "summary": "Hundreds of AI-enhanced data breaches take popular apps and websites offline as per capita rate eclipses US",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084?syn-25a6b1a6=1",
-      "published_at": "2026-11-30T05:00:03+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
-      "summary": "BlackRock Inc.’s Japan team sees higher Japanese government bond yields drawing greater global investor interest in one of the world’s largest sovereign debt markets.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
-      "published_at": "2026-11-30T05:00:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
-      "summary": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’ Federal regulators seized and shut down United Fidelity Bank, a small regional lender with branches in four",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
-      "published_at": "2026-11-30T04:53:16+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
-      "summary": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
-      "published_at": "2026-11-30T04:30:06+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
-      "summary": "The Nvidia CEO is heading to Washington.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
-      "published_at": "2026-11-30T04:22:01+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "社会",
       "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
@@ -144,33 +315,6 @@
       "source": "Euronews",
       "url": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
       "published_at": "2026-11-30T04:19:01+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-      "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-      "published_at": "2026-11-30T04:10:34+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
-      "summary": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
-      "published_at": "2026-11-30T04:00:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-      "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-      "published_at": "2026-11-30T03:55:37+08:00"
     },
     {
       "region": "欧洲",
@@ -193,8 +337,8 @@
     {
       "region": "欧洲",
       "category": "社会",
-      "title": "Teenager dies in water slide accident at swimming pool in Germany",
-      "summary": "A 14-year-old boy has died following an accident at a swimming pool in the town of Albstadt in the southwestern German state of Baden-Wurttemberg, police reported on Sunday.",
+      "title": "Teen dies in water slide accident in Germany",
+      "summary": "A 14-year-old boy has died following an accident at a swimming pool in the town of Albstadt in the south-western German state of Baden-Württemberg, police reported on Sunday.",
       "source": "南华早报",
       "url": "https://www.scmp.com/news/world/europe/article/3376210/teenager-dies-water-slide-accident-swimming-pool-germany",
       "published_at": "2026-11-30T02:38:18+08:00"
@@ -209,33 +353,6 @@
       "published_at": "2026-11-30T02:32:00+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-      "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-      "published_at": "2026-11-30T02:18:29+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
-      "summary": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, claiming the story from the Washington",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
-      "published_at": "2026-11-30T02:18:19+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Nvidia’s governance back in spotlight as Huang heads to Washington",
-      "summary": "Chipmaker’s CEO subject of Senate hearings, BBC boss questioned by MPs, US jobs update",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
-      "published_at": "2026-11-30T02:15:03+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "经济",
       "title": "Ella Baron on Andy Burnham and Rosebank – cartoon",
@@ -245,15 +362,6 @@
       "published_at": "2026-11-30T02:05:26+08:00"
     },
     {
-      "region": "美国",
-      "category": "科技",
-      "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
-      "summary": "After a warm welcome from many Nvidia Corp.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
-      "published_at": "2026-11-30T02:00:00+08:00"
-    },
-    {
       "region": "中国",
       "category": "政治",
       "title": "两学者谈台湾九合一选举对总统选战和两岸关系影响",
@@ -261,24 +369,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261129-%E4%B8%A4%E5%AD%A6%E8%80%85%E8%B0%88%E5%8F%B0%E6%B9%BE%E4%B9%9D%E5%90%88%E4%B8%80%E9%80%89%E4%B8%BE%E5%AF%B9%E6%80%BB%E7%BB%9F%E9%80%89%E6%88%98%E5%92%8C%E4%B8%A4%E5%B2%B8%E5%85%B3%E7%B3%BB%E5%BD%B1%E5%93%8D",
       "published_at": "2026-11-30T01:59:31+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
-      "summary": "The closure of local chemists in England is a loss for patients and an indictment of short-sighted budget cuts Pharmacists reduce pressure on GP surgeries, improve people’s health and identify the warning signs of",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
-      "published_at": "2026-11-30T01:30:14+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Man charged with murder of 16-year-old girl in Newham, east London",
-      "summary": "Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania Islam A 48-year-old man has been charged with the murder of a 16-year-old girl at an east London family home.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
-      "published_at": "2026-11-30T00:50:17+08:00"
     },
     {
       "region": "欧洲",
@@ -297,96 +387,6 @@
       "source": "德国之声",
       "url": "https://www.dw.com/zh/菲律宾称正在寻找受诱骗加入俄罗斯军队的国民下落/a-80090866?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2026-11-29T23:17:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Labour must go further in tackling child poverty, UK voters say",
-      "summary": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll finds Most voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
-      "published_at": "2026-11-29T23:16:13+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
-      "summary": "China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest combat hardware alongside major air force",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
-      "published_at": "2026-11-29T23:00:12+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "New cars to comply with European law regulating brakes, tyres and battery wear",
-      "summary": "The newly implemented Euro 7 standard doesn't tighten carbon emissions regulations from car exhaust but focuses on brakes, tyres and batteries.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear",
-      "published_at": "2026-11-29T22:51:41+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "尼日尔对三家中石油子公司实施制裁",
-      "summary": "法新社报导，尼日尔军政府周六（11月28日）宣布，对三家中国石油的子公司采取一系列制裁措施，包括罚款以及收回尚未开发的油田，原因是这些企业未能履行多项已作出的承诺。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261129-%E5%B0%BC%E6%97%A5%E5%B0%94%E5%AF%B9%E4%B8%89%E5%AE%B6%E4%B8%AD%E7%9F%B3%E6%B2%B9%E5%AD%90%E5%85%AC%E5%8F%B8%E5%AE%9E%E6%96%BD%E5%88%B6%E8%A3%81",
-      "published_at": "2026-11-29T22:42:35+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Why solo dining is a rising self-care trend",
-      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-11-29T22:37:52+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Hong Kong father arrested after 11-year-old boy found alone in Tuen Mun park",
-      "summary": "A 51-year-old man has been arrested on suspicion of ill-treating or neglecting his 11-year-old son after the boy was found wandering alone in a Tuen Mun park.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376203/hong-kong-father-arrested-after-11-year-old-boy-found-alone-tuen-mun-park",
-      "published_at": "2026-11-29T22:31:55+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Interpol assembly to examine fugitive framework, ‘silver notice’ and AI crime",
-      "summary": "Interpol’s general assembly in Hong Kong will examine a global fugitive apprehension framework, a new “silver notice” to freeze criminal financial assets and AI-assisted crimes, drawing more than 740 representatives",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376202/interpol-assembly-examine-fugitive-framework-silver-notice-and-ai-crime",
-      "published_at": "2026-11-29T22:18:56+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "墙外文摘：接班资格为什么成了政治风险？",
-      "summary": "上海市委书记陈吉宁在任被查，成为中共二十届政治局24名委员中第四个出事的人。有评论指出，在习近平主导的中共高层，具备接班条件本身已经成为政治风险；",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/墙外文摘：接班资格为什么成了政治风险？/a-80090272?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-11-29T21:23:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "China slams US tech ‘bullying’ as envoy ramps up Dominican Republic telecoms row",
-      "summary": "China has accused the US envoy to the Dominican Republic of meddling in the Caribbean nation’s internal affairs and technological “bullying” after she called for Chinese equipment to be barred from a major",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376186/china-slams-us-tech-bullying-envoy-ramps-dominican-republic-telecoms-row",
-      "published_at": "2026-11-29T21:00:14+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Hong Kong makes Central Asia tourism push with direct flights and travel deals",
-      "summary": "The Hong Kong Tourism Board and local travel trade representatives have concluded a mission to Uzbekistan and Kazakhstan to explore partnerships and attract Central Asian visitors to the city, aided by new direct flight",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376192/hong-kong-makes-central-asia-tourism-push-direct-flights-and-travel-deals",
-      "published_at": "2026-11-29T19:54:33+08:00"
     },
     {
       "region": "欧洲",
