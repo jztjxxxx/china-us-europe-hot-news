@@ -1,149 +1,284 @@
 {
-  "updated_at": "2026-12-04T01:25:46+08:00",
+  "updated_at": "2026-12-04T06:15:34+08:00",
   "items": [
     {
       "region": "美国",
-      "category": "市场",
-      "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
-      "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-      "published_at": "2026-12-04T01:22:41+08:00"
+      "category": "科技",
+      "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+      "summary": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/jensen-huang-senate-hearing-takeaways",
+      "published_at": "2026-12-04T06:14:44+08:00"
     },
     {
-      "region": "中国",
+      "region": "美国",
       "category": "科技",
-      "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
+      "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
       "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-      "published_at": "2026-12-04T01:22:14+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "A Bar Exam Tampering Scandal Upends Arkansas’s Legal Profession",
-      "summary": "An alleged scheme to manipulate bar exam scores over five years has led to 65 felony counts and upended the legal profession in the state.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html",
-      "published_at": "2026-12-04T01:21:06+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
-      "summary": "American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
-      "published_at": "2026-12-04T01:19:58+08:00"
+      "published_at": "2026-12-04T06:13:13+08:00"
     },
     {
       "region": "美国",
       "category": "市场",
-      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-      "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+      "title": "Stocks making the biggest moves after hours: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more",
+      "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "published_at": "2026-12-04T01:18:42+08:00"
+      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+      "published_at": "2026-12-04T06:12:31+08:00"
     },
     {
       "region": "美国",
       "category": "科技",
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-04T01:17:29+08:00"
+      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+      "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "published_at": "2026-12-04T06:08:09+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Jensen Huang Senate grilling ‘just the start’, says Schumer, after Nvidia CEO accused of compromising US national security - live",
+      "summary": "Senate majority leader promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "published_at": "2026-12-04T06:07:15+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+      "summary": "In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+      "published_at": "2026-12-04T06:05:17+08:00"
     },
     {
       "region": "美国",
       "category": "市场",
-      "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
-      "summary": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
-      "published_at": "2026-12-04T01:15:25+08:00"
+      "title": "US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks",
+      "summary": "Growing ranks of Asian, American day traders and always-open crypto markets inspire US exchanges to open for 23 hours a day. Critics warn of volatility amid thin liquidity.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks",
+      "published_at": "2026-12-04T06:00:21+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Shing-Tung Yau: my thoughts on AI and mathematics",
+      "summary": "Shing-Tung Yau is Chair Professor of Tsinghua University and dean of Qiuzhen College.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/science/article/3376751/shing-tung-yau-my-thoughts-ai-and-mathematics",
+      "published_at": "2026-12-04T06:00:13+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Tencent’s ‘Path of Exile’ Studio Shrugs Off Fear of ‘GTA6 Effect’",
+      "summary": "At a moment when the global entertainment industry is fixated on Grand Theft Auto VI’s blockbuster scale, a small New Zealand studio is betting it can still carve out a fruitful niche.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/tencent-s-path-of-exile-studio-shrugs-off-fear-of-gta6-effect",
+      "published_at": "2026-12-04T06:00:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+      "summary": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+      "published_at": "2026-12-04T05:55:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+      "summary": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spy Jensen Huang testimony – live The Nvidia CEO Jensen Huang was accused of having “sold out” his country as he",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+      "published_at": "2026-12-04T05:54:11+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Tiger Woods tanks on return as he brings up rear of field at Hero World Challenge",
+      "summary": "Of his first outing in 867 days: ‘You forget certain things’ Fifteen-time major winner opens with 77 at 20-man event There were only brief moments of hope to puncture the general sense of struggle.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/dec/03/tiger-woods-return-brings-up-rear-hero-world-challenge-golf",
+      "published_at": "2026-12-04T05:51:24+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Why Ukraine Is Bracing For Its Toughest Winter",
+      "summary": "Russia’s Vladimir Putin is trying to break Ukraine just as the US under Donald Trump retreats from its once-robust defensive assistance.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/why-ukraine-is-bracing-for-its-toughest-winter-video",
+      "published_at": "2026-12-04T05:51:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "summary": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "published_at": "2026-12-04T05:46:45+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T05:35:35+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Licence fee decision will be made with cost of living in mind, PM says",
+      "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T05:29:18+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "一名美国议员责怪黄仁勋“出卖”美国",
+      "summary": "周四，在英伟达首席执行官黄仁勋首次出席美国国会委员会公开听证会时，民主党参议员鲁本·加列戈（Ruben Gallego）指责黄仁勋为了无情追逐利润而背叛了美国。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261203-%E4%B8%80%E5%90%8D%E7%BE%8E%E5%9B%BD%E8%AE%AE%E5%91%98%E8%B4%A3%E6%80%AA%E9%BB%84%E4%BB%81%E5%8B%8B-%E5%87%BA%E5%8D%96-%E7%BE%8E%E5%9B%BD",
+      "published_at": "2026-12-04T05:25:13+08:00"
     },
     {
       "region": "中国",
       "category": "社会",
-      "title": "孟宏伟之妻致信国际刑警组织主席促该组织要求中方提供其丈夫的消息",
-      "summary": "据美联社报导，国际刑警组织前主席孟宏伟的妻子高歌表示，其丈夫的案子在该组织内部留下了“一道未愈合的伤口”；",
+      "title": "中国为何不正式承认平壤是一个拥有核武器的国家 ？",
+      "summary": "随着金正恩结束对中国的访问，这两个亚洲国家合作的一个重要主题出现了：承认平壤是一个核国家。",
       "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261203-%E5%AD%9F%E5%AE%8F%E4%BC%9F%E4%B9%8B%E5%A6%BB%E8%87%B4%E4%BF%A1%E5%9B%BD%E9%99%85%E5%88%91%E8%AD%A6%E7%BB%84%E7%BB%87%E4%B8%BB%E5%B8%AD%E4%BF%83%E8%AF%A5%E7%BB%84%E7%BB%87%E8%A6%81%E6%B1%82%E4%B8%AD%E6%96%B9%E6%8F%90%E4%BE%9B%E5%85%B6%E4%B8%88%E5%A4%AB%E7%9A%84%E6%B6%88%E6%81%AF",
-      "published_at": "2026-12-04T01:14:48+08:00"
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261203-%E4%B8%AD%E5%9B%BD%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%AD%A3%E5%BC%8F%E6%89%BF%E8%AE%A4%E5%B9%B3%E5%A3%A4%E6%98%AF%E4%B8%80%E4%B8%AA%E6%8B%A5%E6%9C%89%E6%A0%B8%E6%AD%A6%E5%99%A8%E7%9A%84%E5%9B%BD%E5%AE%B6",
+      "published_at": "2026-12-04T05:21:22+08:00"
     },
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-      "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
-      "published_at": "2026-12-04T01:12:30+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Senators attack Jensen Huang over affair with alleged Chinese spy and national security risks – live",
-      "summary": "Both Republican and Democratic senators on banking committee lambaste Nvidia CEO as he dodges questions about security risks, his affairs and his relationship to Donald Trump Sign up for the Breaking News US email The",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-      "published_at": "2026-12-04T01:11:15+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Meta Plans Redesigned Muse Charm for 2027, Sales Top CTO’s Expectations",
-      "summary": "Meta Platforms Inc. is exploring multiple successors to its new Muse Charm artificial intelligence device, and initial sales of the $299 product have exceeded the expectations of its technology chief.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-plans-redesigned-muse-charm-for-2027-sales-top-cto-s-expectations",
-      "published_at": "2026-12-04T01:08:51+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Data center da ByteDance enfrenta restrição dos EUA",
-      "summary": "O data center da ByteDance no Ceará enfrenta um obstáculo, à medida que bancos reavaliam um empréstimo de US$ 1,2 bilhão, diante do controle de exportação dos EUA sobre chips de IA. Com Patricia Xavier.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-03/data-center-da-bytedance-enfrenta-restricao-dos-eua-video",
-      "published_at": "2026-12-04T01:07:42+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Nvidia CEO Says Alice Huang Affair Lasted Till Around Early 2026",
-      "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang, testifying in a US Senate hearing, disclosed new details on the extramarital affairs that led to his 11-day ouster from the chipmaker he co-founded.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-ceo-says-alice-huang-affair-lasted-till-around-early-2026",
-      "published_at": "2026-12-04T01:06:27+08:00"
-    },
-    {
-      "region": "欧洲",
+      "region": "中国",
       "category": "社会",
-      "title": "UK man sexually assaulted and murdered 81-year-old in ‘brutal’ cocaine-fuelled attack",
-      "summary": "Edward Holden convicted of killing retired postal worker Jenny Firth, who had Alzheimer’s, at her home in Cornwall A man sexually assaulted and murdered an 81-year-old woman at her bungalow in a Cornish village after",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/uk-man-sexually-assaulted-murdered-81-year-old-cocaine-cornwall",
-      "published_at": "2026-12-04T01:03:52+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure",
-      "summary": "At Supreme Court arguments over banning the weapons, she appeared to sketch out a plan to address gun violence.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
-      "published_at": "2026-12-04T01:01:53+08:00"
+      "title": "比亚迪在法国南部选址考察",
+      "summary": "2026年12月3日，比亚迪（BYD）董事长兼总裁王传福率领约20人代表团抵达法国南部东比利牛斯省（Pyrénées-Orientales）的里沃萨尔特（Rivesaltes），实地考察了一块至少150公顷的土地，并就在此建设电池工厂展开磋商。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261203-%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%9C%A8%E6%B3%95%E5%9B%BD%E5%8D%97%E9%83%A8%E9%80%89%E5%9D%80%E8%80%83%E5%AF%9F",
+      "published_at": "2026-12-04T05:19:08+08:00"
     },
     {
       "region": "欧洲",
       "category": "政治",
-      "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – Europe live",
-      "summary": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s party and Vox met last night to",
+      "title": "英首相延后决定“玫瑰银行”油田开发项目",
+      "summary": "英国首相安迪·伯纳姆（Andy Burnham）周四向公众保证，政府将“尽快”就北海'玫瑰银行'油田的开发做出决定。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261203-%E8%8B%B1%E9%A6%96%E7%9B%B8%E5%BB%B6%E5%90%8E%E5%86%B3%E5%AE%9A-%E7%8E%AB%E7%91%B0%E9%93%B6%E8%A1%8C-%E6%B2%B9%E7%94%B0%E5%BC%80%E5%8F%91%E9%A1%B9%E7%9B%AE",
+      "published_at": "2026-12-04T05:17:18+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+      "summary": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+      "published_at": "2026-12-04T05:13:16+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Korean rush for Mounjaro jeopardises weight-loss drugs for Japanese diabetes patients",
+      "summary": "Manufacturer Eli Lilly says low prices in Japan are contributing to the flow of medicines to overseas markets",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/5ed28c33-543a-4c44-b54a-e1da04dbe1b4?syn-25a6b1a6=1",
+      "published_at": "2026-12-04T05:00:10+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "爱沙尼亚：必须立即采取行动阻止俄导弹侵入欧洲",
+      "summary": "爱沙尼亚内政部长伊戈尔·塔罗（Igor Taro）周四接受法新社采访时表示，爱沙尼亚敦促欧洲做好准备，警告称俄罗斯对欧洲领土发动袭击的风险日益增加。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261203-%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A-%E5%BF%85%E9%A1%BB%E7%AB%8B%E5%8D%B3%E9%87%87%E5%8F%96%E8%A1%8C%E5%8A%A8%E9%98%BB%E6%AD%A2%E4%BF%84%E5%AF%BC%E5%BC%B9%E4%BE%B5%E5%85%A5%E6%AC%A7%E6%B4%B2",
+      "published_at": "2026-12-04T04:43:01+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "金正恩防弹列车照片凸显李雪主",
+      "summary": "金正恩访华行程刚刚结束。与一年前不同的是，此次站到了聚光灯下的是夫人李雪主而非女儿金主爱。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261203-%E9%87%91%E6%AD%A3%E6%81%A9%E9%98%B2%E5%BC%B9%E5%88%97%E8%BD%A6%E7%85%A7%E7%89%87%E5%87%B8%E6%98%BE%E6%9D%8E%E9%9B%AA%E4%B8%BB",
+      "published_at": "2026-12-04T04:40:55+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "德国将向乌克兰提供新型防空系统",
+      "summary": "德国国防部长鲍里斯·皮斯托里乌斯（Boris Pistorius）周四表示，德国将向乌克兰提供额外的 IRIS-T 防空系统，以应对俄罗斯近一段日益增加的空袭。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261203-%E5%BE%B7%E5%9B%BD%E5%B0%86%E5%90%91%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8F%90%E4%BE%9B%E6%96%B0%E5%9E%8B%E9%98%B2%E7%A9%BA%E7%B3%BB%E7%BB%9F",
+      "published_at": "2026-12-04T04:33:59+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Amundi Sticks With Bullish Dollar Call on Strong US Growth",
+      "summary": "Amundi SA is sticking to its bullish call on the US dollar as economic growth continues to outpace expectations.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/amundi-stands-by-bullish-dollar-call-on-strong-us-growth",
+      "published_at": "2026-12-04T04:19:12+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
+      "summary": "The Kremlin’s embrace of the transcript seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious",
       "source": "卫报",
-      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "published_at": "2026-12-04T00:57:33+08:00"
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+      "published_at": "2026-12-04T04:00:46+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split",
+      "summary": "New Zealand’s battered dollar is deepening an economic divide, with farmers and tourism operators thriving while urban businesses and consumers struggle with rising costs.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nz-is-on-sale-as-weak-kiwi-widens-rural-urban-economic-split",
+      "published_at": "2026-12-04T03:54:25+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+      "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+      "published_at": "2026-12-04T03:15:52+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "China develops light stealth fighter for both crewed and uncrewed missions",
+      "summary": "China is developing a new light stealth fighter designed to operate in both crewed and uncrewed configurations, with scale models of the aircraft revealed this week ahead of the Zhuhai air show.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
+      "published_at": "2026-12-04T03:15:33+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Scottish Budget 2027-28: What could you be paying in tax?",
+      "summary": "A guide to how your tax bill will affected by the latest Scottish government budget.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T03:07:34+08:00"
     },
     {
       "region": "欧洲",
@@ -152,124 +287,70 @@
       "summary": "UK oil major seeks to draw line under deadly accident that was one of industry’s worst ever environmental disasters",
       "source": "金融时报",
       "url": "https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40?syn-25a6b1a6=1",
-      "published_at": "2026-12-04T00:41:55+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Extreme weather to cost European regions €300bn in 2030, study shows",
-      "summary": "First comprehensive research on long-term effects reveals the cost of a single intense weather season mounts for years afterwards",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/c1003542-ebfb-47f9-a304-e72ff5a1dae0?syn-25a6b1a6=1",
-      "published_at": "2026-12-04T00:38:55+08:00"
+      "published_at": "2026-12-04T03:01:11+08:00"
     },
     {
       "region": "中国",
       "category": "社会",
-      "title": "Hong Kong warns of absconders ‘using disaster to stir up chaos’",
-      "summary": "Hong Kong authorities have called for vigilance in defending national security, accusing some absconders of “using disaster to stir up chaos” and inciting the public.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376780/hong-kong-warns-absconders-using-disaster-stir-chaos",
-      "published_at": "2026-12-04T00:37:46+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Alice Schroeder on Warren Buffett’s Legacy",
-      "summary": "Alice Schroeder, Warren Buffett’s authorized biographer and author of the definitive book on Buffett - \"The Snowball: Warren Buffett and the Business of Life,\" talks about her relationship with Buffett, how he wanted to",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-03/alice-schroeder-on-warren-buffett-s-legacy",
-      "published_at": "2026-12-04T00:35:35+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Armenia's EU ambitions clash with Russian economic ties, Putin tells Pashinyan at Moscow meeting",
-      "summary": "Putin told Pashinyan that Armenia cannot be a member of both the EU and the Eurasian Economic Union at the same time.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/pashinyan-and-putin-acknowledge-differences-but-vow-to-overcome-them-in-moscow-meeting",
-      "published_at": "2026-12-04T00:19:52+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
-      "summary": "The shift, though small, could have profound implications for the country’s self-image, economy and global standing if sustained in the years ahead.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
-      "published_at": "2026-12-04T00:15:43+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Trump’s Expired Tariffs Face Lawsuit for $31 Billion in Refunds",
-      "summary": "The Trump administration is facing a new legal challenge to compel US customs authorities to refund approximately $31 billion that businesses paid in global tariffs during a five-month period this year.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
-      "published_at": "2026-12-04T00:08:34+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Vatican panel criticises Catholic Church for ‘gaslighting’ abuse victims",
-      "summary": "The Vatican’s child protection commission on Thursday sharply criticised the Catholic Church’s efforts to help survivors of sexual abuse by clergy, saying in an internal review that victims often reported feeling",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/europe/article/3376778/vatican-panel-criticises-catholic-church-gaslighting-abuse-victims",
-      "published_at": "2026-12-04T00:02:36+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "黄仁勋周四证词有多处改动 共和党议员指责美副部长将监管职责“外包”英伟达",
-      "summary": "根据政客新闻网获得的一份副本显示，在美国参议院银行委员会于周四上午与英伟达首席执行官黄仁勋共同举行的这场备受瞩目的监督听证会之前，该委员会的民主党成员正传阅一份清单，列出了黄仁勋为众议院和参议院准备的证词之间的显著差异。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261203-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%91%A8%E5%9B%9B%E8%AF%81%E8%AF%8D%E6%9C%89%E5%A4%9A%E5%A4%84%E6%94%B9%E5%8A%A8-%E5%85%B1%E5%92%8C%E5%85%9A%E8%AE%AE%E5%91%98%E6%8C%87%E8%B4%A3%E7%BE%8E%E5%89%AF%E9%83%A8%E9%95%BF%E5%B0%86%E7%9B%91%E7%AE%A1%E8%81%8C%E8%B4%A3-%E5%A4%96%E5%8C%85-%E8%8B%B1%E4%BC%9F%E8%BE%BE",
-      "published_at": "2026-12-04T00:01:44+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Extreme weather this summer cost EU €112bn, double last year’s total, experts say",
-      "summary": "Annual loss from heat, drought and floods – made worse by climate breakdown – is expected to rise as damage accumulates Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the",
+      "title": "The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial",
+      "summary": "The leader’s state visit to Beijing highlights the remarkable transformation in his country’s international relations Kim Jong-un is a lucky man.",
       "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
-      "published_at": "2026-12-04T00:00:19+08:00"
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un",
+      "published_at": "2026-12-04T02:54:11+08:00"
     },
     {
       "region": "中国",
+      "category": "社会",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T02:53:03+08:00"
+    },
+    {
+      "region": "美国",
       "category": "科技",
-      "title": "MiniMax Unveils New AI Model Built to Run on Chinese Chips",
-      "summary": "MiniMax Group Inc. launched its latest foundation model, marking the first major upgrade from a Chinese lab since the US slapped new curbs on the country’s access to cutting-edge AI accelerators.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
-      "published_at": "2026-12-03T23:52:13+08:00"
+      "title": "美商务部长被指常阻挠对英伟达芯片走私调查 以至手下将调查转交FBI",
+      "summary": "据哥伦比亚广播公司（CBS）援引多位消息人士报导称，美国商务部调查人员在调查去年英伟达可疑芯片出口时，因受到卢特尼克（Howard Lutnick）部长等人的干预而感到极为沮丧，于是开始将调查转交联邦调查局（FBI）。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261203-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E8%A2%AB%E6%8C%87%E5%B8%B8%E9%98%BB%E6%8C%A0%E5%AF%B9%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E8%B5%B0%E7%A7%81%E7%9A%84%E8%B0%83%E6%9F%A5-%E4%BB%A5%E8%87%B3%E6%89%8B%E4%B8%8B%E5%B0%86%E8%B0%83%E6%9F%A5%E8%BD%AC%E4%BA%A4fbi",
+      "published_at": "2026-12-04T02:28:33+08:00"
     },
     {
-      "region": "美国",
+      "region": "欧洲",
       "category": "经济",
-      "title": "Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical",
-      "summary": "An 18-song live show, conceived by the Hallmark star Jonathan Bennett, will debut next year in Florida, with a national tour expected in 2028.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html",
-      "published_at": "2026-12-03T23:48:33+08:00"
+      "title": "'There's nothing tangible in this budget - it's performative empathy'",
+      "summary": "Scots on a range of incomes react to the Scottish Budget and how it will affect them",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T02:00:36+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Nick Train’s trust delivers worst performance in 26 years",
-      "summary": "UK fund manager admits his ‘patience has been tested’",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
-      "published_at": "2026-12-03T23:42:45+08:00"
-    },
-    {
-      "region": "欧洲",
+      "region": "中国",
       "category": "社会",
-      "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
-      "summary": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’ EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that",
+      "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+      "summary": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+      "published_at": "2026-12-04T01:55:38+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-04T01:49:22+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Leeds tram system could cost up to £5.1bn, double previous estimates",
+      "summary": "West Yorkshire mayor defends plan despite authority’s business case showing buses would be £1bn cheaper The Leeds tram could cost up to £5.1bn, double previous estimates, according to figures laid out in a full business",
       "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-      "published_at": "2026-12-03T23:39:28+08:00"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds",
+      "published_at": "2026-12-04T01:38:54+08:00"
     },
     {
       "region": "中国",
@@ -279,33 +360,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
       "published_at": "2026-12-03T23:37:09+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
-      "summary": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-      "published_at": "2026-12-03T23:29:50+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-      "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Europe live – latest updates Russia has bombed Kyiv for the third day in a row, striking a shopping",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-      "published_at": "2026-12-03T23:20:28+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "The Briefing Room",
-      "summary": "David Aaronovitch looks at what's wrong with the UK's rental sector.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-03T23:17:00+08:00"
     },
     {
       "region": "欧洲",
@@ -335,42 +389,6 @@
       "published_at": "2026-12-03T22:50:00+08:00"
     },
     {
-      "region": "中国",
-      "category": "政治",
-      "title": "张伦看台湾“九合一”选举：“洋流”出现是民进党的一次重要调整",
-      "summary": "2026台湾“九合一”选举11月28日落下帷幕。在这次涉及全台湾6个直辖市和16个县市首长的选举动员中，最引人瞩目的选战就是台北市长争夺战。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE/20261203-%E5%BC%A0%E4%BC%A6%E7%9C%8B%E5%8F%B0%E6%B9%BE-%E4%B9%9D%E5%90%88%E4%B8%80-%E9%80%89%E4%B8%BE-%E6%B4%8B%E6%B5%81-%E5%87%BA%E7%8E%B0%E6%98%AF%E6%B0%91%E8%BF%9B%E5%85%9A%E7%9A%84%E4%B8%80%E6%AC%A1%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4",
-      "published_at": "2026-12-03T22:48:22+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "德国成近期第六个驻乌外交机构遭袭国家，波兰提议北约拦截俄导弹，美警告战争外溢",
-      "summary": "当地时间12月2日，俄罗斯对乌克兰首都基辅发动无人机袭击，一架无人机在市中心德国驻乌克兰大使馆附近坠落，造成外交机构建筑受损。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261203-%E4%BF%84%E8%A2%AD%E5%87%BB%E6%B3%A2%E5%8F%8A%E5%A4%9A%E5%9B%BD%E9%A9%BB%E4%B9%8C%E6%9C%BA%E6%9E%84%EF%BC%8C%E6%B3%A2%E5%85%B0%E6%8F%90%E8%AE%AE%E5%8C%97%E7%BA%A6%E6%8B%A6%E6%88%AA%E4%BF%84%E5%AF%BC%E5%BC%B9%EF%BC%8C%E7%BE%8E%E8%AD%A6%E5%91%8A%E6%88%98%E4%BA%89%E5%A4%96%E6%BA%A2",
-      "published_at": "2026-12-03T22:33:07+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "北京指日方在海空领域侵权挑衅 东京称无法接受，强调自卫队依法专业",
-      "summary": "中国外交部发言人毛宁在周四的例行记者会上应询时表示，“针对近期日方在海空领域的侵权挑衅行为，中方提出了交涉，日方对此是清楚的。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261203-%E5%8C%97%E4%BA%AC%E6%8C%87%E6%97%A5%E6%96%B9%E5%9C%A8%E6%B5%B7%E7%A9%BA%E9%A2%86%E5%9F%9F%E4%BE%B5%E6%9D%83%E6%8C%91%E8%A1%85-%E4%B8%9C%E4%BA%AC%E7%A7%B0%E6%97%A0%E6%B3%95%E6%8E%A5%E5%8F%97%EF%BC%8C%E5%BC%BA%E8%B0%83%E8%87%AA%E5%8D%AB%E9%98%9F%E4%BE%9D%E6%B3%95%E4%B8%93%E4%B8%9A",
-      "published_at": "2026-12-03T22:32:31+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "德驻基辅使馆受损 德国外交部召见俄罗斯大使",
-      "summary": "乌克兰首都基辅市中心周三被俄罗斯无人机袭击，位于附近的德国大使馆也受到损坏影响，周四下午，德国外交部召见了俄罗斯大使。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德驻基辅使馆受损-德国外交部召见俄罗斯大使/a-80132061?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-03T22:17:00+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "科技",
       "title": "Will Britain’s economic recovery last? Q&A",
@@ -381,30 +399,12 @@
     },
     {
       "region": "中国",
-      "category": "科技",
-      "title": "英伟达A800据报被用于训练一中国卫星AI模型 伊朗用该卫星监视美军设施",
-      "summary": "据美国消费者新闻与商业频道（CNBC）根据其审阅的文件报导称，英伟达的人工智能芯片曾被用于训练一颗由伊朗方面拥有的中国卫星的人工智能系统，该卫星曾目标中东的美军基地。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261203-%E8%8B%B1%E4%BC%9F%E8%BE%BEa800%E6%8D%AE%E6%8A%A5%E8%A2%AB%E7%94%A8%E4%BA%8E%E8%AE%AD%E7%BB%83%E4%B8%80%E4%B8%AD%E5%9B%BD%E5%8D%AB%E6%98%9Fai%E6%A8%A1%E5%9E%8B-%E4%BC%8A%E6%9C%97%E7%94%A8%E8%AF%A5%E5%8D%AB%E6%98%9F%E7%9B%91%E8%A7%86%E7%BE%8E%E5%86%9B%E8%AE%BE%E6%96%BD",
-      "published_at": "2026-12-03T20:55:05+08:00"
-    },
-    {
-      "region": "中国",
       "category": "经济",
       "title": "Back to business: Kim Jong-un pivots to economic playbook during state visit to China",
       "summary": "North Korean leader Kim Jong-un revived the economic focus of his earlier trips to China by capping his first state visit with a stop in Tianjin to look at urban development and living standards.",
       "source": "南华早报",
       "url": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
       "published_at": "2026-12-03T20:38:22+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "太空不再和平 德国斥巨资研发太空进攻武器",
-      "summary": "德国联邦政府计划今年内投资数十亿欧元用于太空进攻性武器研发，其中一款地基激光反卫星系统，可从地面摧毁外空卫星。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/太空不再和平-德国斥巨资研发太空进攻武器/a-80129531?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-03T20:38:00+08:00"
     }
   ]
 }
