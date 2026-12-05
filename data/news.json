@@ -1,59 +1,239 @@
 {
-  "updated_at": "2026-12-06T00:29:38+08:00",
+  "updated_at": "2026-12-06T06:26:06+08:00",
   "items": [
     {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "德前副总理称访华期间酒店床边发现20年前的未公开合影",
-      "summary": "曾担任德国副总理兼经济和气候保护部部长的前绿党政治家哈贝克（Robert Habeck）在一档周六上线的博客节目中讲述了他在任期间的两件亲身经历。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261205-%E5%BE%B7%E5%89%8D%E5%89%AF%E6%80%BB%E7%90%86%E7%A7%B0%E8%AE%BF%E5%8D%8E%E6%9C%9F%E9%97%B4%E9%85%92%E5%BA%97%E5%BA%8A%E8%BE%B9%E5%8F%91%E7%8E%B020%E5%B9%B4%E5%89%8D%E7%9A%84%E6%9C%AA%E5%85%AC%E5%BC%80%E5%90%88%E5%BD%B1",
-      "published_at": "2026-12-06T00:25:16+08:00"
+      "region": "美国",
+      "category": "社会",
+      "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
+      "summary": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
+      "published_at": "2026-12-06T06:19:08+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-      "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-      "published_at": "2026-12-06T00:23:16+08:00"
+      "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+      "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+      "published_at": "2026-12-06T06:14:57+08:00"
     },
     {
       "region": "美国",
-      "category": "科技",
-      "title": "Why Growing AI Adoption Raises Alarms About Privacy",
-      "summary": "After a court battle, Alphabet Inc.’s Google won approval in November to pay $10 million for a trove of internal data from bankrupt Spirit Airlines — including employee emails, Microsoft Teams chats and calendars — that",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
-      "published_at": "2026-12-06T00:00:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
-      "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
-      "published_at": "2026-12-05T23:56:01+08:00"
+      "category": "经济",
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "published_at": "2026-12-06T06:08:10+08:00"
     },
     {
       "region": "中国",
       "category": "社会",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T23:39:33+08:00"
+      "published_at": "2026-12-06T06:02:07+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
+      "summary": "Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
+      "published_at": "2026-12-06T05:57:47+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T05:48:29+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
+      "summary": "Investigators are examining several possible causes for the strike in the Strait of Hormuz on Friday, officials said. A leading theory is that another U.S.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html",
+      "published_at": "2026-12-06T05:45:44+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Why UK and China are better off cooperating on financial services",
+      "summary": "Speaking as a South African serving as lord mayor of the City of London, the origin of Standard Chartered resonates with me.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3376712/why-uk-and-china-are-better-cooperating-financial-services",
+      "published_at": "2026-12-06T05:30:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "published_at": "2026-12-06T05:18:36+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+      "summary": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases by the world’s biggest central banks as policymakers crank up efforts to contain inflation.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+      "published_at": "2026-12-06T05:00:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T04:56:26+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "胡德堡基地枪击案罪犯哈桑已于12月5日被执行死刑",
+      "summary": "周六，尼达尔·哈桑（Nidal Hasan）被执行死刑，他因2009年在德克萨斯州胡德堡枪杀13人而被定罪。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E8%83%A1%E5%BE%B7%E5%A0%A1%E5%9F%BA%E5%9C%B0%E6%9E%AA%E5%87%BB%E6%A1%88%E7%BD%AA%E7%8A%AF%E5%93%88%E6%A1%91%E5%B7%B2%E4%BA%8E12%E6%9C%885%E6%97%A5%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+      "published_at": "2026-12-06T04:53:41+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "特朗普：不赴美设厂企业恐面临300%的关税",
+      "summary": "美国总统特朗普威胁称，将对未在美国建厂却向美国销售产品的外国公司征收高达300%的关税。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8D%E8%B5%B4%E7%BE%8E%E8%AE%BE%E5%8E%82%E4%BC%81%E4%B8%9A%E6%81%90%E9%9D%A2%E4%B8%B4300-%E7%9A%84%E5%85%B3%E7%A8%8E",
+      "published_at": "2026-12-06T04:49:08+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "巴基斯坦向澳大利亚和南非表示哀悼",
+      "summary": "巴基斯坦总理夏巴兹·谢里夫周六就该国西南部一处矿场发生的袭击和劫持事件向澳大利亚和南非表示慰问，该事件造成三名外国公民死亡，一名澳大利亚人；",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261205-%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%90%91%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%92%8C%E5%8D%97%E9%9D%9E%E8%A1%A8%E7%A4%BA%E5%93%80%E6%82%BC",
+      "published_at": "2026-12-06T04:46:55+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "莱昂·马尔尚在四项比赛中均打破世界纪录",
+      "summary": "12月5日，首次挑战短池世锦赛的巴黎奥运会四金得主马尔尚在男子400米混合泳决赛中，以3分52秒23的成绩，超过四秒半的优势强势夺冠，甚至将日本好手松下知之两个月前刚创造的世界纪录提升超过两秒。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261205-%E8%8E%B1%E6%98%82%C2%B7%E9%A9%AC%E5%B0%94%E5%B0%9A%E5%9C%A8%E5%9B%9B%E9%A1%B9%E6%AF%94%E8%B5%9B%E4%B8%AD%E5%9D%87%E6%89%93%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95",
+      "published_at": "2026-12-06T04:43:56+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "中国国际航空航天博览会即将开幕",
+      "summary": "在第十六届中国国际航空航天博览会（定于2026年12月7日至13日在广东珠海举行）的前期演练与现场亮相中，陆军航空兵机降突击队骑乘的轻型折叠电动越野摩托意外走红，被称为本届航展的“最萌座驾”。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%8D%9A%E8%A7%88%E4%BC%9A%E5%8D%B3%E5%B0%86%E5%BC%80%E5%B9%95",
+      "published_at": "2026-12-06T04:41:23+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "枪杀美医保巨头总裁枪手请求法官不要重判他",
+      "summary": "枪杀美国联合健康保险（UnitedHealthcare）公司总裁汤普森的28岁男子曼吉奥内（Luigi Mangione），在认罪后请求法官判他不超过25年监禁。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E6%9E%AA%E6%9D%80%E7%BE%8E%E5%8C%BB%E4%BF%9D%E5%B7%A8%E5%A4%B4%E6%80%BB%E8%A3%81%E6%9E%AA%E6%89%8B%E8%AF%B7%E6%B1%82%E6%B3%95%E5%AE%98%E4%B8%8D%E8%A6%81%E9%87%8D%E5%88%A4%E4%BB%96",
+      "published_at": "2026-12-06T04:36:43+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
+      "summary": "Addressing the Doha Forum in Qatar, Syria's president presented his country as an emerging destination for investment and energy transit, while Turkey called for greater regional security cooperation and Russia",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow",
+      "published_at": "2026-12-06T04:21:20+08:00"
     },
     {
       "region": "美国",
       "category": "市场",
-      "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
-      "summary": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-      "published_at": "2026-12-05T23:37:42+08:00"
+      "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+      "summary": "After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+      "published_at": "2026-12-06T04:00:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "summary": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+      "published_at": "2026-12-06T03:59:07+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "调查：中国与西欧几乎并列非洲青年海外首选",
+      "summary": "根据美国顾问公司PSB Insights本周公布的一项调查，中国几乎已经与西欧并列，成为非洲年轻人出国求学和就业最向往的目的地之一。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261205-%E8%B0%83%E6%9F%A5-%E4%B8%AD%E5%9B%BD%E4%B8%8E%E8%A5%BF%E6%AC%A7%E5%87%A0%E4%B9%8E%E5%B9%B6%E5%88%97%E9%9D%9E%E6%B4%B2%E9%9D%92%E5%B9%B4%E6%B5%B7%E5%A4%96%E9%A6%96%E9%80%89",
+      "published_at": "2026-12-06T03:07:04+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "德国外长瓦德富尔访问巴基斯坦和中国",
+      "summary": "据德国广播电台报道：德国外长约翰·瓦德富尔（Johann Wadephul）周六启程前往巴基斯坦和中国进行访问。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261205-%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E7%93%A6%E5%BE%B7%E5%AF%8C%E5%B0%94%E8%AE%BF%E9%97%AE%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%92%8C%E4%B8%AD%E5%9B%BD",
+      "published_at": "2026-12-06T02:59:42+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "中国高速公路隧道火灾致26人死亡",
+      "summary": "在中国福建省，一辆高速公路隧道发生火灾，造成26人死亡。事故原因是，一辆重型半挂货车在隧道内行驶时轮胎起火，距离隧道出口约600米。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E4%B8%AD%E5%9B%BD%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "published_at": "2026-12-06T02:38:23+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "黄仁勋国会宣誓作证逾260次称“不记得”或“不知道”",
+      "summary": "根据美国众议院公布的黃仁勳聽證會逐字稿，黄仁勋在长达数小时的問詢中，多次表示“不记得”或“不知道”。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%BD%E4%BC%9A%E5%AE%A3%E8%AA%93%E4%BD%9C%E8%AF%81%E9%80%BE260%E6%AC%A1%E7%A7%B0-%E4%B8%8D%E8%AE%B0%E5%BE%97-%E6%88%96-%E4%B8%8D%E7%9F%A5%E9%81%93",
+      "published_at": "2026-12-06T02:22:16+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
+      "summary": "Pakistan’s government said Saturday that security forces killed all seven gunmen who attacked a copper and gold mining camp in the southwestern province of Balochistan.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
+      "published_at": "2026-12-06T01:42:49+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+      "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments Payments to farmers in England for restoring nature could be cut under plans to clamp down on",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "published_at": "2026-12-06T01:00:31+08:00"
     },
     {
       "region": "中国",
@@ -66,30 +246,12 @@
     },
     {
       "region": "美国",
-      "category": "科技",
-      "title": "英伟达重查在台受管制产品部分出货是否符合美国法规",
-      "summary": "英伟达表示，正在重新评估其在台湾的部分产品出货是否符合美国法律规定。此前，该公司因其最先进的人工智能芯片在美方出口限制下仍流入中国，而面临日益严格的审查。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261205-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%87%8D%E6%9F%A5%E5%9C%A8%E5%8F%B0%E5%8F%97%E7%AE%A1%E5%88%B6%E4%BA%A7%E5%93%81%E9%83%A8%E5%88%86%E5%87%BA%E8%B4%A7%E6%98%AF%E5%90%A6%E7%AC%A6%E5%90%88%E7%BE%8E%E5%9B%BD%E6%B3%95%E8%A7%84",
-      "published_at": "2026-12-05T23:28:43+08:00"
-    },
-    {
-      "region": "美国",
       "category": "政治",
       "title": "黄仁勋闭门问询笔录公布 特朗普一边力挺一边松口",
       "summary": "黄仁勋在国会遭两党严厉质询后，特朗普继续为他辩护，称没看到任何犯罪行为，但也说他的去留“主要取决于参议员”。",
       "source": "德国之声",
       "url": "https://www.dw.com/zh/黄仁勋闭门问询笔录公布-特朗普一边力挺一边松口/a-80150211?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2026-12-05T23:26:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "published_at": "2026-12-05T23:23:35+08:00"
     },
     {
       "region": "欧洲",
@@ -101,22 +263,13 @@
       "published_at": "2026-12-05T23:20:27+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T23:11:37+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
-      "summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad will shoot him to death at Fort Hood, Texas, on Saturday.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
-      "published_at": "2026-12-05T23:10:03+08:00"
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+      "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine,",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+      "published_at": "2026-12-05T23:11:25+08:00"
     },
     {
       "region": "中国",
@@ -126,33 +279,6 @@
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
       "published_at": "2026-12-05T23:03:56+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Trump names Michael Waltz as White House press secretary",
-      "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-      "published_at": "2026-12-05T23:01:02+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Apple's First Product(RED) Collection in Years Leaves Some Fans Wanting More",
-      "summary": "Bloomberg got hands-on with the new special-edition devices, which some customers say are too understated compared with earlier efforts.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/apple-s-first-product-red-collection-in-years-leaves-some-fans-wanting-more",
-      "published_at": "2026-12-05T23:00:37+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
-      "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
-      "published_at": "2026-12-05T23:00:01+08:00"
     },
     {
       "region": "欧洲",
@@ -165,21 +291,12 @@
     },
     {
       "region": "中国",
-      "category": "社会",
-      "title": "中国海警中建舰向监视中方科考船的菲海警巡逻舰发射水炮",
-      "summary": "菲律宾海岸警卫队表示，周六上午，一艘中国海警舰在北伊罗戈省外海向菲海岸警卫队的“特蕾莎·马格巴努亚”号巡逻舰发射水炮，旨在将其与在场的一艘中国科考船隔开。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261205-%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%AD%A6%E4%B8%AD%E5%BB%BA%E8%88%B0%E5%90%91%E7%9B%91%E8%A7%86%E4%B8%AD%E6%96%B9%E7%A7%91%E8%80%83%E8%88%B9%E7%9A%84%E8%8F%B2%E6%B5%B7%E8%AD%A6%E5%B7%A1%E9%80%BB%E8%88%B0%E5%8F%91%E5%B0%84%E6%B0%B4%E7%82%AE",
-      "published_at": "2026-12-05T22:18:26+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
-      "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
-      "published_at": "2026-12-05T22:07:48+08:00"
+      "category": "政治",
+      "title": "Hong Kong to expand initiatives to attract international students, talent to city",
+      "summary": "Hong Kong will step up the scale and reach of its initiatives to attract international students and talent, while harnessing its growing global alumni network to promote the city as a destination for study and research,",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3376987/hong-kong-expand-initiatives-attract-international-students-talent-city",
+      "published_at": "2026-12-05T22:37:22+08:00"
     },
     {
       "region": "欧洲",
@@ -200,33 +317,6 @@
       "published_at": "2026-12-05T22:00:09+08:00"
     },
     {
-      "region": "美国",
-      "category": "经济",
-      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-      "summary": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-      "published_at": "2026-12-05T21:49:59+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
-      "summary": "Named after the Frankish ruler Charlemagne, the annual award recognises individuals who have made significant contributions to European unity and cooperation.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties",
-      "published_at": "2026-12-05T21:49:23+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
-      "summary": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-      "published_at": "2026-12-05T21:47:08+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "科技",
       "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
@@ -245,15 +335,6 @@
       "published_at": "2026-12-05T21:21:48+08:00"
     },
     {
-      "region": "美国",
-      "category": "经济",
-      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-      "summary": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-      "published_at": "2026-12-05T21:13:49+08:00"
-    },
-    {
       "region": "中国",
       "category": "市场",
       "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
@@ -261,24 +342,6 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
       "published_at": "2026-12-05T21:06:29+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-      "published_at": "2026-12-05T21:03:12+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-      "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-      "published_at": "2026-12-05T21:01:34+08:00"
     },
     {
       "region": "欧洲",
@@ -290,24 +353,6 @@
       "published_at": "2026-12-05T21:00:27+08:00"
     },
     {
-      "region": "美国",
-      "category": "经济",
-      "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-      "summary": "Team owners have different incentives.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
-      "published_at": "2026-12-05T21:00:07+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "英军情六处负责人呼吁与中国建立AI危机热线、通报相关事件",
-      "summary": "面对或将很快脱离人类控制的人工智能（AI）模型带来的“前所未有的危险”，英国军情六处（MI6）负责人梅特雷韦利（Blaise Metreweli）呼吁在西方与中国之间设立一条国际人工智能危机热线。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261205-%E8%8B%B1%E5%86%9B%E6%83%85%E5%85%AD%E5%A4%84%E8%B4%9F%E8%B4%A3%E4%BA%BA%E5%91%BC%E5%90%81%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%BB%BA%E7%AB%8Bai%E5%8D%B1%E6%9C%BA%E7%83%AD%E7%BA%BF-%E9%80%9A%E6%8A%A5%E7%9B%B8%E5%85%B3%E4%BA%8B%E4%BB%B6",
-      "published_at": "2026-12-05T20:25:21+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "经济",
       "title": "Community cafe tackles food poverty and isolation",
@@ -317,22 +362,13 @@
       "published_at": "2026-12-05T20:20:06+08:00"
     },
     {
-      "region": "中国",
-      "category": "社会",
-      "title": "福建隧道火灾致26死：货车司机弃燃车逃离",
-      "summary": "中国福建省一处公路隧道周五深夜发生火灾，造成至少26人罹难。一辆重型货车轮胎起火后，司机弃燃车逃离，大火蔓延产生大量浓烟，困于隧道内的公交车乘客多数烟熏致死。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/福建隧道火灾致26死：货车司机弃燃车逃离/a-80149354?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-05T20:13:00+08:00"
-    },
-    {
       "region": "欧洲",
-      "category": "社会",
-      "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
-      "summary": "More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasion nearly five years ago, the head of the UK’s foreign intelligence agency said Saturday.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
-      "published_at": "2026-12-05T20:11:43+08:00"
+      "category": "科技",
+      "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+      "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill?",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+      "published_at": "2026-12-05T20:00:27+08:00"
     },
     {
       "region": "欧洲",
@@ -354,15 +390,6 @@
     },
     {
       "region": "欧洲",
-      "category": "政治",
-      "title": "德国外长访华前喊话：用对俄影响力结束战争",
-      "summary": "德国外长瓦德富尔启程访问巴基斯坦和中国前呼吁，对俄罗斯总统普京有影响力的国家，应运用影响力结束俄罗斯对乌克兰的侵略战争。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德国外长访华前喊话：用对俄影响力结束战争/a-80148797?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-05T19:01:00+08:00"
-    },
-    {
-      "region": "欧洲",
       "category": "市场",
       "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
       "summary": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.",
@@ -378,33 +405,6 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-05T18:59:40+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-      "summary": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "published_at": "2026-12-05T18:16:42+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
-      "summary": "Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
-      "published_at": "2026-12-05T17:45:02+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "加拿大境内中国非法“海外警务站”死灰复燃 议员促仿效美国严肃处理",
-      "summary": "随着加拿大与中国的关系改善，加拿大民间亦开始担心，以往中国渗透加拿大的情况会否死灰复燃。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%A2%83%E5%86%85%E4%B8%AD%E5%9B%BD%E9%9D%9E%E6%B3%95-%E6%B5%B7%E5%A4%96%E8%AD%A6%E5%8A%A1%E7%AB%99-%E6%AD%BB%E7%81%B0%E5%A4%8D%E7%87%83-%E8%AE%AE%E5%91%98%E4%BF%83%E4%BB%BF%E6%95%88%E7%BE%8E%E5%9B%BD%E4%B8%A5%E8%82%83%E5%A4%84%E7%90%86",
-      "published_at": "2026-12-05T17:27:23+08:00"
     }
   ]
 }
