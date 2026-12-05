@@ -1,77 +1,275 @@
 {
-  "updated_at": "2026-12-05T06:40:35+08:00",
+  "updated_at": "2026-12-05T12:39:31+08:00",
   "items": [
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
-      "summary": "There was little information about the violence, which left the victim lying in a parking lot as law enforcement officers treated him.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
-      "published_at": "2026-12-05T06:39:40+08:00"
-    },
-    {
-      "region": "美国",
+      "region": "中国",
       "category": "科技",
-      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-      "published_at": "2026-12-05T06:32:18+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Here’s the latest.",
-      "summary": "Here’s the latest.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/heres-the-latest",
-      "published_at": "2026-12-05T06:31:05+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
-      "summary": "Chip group says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-      "published_at": "2026-12-05T06:28:41+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
-      "summary": "Nvidia Corp.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
-      "published_at": "2026-12-05T06:25:20+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-      "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-      "published_at": "2026-12-05T06:22:46+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Expecting Legislation Fighting Chip Smuggling: Kilcrease",
-      "summary": "Emily Kilcrease, Senior Fellow and Director of the Energy, Economics, and Security Program at the Center for a New American Security, says it is no surprise that China is trying to access sensitive U.S.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/expecting-legislation-fighting-chip-smuggling-kilcrease-video",
-      "published_at": "2026-12-05T06:20:59+08:00"
+      "title": "Should AI critique writing and check uniforms in Hong Kong schools?",
+      "summary": "A growing number of Hong Kong secondary schools are integrating AI into classrooms, using the technology to analyse exam weaknesses, help students draft homework critically and even check uniforms.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3376930/should-ai-critique-writing-and-check-uniforms-hong-kong-schools",
+      "published_at": "2026-12-05T12:26:49+08:00"
     },
     {
       "region": "中国",
       "category": "社会",
-      "title": "Chinese Princeton PhD student Eva Yi Xie released from ICE custody after judge’s ruling",
-      "summary": "A Chinese neuroscience researcher at Princeton University has been released from US Immigration and Customs Enforcement (ICE) custody after a federal judge’s ruling on Thursday.",
+      "title": "3 suspects wanted by police for allegedly robbing man of HK$200,000 watch and cash",
+      "summary": "Hong Kong police are on the hunt for three suspects who robbed a man of a HK$200,000 (US$25,500) luxury watch and HK$6,000 in cash while threatening him with a knife and hammer.",
       "source": "南华早报",
-      "url": "https://www.scmp.com/news/us/article/3376942/chinese-princeton-phd-student-released-ice-custody-after-judges-ruling",
-      "published_at": "2026-12-05T06:14:40+08:00"
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376955/3-suspects-wanted-police-allegedly-robbing-man-hk200000-watch-and-cash",
+      "published_at": "2026-12-05T12:23:38+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Florida's Moriah Murray says she was physically attacked in fight involving teammates",
+      "summary": "Murray says videos show only the end of incident Florida dismissed three players after Monday fight Weathersby and Jones say they tried to defuse fight Florida guard Moriah Murray said she was physically attacked during",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/dec/04/florida-gators-womens-basketball-moriah-murray-altercation",
+      "published_at": "2026-12-05T12:16:40+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Hong Kong accountant institute hacked, data of 110,000 current, ex-members leaked",
+      "summary": "The personal data of 110,000 current and former members of the Hong Kong Institute of Certified Public Accountants has been leaked in a cybersecurity breach, the latest in a spate of recent attacks which one lawmaker",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked",
+      "published_at": "2026-12-05T12:06:17+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "How Chinese suppliers are helping African countries develop domestic defence industries",
+      "summary": "African governments are increasingly turning to Chinese military suppliers to help develop their defence industries, with deals ranging from maintenance plants, producing ammunition and equipment to plans for building",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376887/how-chinese-suppliers-are-helping-african-countries-develop-domestic-defence-industries",
+      "published_at": "2026-12-05T12:00:11+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "Myanmar’s generals woo foreign capitals, but legitimacy eludes them",
+      "summary": "In 2021, when Myanmar’s military commander staged a coup, many of the country’s democratically elected leaders fled.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/week-asia/opinion/article/3376876/myanmars-generals-woo-foreign-capitals-legitimacy-eludes-them",
+      "published_at": "2026-12-05T12:00:09+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Billie Holiday Receives Posthumous Pardon From Trump",
+      "summary": "The jazz singer was the most famous of a number of drug offenders to whom Mr. Trump granted clemency this week.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
+      "published_at": "2026-12-05T11:59:58+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T11:57:42+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+      "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+      "published_at": "2026-12-05T11:49:54+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T11:48:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Key Takeaways From Jensen Huang’s 11-Hour Hearing Transcript",
+      "summary": "The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang and four US House lawmakers has been publicly released.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript",
+      "published_at": "2026-12-05T11:47:11+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 200 times in closed-door testimony",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T11:44:06+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "summary": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "published_at": "2026-12-05T11:37:41+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
+      "summary": "Wes Streeting says recent incursion of Russian missiles into Poland ‘extremely serious’.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+      "published_at": "2026-12-05T11:30:20+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
+      "summary": "Nvidia Corp.’s rough week ended on a particularly painful note Friday, with revelations about its financial reporting, board investigations and unflattering congressional testimony signaling that the company’s crisis is",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis",
+      "published_at": "2026-12-05T11:17:33+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+      "summary": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+      "published_at": "2026-12-05T11:15:20+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Retirement anxiety: China’s challenge grows as workers fear pensions won’t meet needs",
+      "summary": "For Wang Xiaowu, a 60-year-old former property company manager in the central Chinese province of Anhui, retirement has brought more time to enjoy life – but also a lower-than-expected pension that has raised concerns",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376851/retirement-anxiety-chinas-challenge-grows-workers-fear-pensions-wont-meet-needs",
+      "published_at": "2026-12-05T11:00:14+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Major sails pitch: Hong Kong yacht economy draws overseas, mainland Chinese builders",
+      "summary": "A British luxury motor yacht manufacturer is eyeing the Chinese market after establishing its first Asian outpost in Hong Kong, as the city looks to build a yacht economy to boost high-end spending.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376951/major-sails-pitch-hong-kong-yacht-economy-draws-overseas-mainland-chinese-builders",
+      "published_at": "2026-12-05T10:32:54+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+      "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "published_at": "2026-12-05T10:32:25+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent",
+      "summary": "This essay was published in the China Future Tech newsletter, a free weekly look at the SCMP’s in-depth coverage of EVs, AI, semiconductors, aerospace, robotics and biomedicine. Sign up for free here!",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent",
+      "published_at": "2026-12-05T10:10:34+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says",
+      "summary": "At least 22 people were killed after a truck caught fire inside a highway tunnel in southeastern China, trapping vehicles behind it, according to state broadcaster China Central Television.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+      "published_at": "2026-12-05T10:07:25+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T09:32:28+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "New chief of outlying Taiwanese island Quemoy wastes no time in reaching out to Beijing",
+      "summary": "A Taiwanese lawmaker travelled to Beijing just two days after she was elected as head of a small island near the Chinese mainland to meet senior officials and pitch an economic wish list.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/politics/article/3376909/new-chief-outlying-taiwanese-island-quemoy-wastes-no-time-reaching-out-beijing",
+      "published_at": "2026-12-05T09:00:13+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Tech Now",
+      "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-05T09:00:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "summary": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "published_at": "2026-12-05T08:28:51+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Houthi Missile Debris Injures 4 in Riyadh, Eisenkot Faces Sunday Deadline",
+      "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/houthi-missile-debris-injures-4-in-riyadh-eisenkot-faces-sunday-deadline",
+      "published_at": "2026-12-05T08:21:58+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+      "summary": "This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+      "published_at": "2026-12-05T08:13:10+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+      "summary": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party The mayor of Hull and East Yorkshire, Luke Campbell, has quit Reform UK due to",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
+      "published_at": "2026-12-05T08:11:21+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "在中国，智能手机已成消费者购买美妆产品的第一家“商店”",
+      "summary": "法国世界报周五刊出的一篇文章表示，在中国的美妆市场上，数字化已经成为推动该行业发展的核心力量。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261205-%E5%9C%A8%E4%B8%AD%E5%9B%BD%EF%BC%8C%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%E5%B7%B2%E6%88%90%E6%B6%88%E8%B4%B9%E8%80%85%E8%B4%AD%E4%B9%B0%E7%BE%8E%E5%A6%86%E4%BA%A7%E5%93%81%E7%9A%84%E7%AC%AC%E4%B8%80%E5%AE%B6-%E5%95%86%E5%BA%97",
+      "published_at": "2026-12-05T08:00:31+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+      "summary": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’ Thousands of former miners will receive higher pensions after the government agreed to release £1.2bn to their",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+      "published_at": "2026-12-05T07:38:44+08:00"
     },
     {
       "region": "中国",
@@ -83,58 +281,13 @@
       "published_at": "2026-12-05T06:03:36+08:00"
     },
     {
-      "region": "美国",
-      "category": "经济",
-      "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-      "summary": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-      "published_at": "2026-12-05T06:01:05+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Nvidia Delays SEC Report, Cites Weaknesses in Internal Controls",
-      "summary": "Nvidia Corp. delayed its quarterly filing with the US Securities and Exchange Commission, citing “material weaknesses in its internal control over financial reporting.”",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
-      "published_at": "2026-12-05T05:54:49+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
-      "summary": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
-      "published_at": "2026-12-05T05:53:34+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-      "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-      "published_at": "2026-12-05T05:42:58+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
-      "summary": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-      "published_at": "2026-12-05T05:12:38+08:00"
-    },
-    {
       "region": "中国",
       "category": "科技",
-      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
+      "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
       "summary": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.",
       "source": "纽约时报",
       "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-      "published_at": "2026-12-05T05:06:06+08:00"
+      "published_at": "2026-12-05T05:06:07+08:00"
     },
     {
       "region": "美国",
@@ -209,24 +362,6 @@
       "published_at": "2026-12-05T04:25:27+08:00"
     },
     {
-      "region": "美国",
-      "category": "科技",
-      "title": "比特币自2024年8月以来首次跌破50,000美元",
-      "summary": "周五，比特币跌破象征性的5万美元大关，再次遭受重创，这与人们对人工智能（AI）崛起背景下加密货币加密技术的担忧有关。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E6%AF%94%E7%89%B9%E5%B8%81%E8%87%AA2024%E5%B9%B48%E6%9C%88%E4%BB%A5%E6%9D%A5%E9%A6%96%E6%AC%A1%E8%B7%8C%E7%A0%B450-000%E7%BE%8E%E5%85%83",
-      "published_at": "2026-12-05T04:23:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
-      "summary": "Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
-      "published_at": "2026-12-05T04:22:24+08:00"
-    },
-    {
       "region": "中国",
       "category": "科技",
       "title": "Jensen Huang’s Testimony Reveals Blind Spot on China",
@@ -238,47 +373,11 @@
     {
       "region": "欧洲",
       "category": "经济",
-      "title": "State pension and child maintenance sites back online after cyber-attack",
-      "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T03:29:18+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
-      "summary": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in",
+      "title": "Burnham delays water industry bill after demanding route to public ownership",
+      "summary": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the",
       "source": "卫报",
-      "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
-      "published_at": "2026-12-05T03:14:04+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Christine Lagarde elected as next World Economic Forum chair",
-      "summary": "The World Economic Forum (WEF) on Friday chose outgoing ⁠European Central Bank chief Christine Lagarde as ⁠its next chair, handing command of the forum’s ⁠annual gathering in Davos to a consummate insider of the world’s",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/europe/article/3376936/christine-lagarde-elected-next-world-economic-forum-chair",
-      "published_at": "2026-12-05T02:50:35+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-      "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-      "published_at": "2026-12-05T02:49:14+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-      "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-      "published_at": "2026-12-05T02:38:47+08:00"
+      "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+      "published_at": "2026-12-05T03:37:56+08:00"
     },
     {
       "region": "欧洲",
@@ -288,78 +387,6 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-05T02:26:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
-      "summary": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
-      "published_at": "2026-12-05T02:17:50+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
-      "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
-      "published_at": "2026-12-05T02:12:21+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Girl dies after incident on small boat trying to cross Channel",
-      "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-      "published_at": "2026-12-05T02:08:58+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Race to find new home for town centre post office",
-      "summary": "Post Office says it may take six months to replace a branch within TG Jones, which is due to close.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T02:04:45+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-      "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK , has been",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-      "published_at": "2026-12-05T01:33:32+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-      "summary": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-      "published_at": "2026-12-05T01:15:03+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Shipwreck off Cuba’s north coast kicks off ‘treasure’ hunt",
-      "summary": "Thousands of Cubans flocked this week to a stretch of beach west of Havana strewn with everything ⁠from chocolate gold coins to beer cans, Marlboro ⁠cigarettes and rechargeable fans after a containership sank three",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/americas/article/3376932/shipwreck-cubas-north-coast-kicks-treasure-hunt",
-      "published_at": "2026-12-05T01:04:50+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Hong Kong considers free cyber scans for medical institutions using eHealth system",
-      "summary": "Hong Kong’s health authorities will explore providing one-off complimentary artificial intelligence-powered scans to identify digital loopholes at high-risk institutions that use its integrated medical record system,",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376928/hong-kong-considers-free-cyber-scans-medical-institutions-using-ehealth-system",
-      "published_at": "2026-12-04T23:14:10+08:00"
     },
     {
       "region": "中国",
@@ -378,33 +405,6 @@
       "source": "德国之声",
       "url": "https://www.dw.com/zh/俄罗斯一家核中心发生严重事故-核辐射没有外泄/a-80143887?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2026-12-04T22:57:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "德语媒体：习近平让高层人人自危",
-      "summary": "《时代报》评论认为，通过罢免上海市委书记陈吉宁，习近平向党内发出了一个明确信号，政治忠诚已经成了决定官员去留的关键。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德语媒体：习近平让高层人人自危/a-80143868?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-04T22:56:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
-      "summary": "Alibaba Group Holding has made its artificial intelligence research system available to scientists globally as the Chinese tech giant seeks to step up the adoption of its AI models in research.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
-      "published_at": "2026-12-04T21:30:16+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "SCMP renews Kadin Indonesia deal to forge closer China-Indonesia business ties",
-      "summary": "The South China Morning Post on Friday renewed an agreement with the Indonesian Chamber of Commerce and Industry (Kadin Indonesia) to establish a platform to drive conversations between business leaders of Indonesia and",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/week-asia/economics/article/3376920/scmp-renews-kadin-indonesia-deal-forge-closer-china-indonesia-business-ties",
-      "published_at": "2026-12-04T21:23:03+08:00"
     }
   ]
 }
