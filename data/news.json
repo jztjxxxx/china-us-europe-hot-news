@@ -1,32 +1,59 @@
 {
-  "updated_at": "2026-12-06T06:26:06+08:00",
+  "updated_at": "2026-12-06T12:12:08+08:00",
   "items": [
     {
-      "region": "美国",
+      "region": "中国",
       "category": "社会",
-      "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
-      "summary": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
-      "published_at": "2026-12-06T06:19:08+08:00"
+      "title": "Kids will be kids but can Hong Kong’s lonely goatherd avoid trouble and survive?",
+      "summary": "On a sun-drenched November afternoon, a herd of black-and-white goats streamed through a wire mesh gate in Lo Wu to forage among nearby weeds and grass, a site they had called home for less than a week.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376939/kids-will-be-kids-can-hong-kongs-lonely-goatherd-avoid-trouble-and-survive",
+      "published_at": "2026-12-06T12:00:13+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "China’s living heritage model praised in wake of Apec soft power cultural boost",
+      "summary": "Every morning, when coffee shop owner Zhang Qingchun wakes up, the first thing he does is check his house – an ancient structure in a historical district of Chaozhou in Guangdong province, southern China.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/article/3376846/chinas-living-heritage-model-praised-wake-apec-soft-power-cultural-boost",
+      "published_at": "2026-12-06T12:00:12+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Local growth or foreign yields? Indonesia’s Danantara chases both",
+      "summary": "Indonesian sovereign wealth fund Danantara’s debut financial disclosures have offered an early indication of the challenges it faces in balancing national development with commercial yields – with the added stress of a",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/week-asia/economics/article/3376829/local-growth-or-foreign-yields-indonesias-danantara-chases-both",
+      "published_at": "2026-12-06T12:00:09+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-      "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+      "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+      "summary": "Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad.",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-      "published_at": "2026-12-06T06:14:57+08:00"
+      "url": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
+      "published_at": "2026-12-06T11:49:52+08:00"
     },
     {
       "region": "美国",
       "category": "经济",
-      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+      "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+      "summary": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "published_at": "2026-12-06T06:08:10+08:00"
+      "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+      "published_at": "2026-12-06T11:29:04+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+      "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost state has deployed commandos, thermal",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+      "published_at": "2026-12-06T11:26:31+08:00"
     },
     {
       "region": "中国",
@@ -35,43 +62,178 @@
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-06T06:02:07+08:00"
+      "published_at": "2026-12-06T11:21:21+08:00"
     },
     {
-      "region": "美国",
+      "region": "中国",
       "category": "社会",
-      "title": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
-      "summary": "Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.",
+      "title": "Hongkongers hail faster rides as last section of Central Kowloon Bypass opens",
+      "summary": "The final section of Hong Kong’s Central Kowloon Bypass opened on Sunday, with residents praising faster and more convenient journeys between Tseung Kwan O and Kowloon amid smooth traffic on its first day of operation.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/transport/article/3376999/hongkongers-hail-faster-rides-last-section-central-kowloon-bypass-opens",
+      "published_at": "2026-12-06T11:02:22+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence",
+      "summary": "John Ratcliffe, the C.I.A. director, said it was good China’s efforts to obtain Nvidia chips had come into public scrutiny now, while the United States still had a lead in A.I.",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
-      "published_at": "2026-12-06T05:57:47+08:00"
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
+      "published_at": "2026-12-06T10:41:51+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-06T05:48:29+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
-      "summary": "Investigators are examining several possible causes for the strike in the Strait of Hormuz on Friday, officials said. A leading theory is that another U.S.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html",
-      "published_at": "2026-12-06T05:45:44+08:00"
+      "region": "中国",
+      "category": "政治",
+      "title": "South Korean minister nominee apologises over ‘dirtiest’ Singaporeans comment",
+      "summary": "South Korea’s nominee for interior minister apologised on Sunday for past comments describing Singapore as home to the world’s “dirtiest races”.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3376998/south-korean-minister-nominee-apologises-over-dirtiest-singaporeans-comment",
+      "published_at": "2026-12-06T10:35:03+08:00"
     },
     {
       "region": "欧洲",
+      "category": "政治",
+      "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
+      "summary": "MI6 head Blaise Metreweli puts total Russian dead and injured at 1.6 million, with 50,000 more casualties added every month.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief",
+      "published_at": "2026-12-06T10:27:18+08:00"
+    },
+    {
+      "region": "中国",
       "category": "社会",
-      "title": "Why UK and China are better off cooperating on financial services",
-      "summary": "Speaking as a South African serving as lord mayor of the City of London, the origin of Standard Chartered resonates with me.",
+      "title": "‘Mountain children need teachers’: ex-China programmer praised for teaching in rural village",
+      "summary": "A 40-year-old man who has spent the past seven years volunteering as a teacher in a mountainous village in southwestern China has become a social media sensation.",
       "source": "南华早报",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3376712/why-uk-and-china-are-better-cooperating-financial-services",
-      "published_at": "2026-12-06T05:30:08+08:00"
+      "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3376997/mountain-children-need-teachers-ex-china-programmer-praised-teaching-rural-village",
+      "published_at": "2026-12-06T10:16:42+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "KMT chair Cheng’s post-election checklist: cross-strait policy divide, party leadership",
+      "summary": "The chairwoman of Taiwan’s main opposition Kuomintang (KMT) faces an urgent task to address structural weaknesses following the party’s defeat in last month’s local elections, even as she resists mounting calls to step",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/politics/article/3376978/kmt-chair-chengs-post-election-checklist-cross-strait-policy-divide-party-leadership",
+      "published_at": "2026-12-06T10:00:11+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "True test of Kai Tak Sports Park is whether it serves regular Hongkongers",
+      "summary": "Few cities can say they built a world-class stage and filled it within a season. Hong Kong can.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376734/true-test-kai-tak-sports-park-whether-it-serves-regular-hongkongers",
+      "published_at": "2026-12-06T09:30:09+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+      "summary": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+      "published_at": "2026-12-06T09:00:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T08:57:49+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "New York City activists rally against plan to raze and rebuild public housing",
+      "summary": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housing Dozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday,",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+      "published_at": "2026-12-06T08:43:28+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T08:37:46+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+      "summary": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+      "published_at": "2026-12-06T08:13:07+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Careful what you say about ICE – they want to monitor your mean tweets | Arwa Mahdawi",
+      "summary": "A new report reveals the agency’s surveillance plans, threatening the free speech Republicans love to defend Have you ever wondered why Immigration and Customs Enforcement ( ICE ) officers are always dressed like",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ice-monitoring-social-media",
+      "published_at": "2026-12-06T08:08:46+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-06T08:04:01+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+      "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+      "published_at": "2026-12-06T08:00:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+      "summary": "Team owners have different incentives.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+      "published_at": "2026-12-06T07:49:32+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "New Yorkers march for Chinese chef Jacky Liang, who died after teens beat him on subway",
+      "summary": "New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jiecai, a restaurant chef who died after being severely beaten in a subway train on his way",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway",
+      "published_at": "2026-12-06T06:53:09+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+      "published_at": "2026-12-06T06:36:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "published_at": "2026-12-06T06:08:11+08:00"
     },
     {
       "region": "美国",
@@ -81,24 +243,6 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
       "published_at": "2026-12-06T05:18:36+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-      "summary": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases by the world’s biggest central banks as policymakers crank up efforts to contain inflation.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
-      "published_at": "2026-12-06T05:00:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-06T04:56:26+08:00"
     },
     {
       "region": "美国",
@@ -155,33 +299,6 @@
       "published_at": "2026-12-06T04:36:43+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
-      "summary": "Addressing the Doha Forum in Qatar, Syria's president presented his country as an emerging destination for investment and energy transit, while Turkey called for greater regional security cooperation and Russia",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow",
-      "published_at": "2026-12-06T04:21:20+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
-      "summary": "After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
-      "published_at": "2026-12-06T04:00:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-      "summary": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-      "published_at": "2026-12-06T03:59:07+08:00"
-    },
-    {
       "region": "中国",
       "category": "经济",
       "title": "调查：中国与西欧几乎并列非洲青年海外首选",
@@ -218,15 +335,6 @@
       "published_at": "2026-12-06T02:22:16+08:00"
     },
     {
-      "region": "中国",
-      "category": "政治",
-      "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
-      "summary": "Pakistan’s government said Saturday that security forces killed all seven gunmen who attacked a copper and gold mining camp in the southwestern province of Balochistan.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-      "published_at": "2026-12-06T01:42:49+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "经济",
       "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
@@ -234,15 +342,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
       "published_at": "2026-12-06T01:00:31+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Hong Kong police arrest 2 over flat rental scam targeting mainland Chinese students",
-      "summary": "Hong Kong police have arrested two women and dismantled an alleged syndicate that targeted mainland Chinese students through a series of rental scams involving losses of HK$150,000 (US$19,230).",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376990/hong-kong-police-arrest-2-over-flat-rental-scam-targeting-mainland-chinese-students",
-      "published_at": "2026-12-05T23:33:48+08:00"
     },
     {
       "region": "美国",
@@ -265,38 +364,11 @@
     {
       "region": "欧洲",
       "category": "政治",
-      "title": "Former Ambassadors Weigh Trump’s Global Strategy",
-      "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine,",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
-      "published_at": "2026-12-05T23:11:25+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
-      "summary": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
-      "published_at": "2026-12-05T23:03:56+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
       "title": "德国选择党能否首次执掌州政府？谁会为它打开大门？",
       "summary": "不投赞成票，也可能帮助德国选择党AfD上台？德国萨克森-安哈尔特州即将迎来一场具有历史意义的州长选举。",
       "source": "德国之声",
       "url": "https://www.dw.com/zh/德国选择党能否首次执掌州政府？谁会为它打开大门？/a-80150237?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2026-12-05T22:49:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Hong Kong to expand initiatives to attract international students, talent to city",
-      "summary": "Hong Kong will step up the scale and reach of its initiatives to attract international students and talent, while harnessing its growing global alumni network to promote the city as a destination for study and research,",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3376987/hong-kong-expand-initiatives-attract-international-students-talent-city",
-      "published_at": "2026-12-05T22:37:22+08:00"
     },
     {
       "region": "欧洲",
@@ -308,15 +380,6 @@
       "published_at": "2026-12-05T22:00:27+08:00"
     },
     {
-      "region": "中国",
-      "category": "科技",
-      "title": "China’s interest in trimaran warships deepens as satellite spots new vessel",
-      "summary": "China is exploring a growing range of military applications for trimarans – vessels with three hulls – as advances in autonomous navigation and uncrewed systems reshape how warships are designed, crewed and armed.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
-      "published_at": "2026-12-05T22:00:09+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "科技",
       "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
@@ -324,33 +387,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
       "published_at": "2026-12-05T21:31:47+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "China’s Tianwen-2 probe collects first samples from near-Earth asteroid 2016 HO3",
-      "summary": "China’s Tianwen-2 probe has collected its first samples from asteroid 2016 HO3, a quasi-satellite of Earth, according to the national space agency.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3",
-      "published_at": "2026-12-05T21:21:48+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
-      "summary": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
-      "published_at": "2026-12-05T21:06:29+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Careful what you say about ICE – they’re monitoring mean tweets | Arwa Mahdawi",
-      "summary": "A new report reveals the agency’s surveillance plans, threatening the free speech Republicans love to defend Have you ever wondered why Immigration and Customs Enforcement ( ICE ) officers are always dressed like",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ice-monitoring-social-media",
-      "published_at": "2026-12-05T21:00:27+08:00"
     },
     {
       "region": "欧洲",
@@ -363,48 +399,12 @@
     },
     {
       "region": "欧洲",
-      "category": "科技",
-      "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-      "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill?",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-      "published_at": "2026-12-05T20:00:27+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "‘I used to put my kids in the car’: the problems faced by female delivery drivers",
-      "summary": "Childcare and access to toilets are among the issues cited by women working in the sector in the UK “Please can I use your toilet?” Catherine Meechan asks a member of staff at a restaurant where she was collecting a bag",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/05/problems-faced-female-delivery-drivers-uk",
-      "published_at": "2026-12-05T20:00:26+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "China Trade Lessons From Carter-Era Treasury Chief: New Economy",
-      "summary": "At 100, Michael Blumenthal explains how to address Washington’s missteps in dealing with Beijing.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy",
-      "published_at": "2026-12-05T19:45:02+08:00"
-    },
-    {
-      "region": "欧洲",
       "category": "市场",
       "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
       "summary": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.",
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
       "published_at": "2026-12-05T18:59:54+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-05T18:59:40+08:00"
     }
   ]
 }
