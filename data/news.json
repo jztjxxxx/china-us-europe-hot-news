@@ -1,32 +1,284 @@
 {
-  "updated_at": "2026-12-07T06:27:15+08:00",
+  "updated_at": "2026-12-07T12:27:56+08:00",
   "items": [
     {
       "region": "美国",
-      "category": "社会",
-      "title": "NFL week 13: Bills v Patriots, Panthers v Vikings and more – live",
-      "summary": "Lions hit by injuries in win, Bears fightback floors Jags NFL investigate handling of Hurts’ clots | Mail Graham It’s GOOD!",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
-      "published_at": "2026-12-07T06:14:13+08:00"
+      "category": "市场",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T12:25:00+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "US says downed F-16 fighter jet ‘incorrectly targeted’ by own side",
-      "summary": "The US military said on Sunday that one of its F-16 fighter jets downed near Iran two days ago was likely to have been mistakenly targeted by its own side but did not say whether it had been shot down.",
+      "region": "中国",
+      "category": "科技",
+      "title": "Moore Threads jumps as record 20,000-GPU cluster goes live, defying lock-up expiry",
+      "summary": "Shares of Chinese graphics processing unit (GPU) maker Moore Threads rose as much as 9.3 per cent on Monday morning, shrugging off a post-listing share lock-up expiry after the company announced the delivery of its",
       "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side",
-      "published_at": "2026-12-07T06:08:05+08:00"
+      "url": "https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry",
+      "published_at": "2026-12-07T12:22:39+08:00"
     },
     {
       "region": "中国",
       "category": "社会",
-      "title": "NSW resident isolating as possible first Ebola case in Australia",
-      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast New South Wales health authorities",
+      "title": "Shark bite that killed surfer on NSW coast believed to be from juvenile great white",
+      "summary": "It’s the sixth fatal shark attack in Australia this year but the first serious bite ever recorded in the Narooma area Get our breaking news email , free app or daily news podcast The family of a 22-year-old man who died",
       "source": "卫报",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-      "published_at": "2026-12-07T06:03:52+08:00"
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
+      "published_at": "2026-12-07T12:18:12+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Wall Street begins 23-hour trading",
+      "summary": "Start of US stock exchange activity moves up to Asia morning",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+      "published_at": "2026-12-07T12:17:29+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Chinese chef killed in US subway, Abby Choi friend hails ruling: 5 weekend reads you missed",
+      "summary": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like to see more of our reporting, please consider subscribing.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/article/3377058/chinese-chef-killed-us-subway-abby-choi-friend-hails-ruling-5-weekend-reads-you-missed",
+      "published_at": "2026-12-07T12:15:06+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Chinese arms makers rebound from corruption probes as global revenues hit record",
+      "summary": "Combined revenues of eight Chinese companies ranked among the world’s top 100 arms contractors rose in 2025, recovering from the previous year’s notable dip linked to Beijing’s corruption investigations, according to a",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/military/article/3377074/chinese-arms-makers-rebound-corruption-probes-global-revenues-hit-record",
+      "published_at": "2026-12-07T12:12:36+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "China sets its first reusable rocket standards in race to catch up with SpaceX",
+      "summary": "China has issued its first dedicated standards framework for reusable rockets, stepping up efforts to build a commercial capability that has transformed launch economics for US rival SpaceX but remains at an early stage",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377069/china-sets-its-first-reusable-rocket-standards-race-catch-spacex",
+      "published_at": "2026-12-07T12:00:24+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "China to showcase progress on its C919, C929 models at Zhuhai air show",
+      "summary": "China’s leading civilian aircraft manufacturer will parade its marquee products, including the C919 jet and its widebody sibling the C929 – which is currently under development – at an air show in Zhuhai this week, an",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376884/china-showcase-progress-its-c919-c929-models-zhuhai-air-show",
+      "published_at": "2026-12-07T12:00:21+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Why Legacy Planning Should Begin Now, Not Later",
+      "summary": "[The content of this article has been produced by our advertising partner.] Success can bring opportunities, but it also brings responsibilities.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/presented/business/topics/why-legacy-planning-begins-now/article/3376685/why-legacy-planning-should-begin-now-not-later",
+      "published_at": "2026-12-07T12:00:20+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "One Causeway Bay brings offices, dining and lifestyle together on the harbourfront",
+      "summary": "Getting employees into the office and making them glad they came require different approaches to management.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/native/business/topics/where-work-meets-hospitality/article/3376545/one-causeway-bay-brings-offices-dining-and-lifestyle-together-harbourfront",
+      "published_at": "2026-12-07T12:00:18+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
+      "summary": "Wheat fell to its lowest in nearly two weeks as expectations of larger crops in Canada and Argentina weakened the attractiveness of US exports.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/wheat-slumps-to-near-two-week-low-on-stronger-supply-outlook",
+      "published_at": "2026-12-07T11:59:35+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+      "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+      "published_at": "2026-12-07T11:54:38+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "ChinaAMC and iFAST CEOs on New Singapore-Listed ETFs",
+      "summary": "Yimei Li, CEO of ChinaAMC, and Lim Chung Chun, Group CEO of iFAST Corporation, discuss their strategic partnership following the launch of two thematic ETFs on the Singapore Exchange.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/chinaamc-and-ifast-ceos-on-new-singapore-listed-etfs-video",
+      "published_at": "2026-12-07T11:52:43+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "NYSE President on 23-Hour Trading Day",
+      "summary": "Lynn Martin, President of NYSE Group, discusses Wall Street’s new overnight trading session as it launches Monday in Asia, giving investors in the region their first opportunity to trade US shares on major American",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/nyse-president-on-23-hour-trading-day-video",
+      "published_at": "2026-12-07T11:49:43+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
+      "summary": "Supermarket giant apologises after it ‘identified that a sample of data claimed to relate to our customers’ appeared online Get our breaking news email , free app or daily news podcast A purported hacker on the dark web",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb",
+      "published_at": "2026-12-07T11:41:14+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "published_at": "2026-12-07T11:22:58+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Malaysia Resumes Search for Flight MH370 Missing Since 2014",
+      "summary": "Malaysia has resumed its search for Malaysia Airlines Flight MH370, more than 12 years after the aircraft vanished in one of aviation’s biggest mysteries.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
+      "published_at": "2026-12-07T11:20:56+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "China sends mice into orbit for world-first wireless brain experiment",
+      "summary": "China has sent four mice into orbit – two carrying wireless brain implants – in what researchers describe as the world’s first experiment to record brain activity wirelessly from animals in space.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment",
+      "published_at": "2026-12-07T11:00:10+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "India's Stock Market Bulls Retain Upper Hand After Rate Hike",
+      "summary": "Indian stock market took the RBI’s jumbo rate hike in its stride on Friday, choosing to focus on the sharper upgrade to its full-year growth forecast rather than the more modest increase in its inflation estimate.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/indian-market-bulls-retain-upper-hand-after-rate-hike-video",
+      "published_at": "2026-12-07T10:54:30+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "published_at": "2026-12-07T10:20:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Moore Threads Shares Rise as Lockup of $1.2 Billion IPO Expires",
+      "summary": "Shares of Chinese artificial intelligence chipmaker Moore Threads Technology Co.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/moore-threads-shares-rise-as-lockup-of-1-2-billion-ipo-expires",
+      "published_at": "2026-12-07T10:19:51+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "No robot can replace human touch, retiring Hong Kong police stalwart warns",
+      "summary": "Hong Kong police officers must take ultimate accountability for the legality and ethics of decisions made with drones and surveillance cameras, because technology can never replace empathy on the front line, a retiring",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377030/no-robot-can-replace-human-touch-retiring-hong-kong-police-stalwart-warns",
+      "published_at": "2026-12-07T10:00:17+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+      "summary": "SoftBank Group Corp.’s credit risk has surged to its highest level since 2009 as slowing revenue growth at OpenAI raises fresh concerns about the Japanese technology investor’s ability to recoup its massive bets on",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
+      "published_at": "2026-12-07T09:50:16+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Ukraine war briefing: Zelenskyy looks to ‘strengthen’ cooperation with UK ahead of meeting with Burnham",
+      "summary": "Ukrainian president expected to meet UK prime minister on Monday, after discussing boosting air defence with the defence secretary. What we know on day 1,748 Continue reading...",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief",
+      "published_at": "2026-12-07T09:49:19+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+      "summary": "Oxford Economics Head of Asia Economics Louise Loo expects the Federal Reserve to raise interest rates by 25 basis points this week, arguing that gradual disinflation makes a larger half-point move unlikely.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
+      "published_at": "2026-12-07T08:40:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T08:05:38+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T08:05:33+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "BT engineers face surge in abuse and assault cases, data shows",
+      "summary": "Openreach says incidents range from engineers threatened with knives, dogs and laser pens to verbal abuse of customer service workers From being threatened with knives to driven at by cars and trapped during a home",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/07/bt-engineers-face-surge-in-abuse-and-assault-cases-data-shows",
+      "published_at": "2026-12-07T08:01:08+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "UK Salaries Rise at Slowest Pace in Six Months, Recruiters Say",
+      "summary": "British employers are offering smaller pay rises to new hires, according to a survey watched by Bank of England officials due to vote on interest rates in less than two weeks.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-salaries-rise-at-slowest-pace-in-six-months-recruiters-say",
+      "published_at": "2026-12-07T08:01:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "summary": "In his first news briefing since taking command, Lt. Gen.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "published_at": "2026-12-07T07:09:18+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "UK: 13,000 Santas take to Liverpool's streets for annual Christmas run",
+      "summary": "A sea of 13,000 Santas descended on Liverpool for the 23rd edition of the annual Santa Dash on Sunday 6 December 2026. Families, friends and even dogs joined the five-kilometre festive run.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/06/uk-13000-santas-take-to-liverpools-streets-for-annual-christmas-run",
+      "published_at": "2026-12-07T06:49:31+08:00"
     },
     {
       "region": "欧洲",
@@ -38,69 +290,6 @@
       "published_at": "2026-12-07T06:00:07+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
-      "summary": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
-      "published_at": "2026-12-07T06:00:06+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Cignetti rails against ‘corrupted and rigged’ CFP after champions Indiana given trip to BYU",
-      "summary": "Bulldogs and Utes have been top teams for five weeks USC and Alabama could not force way into bracket Georgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake Forest filling",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
-      "published_at": "2026-12-07T05:56:47+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Netherlands: Hundreds march in The Hague in support of the ICC",
-      "summary": "Hundreds of demonstrators marched through The Hague on Sunday 6 December 2026 to express solidarity with the International Criminal Court (ICC) as it faces sanctions from the Trump administration.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/06/netherlands-hundreds-march-in-the-hague-in-support-of-the-icc",
-      "published_at": "2026-12-07T05:51:56+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz",
-      "summary": "The Pentagon also announced that it would no longer label such incidents as “friendly fire.”",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html",
-      "published_at": "2026-12-07T05:51:50+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-      "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-      "published_at": "2026-12-07T05:51:43+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
-      "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
-      "published_at": "2026-12-07T05:51:06+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "What will a future China look like?",
-      "summary": "Back in September, historian Xu Guoqi told me Beijing would go big in November for the 160th anniversary of Sun Yat-sen’s birth. He was right.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3376604/what-will-future-china-look",
-      "published_at": "2026-12-07T05:30:06+08:00"
-    },
-    {
       "region": "美国",
       "category": "政治",
       "title": "黄仁勋丑闻案预示中美间谍战越演越烈",
@@ -110,15 +299,6 @@
       "published_at": "2026-12-07T05:12:29+08:00"
     },
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
-      "summary": "Chief Pentagon spokesman Sean Parnell said in a social media post that the Pentagon would no longer use the term \"friendly fire.\"",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html",
-      "published_at": "2026-12-07T05:12:27+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "政治",
       "title": "谁一旦当选法下届总统 要和中国“较量”一番？",
@@ -126,33 +306,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261206-%E8%B0%81%E4%B8%80%E6%97%A6%E5%BD%93%E9%80%89%E6%B3%95%E4%B8%8B%E5%B1%8A%E6%80%BB%E7%BB%9F-%E8%A6%81%E5%92%8C%E4%B8%AD%E5%9B%BD-%E8%BE%83%E9%87%8F-%E4%B8%80%E7%95%AA",
       "published_at": "2026-12-07T05:05:49+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
-      "summary": "American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating competition compress margins at local leaders from Alibaba Group Holding Ltd.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
-      "published_at": "2026-12-07T05:04:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "EU sees 'a new era' in Europe-Gulf relations and Turkey calls for regional security self-reliance",
-      "summary": "At the Doha Forum, calls for greater regional self-reliance came alongside appeals to end the conflicts and warnings that 2027 may bring few diplomatic breakthroughs.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel",
-      "published_at": "2026-12-07T05:02:20+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Betting on the Long Game",
-      "summary": "For more than a decade, Sebastian Paredes has steered one of Asia’s most closely watched banking franchises through repeated shocks: the global financial crisis, China’s property downturn, Covid-19 and rising",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3376396/betting-long-game",
-      "published_at": "2026-12-07T05:00:11+08:00"
     },
     {
       "region": "中国",
@@ -191,15 +344,6 @@
       "published_at": "2026-12-07T04:41:31+08:00"
     },
     {
-      "region": "中国",
-      "category": "社会",
-      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "published_at": "2026-12-07T04:33:49+08:00"
-    },
-    {
       "region": "美国",
       "category": "经济",
       "title": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
@@ -209,24 +353,6 @@
       "published_at": "2026-12-07T04:30:16+08:00"
     },
     {
-      "region": "中国",
-      "category": "经济",
-      "title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
-      "summary": "Australia’s central bank is poised to take a breather from the developed world’s most aggressive policy tightening campaign, keeping up its struggle against inflation while staying alert to a worsening economic",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
-      "published_at": "2026-12-07T04:00:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-      "summary": "Bond investors are the most divided over the the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-      "published_at": "2026-12-07T03:53:07+08:00"
-    },
-    {
       "region": "美国",
       "category": "科技",
       "title": "美司法部长称没有证据表明英伟达正违反美国刑事法律",
@@ -234,33 +360,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261206-%E7%BE%8E%E5%8F%B8%E6%B3%95%E9%83%A8%E9%95%BF-%E6%B2%A1%E6%9C%89%E8%AF%81%E6%8D%AE%E8%A1%A8%E6%98%8E%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%AD%A3%E8%BF%9D%E5%8F%8D%E7%BE%8E%E5%9B%BD%E5%88%91%E4%BA%8B%E6%B3%95%E5%BE%8B",
       "published_at": "2026-12-07T03:42:36+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "美参议员沃纳称FBI有正在进行的涉及黄乐的调查",
-      "summary": "美国参议院情报委员会副主席、民主党人沃纳（Mark Warner）周日在受访时表示，“联邦调查局目前有涉及黄女士正在进行的调查；",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261206-%E7%BE%8E%E5%8F%82%E8%AE%AE%E5%91%98%E6%B2%83%E7%BA%B3%E7%A7%B0fbi%E6%9C%89%E6%AD%A3%E5%9C%A8%E8%BF%9B%E8%A1%8C%E7%9A%84%E6%B6%89%E5%8F%8A%E9%BB%84%E4%B9%90%E7%9A%84%E8%B0%83%E6%9F%A5",
-      "published_at": "2026-12-07T03:14:15+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
-      "summary": "Footage shows officer asking woman to amend ‘I support Palestine Action’ sign at demonstration against group’s proscription A protester was advised by police to add a full stop between the words “Palestine” and “Action”",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
-      "published_at": "2026-12-07T03:10:44+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
-      "summary": "The European Central Bank will probably need to raise the policy rate at its December meeting but will continue to take a measured response to inflation that could decline quickly, Governing Council member Emmanuel",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
-      "published_at": "2026-12-07T03:09:48+08:00"
     },
     {
       "region": "美国",
@@ -279,24 +378,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261206-%E5%89%8D%E5%A4%A7%E4%BC%97ceo%E8%BF%AA%E6%96%AF%E6%8F%AD%E5%BC%80%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A5%87%E8%BF%B9%E7%9A%84%E5%8F%A6%E4%B8%80%E9%9D%A2-%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9100",
       "published_at": "2026-12-07T02:19:54+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Burnham to make decision on BBC funding within days, sources say",
-      "summary": "PM likely to cut TV licence fee and offer discounts for poorer viewers in return for making streaming users pay Andy Burnham will decide the fate of the BBC within days, according to government sources, with the prime",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
-      "published_at": "2026-12-07T02:10:24+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Le Pen meets Meloni in Rome as Europe’s conservatives and far-right weigh their next moves",
-      "summary": "Italian Prime Minister Giorgia Meloni and front-running French presidential candidate Marine Le Pen met on Sunday in Rome as Europe’s emboldened conservative and far-right parties look to build their influence and",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
-      "published_at": "2026-12-07T01:43:05+08:00"
     },
     {
       "region": "欧洲",
@@ -324,87 +405,6 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-06T22:43:37+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Navy Chief Says China Is Watching US Iran Operations",
-      "summary": "Acting US Navy Secretary Hung Cao tells Bloomberg’s David Gura at the Reagan National Defense Forum in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that China is closely",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
-      "published_at": "2026-12-06T22:11:56+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "China’s upgraded DF-17 missiles could reduce US bases in Japan ‘to ashes’, report says",
-      "summary": "Beijing’s recently upgraded Dongfeng-17 (DF-17) hypersonic missile could easily reduce the missile defence networks of the United States and Japan across the first island chain “to ashes”, according to a recent",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says",
-      "published_at": "2026-12-06T22:00:10+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "UK business secretary rejects calls to regulate frontier AI models",
-      "summary": "Jonathan Reynolds said it would be ‘counter-productive’ to make it a legal requirement for companies to have models independently tested before release",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1",
-      "published_at": "2026-12-06T21:50:04+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "CIA Director Flags China Risks in Nvidia Scandal",
-      "summary": "Atlantic staff writer Missy Ryan and Bloomberg Economics defense lead Becca Wasser join hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA concerns about alleged Chinese intelligence links",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
-      "published_at": "2026-12-06T21:24:40+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-06T20:58:27+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Huge new tungsten belt could double China’s reserves vital to AI chips and weapons",
-      "summary": "Researchers in China have identified a vast, previously unknown reserve of tungsten – one of the world’s most strategically important yet overlooked metals, with applications ranging from artificial intelligence (AI)",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons",
-      "published_at": "2026-12-06T20:00:11+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "How Poland caught up with Japan and Britain",
-      "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
-      "published_at": "2026-12-06T20:00:07+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Two British men freed after 18 years in Dubai prison",
-      "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-06T19:04:08+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "China’s ‘brazen’ satellite weapon test poses a challenge: US Pacific commander Paparo",
-      "summary": "The top US commander in the Indo-Pacific has criticised China’s unprecedented test of a weapon fired from an orbiting satellite, warning that growing Chinese space warfare capabilities pose a new military challenge that",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo",
-      "published_at": "2026-12-06T19:00:15+08:00"
     }
   ]
 }
