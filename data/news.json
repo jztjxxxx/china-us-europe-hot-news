@@ -1,293 +1,302 @@
 {
-  "updated_at": "2026-12-09T09:24:29+08:00",
+  "updated_at": "2026-12-09T15:51:38+08:00",
   "items": [
     {
+      "region": "中国",
+      "category": "社会",
+      "title": "What led to Indonesian Papua's deadliest riots in more than a decade?",
+      "summary": "At least 64 people have been killed and more than 11,000 displaced after an attack on students last week.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T15:50:31+08:00"
+    },
+    {
       "region": "美国",
       "category": "市场",
-      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-      "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+      "summary": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-      "published_at": "2026-12-09T09:24:08+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
-      "summary": "A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
-      "published_at": "2026-12-09T09:19:54+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-      "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-      "published_at": "2026-12-09T09:05:27+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "New Zealand Resumes Raising Rates to Combat Inflation Pressures",
-      "summary": "New Zealand’s central bank raised its key interest rate for a third time this year as policymakers pivot to less stimulatory settings in an effort to rein in accelerating inflation.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-zealand-resumes-raising-rates-to-combat-inflation-pressures",
-      "published_at": "2026-12-09T09:02:54+08:00"
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+      "published_at": "2026-12-09T15:48:03+08:00"
     },
     {
       "region": "美国",
       "category": "政治",
-      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
-      "summary": "Jon Ossoff, Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-      "published_at": "2026-12-09T09:02:20+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "China’s precise gravity field map could guide long-range weapons when GPS goes down",
-      "summary": "Chinese scientists said they had built the world’s most precise Earth gravity field model to date, state news agency Xinhua reported.",
+      "title": "Japan resists unreasonable US demands to fund nuclear reactors, mineral projects",
+      "summary": "Japan has ⁠protested against US demands to ⁠fund small modular nuclear reactors and critical mineral projects, citing unresolved nuclear accident liability and doubts over the commercial viability of certain critical",
       "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/science/article/3377236/chinas-precise-gravity-field-map-could-guide-long-range-weapons-when-gps-goes-down",
-      "published_at": "2026-12-09T09:00:06+08:00"
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377410/japan-resists-unreasonable-us-demands-fund-nuclear-reactors-mineral-projects",
+      "published_at": "2026-12-09T15:41:50+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Volatility Is The New Normal, HSBC's Ida Liu Says",
+      "summary": "Ida Liu, CEO of HSBC Private Bank on driving wealth creation amid AI jitters. Liu says 'we continue to be bullish on energy and healthcare' and says diversification across geography, and not only asset classes, is key.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/volatility-is-the-new-normal-hsbc-s-ida-liu-says-video",
+      "published_at": "2026-12-09T15:38:37+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Hormuz Energy Shock Hit EU Jobs, says EU Commissioner",
+      "summary": "Executive Vice-President of the European Commission for Social Rights and Skills, Quality Jobs and Preparedness Roxana Mînzatu says the energy shock stemming from the Strait of Hormuz slowed job creation across Europe,",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/hormuz-energy-shock-hit-eu-jobs-says-eu-commissioner-video",
+      "published_at": "2026-12-09T15:35:32+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "UK’s Consumer Stocks Lose Their Defensive Appeal",
+      "summary": "Plus, Berkeley posts a revenue miss",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/uk-s-consumer-stocks-lose-their-defensive-appeal",
+      "published_at": "2026-12-09T15:35:01+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T15:34:38+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Dangote Eyes Supplying Half of Africa’s Fuel With Egypt Refinery",
+      "summary": "Nigerian billionaire Aliko Dangote announced plans for a new refinery in Egypt that would rank his company alongside the US’s biggest oil refiners and give it the capacity to meet much of Africa’s fuel demand.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/dangote-eyes-supplying-half-of-africa-s-fuel-with-egypt-refinery",
+      "published_at": "2026-12-09T15:34:15+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Carlsberg Is Said to Value India Unit at $2.7 Billion for IPO",
+      "summary": "Carlsberg A/S has finalized a valuation of about 245 billion rupees ($2.7 billion) for the initial public offering of its Indian business, according to people familiar with the matter.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/carlsberg-is-said-to-value-india-unit-at-2-7-billion-for-ipo",
+      "published_at": "2026-12-09T15:33:39+08:00"
     },
     {
       "region": "中国",
       "category": "市场",
-      "title": "Philippines’ Vista Land Bonds Halted Pending Payment Disclosure",
-      "summary": "Trading in bonds of Vista Land and Lifescapes Inc.",
+      "title": "Houthi Strike Hits Kingdom Tower in Riyadh, Eisenkot Faces Knesset Vote",
+      "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions.",
       "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
-      "published_at": "2026-12-09T08:48:57+08:00"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/horizons-middle-east-africa-12-9-2026-video",
+      "published_at": "2026-12-09T15:32:42+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Chinese carmakers eye Canada; BYD and Geely’s resilience in slowing markets: 7 EV reads",
+      "summary": "We have put together stories from our coverage on electric and new energy vehicles from the past two weeks to help you stay informed. If you would like to see more of our reporting, please consider subscribing.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/china-evs/article/3377395/chinese-carmakers-eye-canada-byd-and-geelys-resilience-slowing-markets-7-ev-reads",
+      "published_at": "2026-12-09T15:30:06+08:00"
     },
     {
       "region": "美国",
       "category": "科技",
-      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-      "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-      "published_at": "2026-12-09T08:45:54+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub",
-      "summary": "AI security and infrastructure company Gorilla Technology Group is seeking a $1.7 billion credit facility to fund an artificial intelligence infrastructure rollout in India using Nvidia Corp.",
+      "title": "China ‘Gravely Concerned’ by Report That CIA Helps US AI Firms",
+      "summary": "China is “gravely concerned” by a Washington Post report that the Central Intelligence Agency is helping leading US artificial intelligence companies maintain their technological edge over China.",
       "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub",
-      "published_at": "2026-12-09T08:43:48+08:00"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
+      "published_at": "2026-12-09T15:27:20+08:00"
     },
     {
       "region": "美国",
       "category": "市场",
-      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-      "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-      "published_at": "2026-12-09T08:43:18+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
-      "summary": "CNBC's Jim Cramer on Tuesday unloaded on Jensen Huang over how he conducted himself during last week's Senate testimony.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html",
-      "published_at": "2026-12-09T08:41:12+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "DOJ Case Ups Focus on What Nvidia Knew About ‘Beautiful Boss’",
-      "summary": "A freshly unsealed indictment by the US Justice Department is amplifying lawmakers’ concerns that Nvidia Corp.’s chips were being smuggled into China right under the noses of its senior leaders.",
+      "title": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock",
+      "summary": "The worries about tight US monetary policy are probably at a peak, especially considering that equities have de-rated like rarely before in the run-up to today’s meeting.",
       "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/doj-case-increases-focus-on-what-nvidia-knew-about-beautiful-boss",
-      "published_at": "2026-12-09T08:39:00+08:00"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-hawkishness-is-peaking-and-looks-priced-in-taking-stock",
+      "published_at": "2026-12-09T15:16:08+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-      "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT",
+      "region": "中国",
+      "category": "社会",
+      "title": "NAB customers locked out of online accounts as internet banking goes offline",
+      "summary": "Customers told internet banking unavailable on Wednesday night, while banking app appears to also not be working Get our breaking news email , free app or daily news podcast National Australia Bank (NAB) customers have",
       "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-      "published_at": "2026-12-09T08:37:21+08:00"
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
+      "published_at": "2026-12-09T15:13:24+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "AI Fears Hammer Tech Stocks, Threaten Bitcoin's Future, Power India's Comeback Rally",
+      "summary": "\"Insight with Haslinda Amin\" is a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/insight-with-haslinda-amin-12-9-2026-video",
+      "published_at": "2026-12-09T15:00:42+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along | George Monbiot",
+      "summary": "While the homes we need are not materialising, datacentres are being pushed through thanks to new planning rules They don’t build many houses when the price is high, in case it depresses the market and reduces their",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws",
+      "published_at": "2026-12-09T15:00:02+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Japan’s M&A Boom Has Further to Run, Aozora Bank CEO Says",
+      "summary": "Japan’s dealmaking boom is set to extend in 2027, but rising borrowing costs are forcing banks to become more selective about which acquisitions they fund, according to Aozora Bank Ltd. Chief Executive Hideto Oomi.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/japan-s-m-a-boom-has-further-to-run-aozora-bank-ceo-says",
+      "published_at": "2026-12-09T15:00:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "‘Pride of Malaysia’ Michelle Yeoh gives US$25,000 to slain chef Jacky Liang’s family",
+      "summary": "Malaysians praised Oscar-winning actress Michelle Yeoh for her “warm heart and generosity” after donating US$25,000 to a campaign for the late chef Jacky Liang, standing in solidarity with the Asian community and",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/week-asia/people/article/3377403/pride-malaysia-michelle-yeoh-gives-us25000-slain-us-chef-jacky-liangs-family",
+      "published_at": "2026-12-09T14:52:55+08:00"
     },
     {
       "region": "美国",
-      "category": "科技",
-      "title": "Anthropic Bans Claude Use For Cryptography",
-      "summary": "Anthropic is banning its AI models from working on attempts to break cryptography, while Microsoft is calling for tougher government regulation of artificial intelligence. Bloomberg tech reporter Brody Ford has more.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/anthropic-bans-claude-use-for-cryptography-video",
-      "published_at": "2026-12-09T08:37:18+08:00"
+      "category": "社会",
+      "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+      "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+      "published_at": "2026-12-09T14:49:16+08:00"
     },
     {
       "region": "欧洲",
       "category": "科技",
-      "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
-      "summary": "Days earlier, Woolworths' database containing customer details had also been breached.",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T14:45:37+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Vietnamese woman gets 12 years’ jail for drunken crash that killed Malaysian teen",
+      "summary": "A Vietnamese woman was sentenced to 12 years’ jail and fined 80,000 ringgit (US$19,271) for causing the death of a Malaysian teenager and injuring another while driving under the influence of alcohol at a magistrate’s",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377396/drunk-vietnamese-woman-gets-12-years-jail-crash-killed-malaysian-teen",
+      "published_at": "2026-12-09T14:41:17+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "'Oil costs are so high I boil a kettle to wash up'",
+      "summary": "With oil prices high, resident and businesses are having to find new ways to save money.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T14:38:04+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+      "summary": "The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday A vast operation to hunt down a man-eating tiger in south India has",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+      "published_at": "2026-12-09T14:37:56+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T14:36:58+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Does the Federal Reserve need a bigger balance sheet?",
+      "summary": "Plus, how not to shrink it",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/933374cc-c765-4413-85d4-3b54b65d9069?syn-25a6b1a6=1",
+      "published_at": "2026-12-09T14:30:03+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Fears over climate change impact on sugar prices",
+      "summary": "Slough sugar factory warns climate change could drive up prices.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T14:25:53+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T08:33:11+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
-      "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email , free app or daily news podcast Heavy",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
-      "published_at": "2026-12-09T08:32:15+08:00"
+      "published_at": "2026-12-09T14:25:30+08:00"
     },
     {
       "region": "美国",
-      "category": "社会",
-      "title": "Chronic leaks: Fairview Park residents in conflict over HK$500m pipe repairs",
-      "summary": "With its rows of low-rise houses, front yards and quiet cul-de-sacs, Yuen Long’s Fairview Park has long sold a Western-style suburbia lifestyle to middle-class Hongkongers since it was launched some 50 years ago.",
+      "category": "科技",
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "published_at": "2026-12-09T14:03:11+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet",
+      "summary": "Also in today’s newsletter: NSA’s AI warning and Polymarket’s fundraising",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+      "published_at": "2026-12-09T13:30:11+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+      "summary": "Washington is moving to slam shut the remaining loopholes in its chip export regime under a sweeping defence bill that seeks to block top-tier Nvidia AI processors from entering China and presses allies to cut off chip",
       "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377348/are-fairview-park-residents-creek-without-paddle-over-hk500m-pipe-repairs",
-      "published_at": "2026-12-09T08:30:08+08:00"
+      "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+      "published_at": "2026-12-09T13:12:35+08:00"
     },
     {
       "region": "美国",
-      "category": "科技",
-      "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
-      "summary": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
+      "category": "市场",
+      "title": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside",
+      "summary": "The bank now expects Kospi to reach 7,500 next year, sharply lower than its estimates for 2026 at 10,000.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
-      "published_at": "2026-12-09T08:24:32+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "published_at": "2026-12-09T08:23:14+08:00"
+      "url": "https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html",
+      "published_at": "2026-12-09T13:04:21+08:00"
     },
     {
       "region": "美国",
-      "category": "科技",
-      "title": "Christians Unite Against AI’s Potential Threats to Humanity",
-      "summary": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
+      "category": "经济",
+      "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+      "summary": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+      "published_at": "2026-12-09T12:51:58+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+      "summary": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
-      "published_at": "2026-12-09T08:20:08+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Hillhouse-Backed NOTA Shares Fall After $160 Million Tokyo IPO",
-      "summary": "NOTA Inc. shares fell on its debut on Wednesday after the luxury villa operator and its backers raised ¥25 billion ($156 million) in an initial public offering.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
-      "published_at": "2026-12-09T08:18:45+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-      "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-      "published_at": "2026-12-09T08:07:34+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Wall Street Veteran Ida Liu Shakes Up HSBC’s Bet on Big Fortunes",
-      "summary": "Days into her time as HSBC Holdings Plc’s top private banker, Ida Liu joked onstage that she didn’t know the time zone she was in after visiting colleagues in four countries.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/wall-street-veteran-ida-liu-shakes-up-hsbc-s-bet-on-big-fortunes",
-      "published_at": "2026-12-09T08:07:08+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
-      "summary": "British Retail Consortium says seasonal roles under threat from Labour’s Employment Rights Act Many of the 100,000 retail jobs that are typically created over Christmas could be at risk from rising employment costs and",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
-      "published_at": "2026-12-09T08:01:52+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-      "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-      "published_at": "2026-12-09T08:00:54+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Competition between Singapore and Hong Kong drives progress, trade veteran says",
-      "summary": "Singapore and the wider region should expect the US tariff regime and Washington’s protectionist policies to outlast the Donald Trump administration, a veteran trade observer has warned.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/week-asia/economics/article/3377336/competition-between-singapore-and-hong-kong-drives-progress-trade-veteran-says",
-      "published_at": "2026-12-09T08:00:14+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T08:00:11+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "A resurgence for the soap that grows on trees",
-      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T08:00:08+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
-      "summary": "A key economic meeting this month may offer fresh support for Chinese stocks, with investors anticipating Beijing’s continued commitment to equities while tempering hopes for sweeping stimulus.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/chinese-stocks-seek-fresh-catalyst-from-key-economic-meeting",
-      "published_at": "2026-12-09T08:00:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Japan Rewrites Its Playbook for Defending the Yen From Bears",
-      "summary": "Tokyo has spent a record ¥27 trillion ($168 billion) this year propping up its beleaguered currency. But it’s not just the scale of its intervention that’s changed.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/japan-rewrites-its-playbook-for-defending-the-yen-from-bears",
-      "published_at": "2026-12-09T08:00:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "published_at": "2026-12-09T07:41:07+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Hong Kong tycoon Dickson Poon faces HK$1.5m fine, 3-year ban for insider trading",
-      "summary": "Dickson Poon has been banned from managing public companies and securities trading for three years, as Hong Kong’s Market Misconduct Tribunal (MMT) announced the penalties the local tycoon would face over his insider",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/markets/article/3377340/hong-kong-tycoon-dickson-poon-faces-hk15m-fine-3-year-ban-insider-trading",
-      "published_at": "2026-12-09T07:30:07+08:00"
+      "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+      "published_at": "2026-12-09T12:23:09+08:00"
     },
     {
       "region": "欧洲",
@@ -306,15 +315,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261208-%E6%9E%81%E5%8F%B3%E7%BF%BC%E6%88%98%E5%90%8E%E9%A6%96%E6%AC%A1%E6%89%A7%E6%8E%8C%E4%B8%80%E5%B7%9E-%E5%BE%B7%E5%9B%BD%E7%9A%84%E8%BD%AC%E6%8A%98%E7%82%B9",
       "published_at": "2026-12-09T07:25:45+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-09T07:21:10+08:00"
     },
     {
       "region": "欧洲",
