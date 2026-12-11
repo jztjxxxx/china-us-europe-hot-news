@@ -1,230 +1,311 @@
 {
-  "updated_at": "2026-12-11T08:31:24+08:00",
+  "updated_at": "2026-12-11T15:44:42+08:00",
   "items": [
     {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "UK economy stalls in October but growth robust, says ONS",
+      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T15:41:25+08:00"
+    },
+    {
       "region": "中国",
-      "category": "社会",
-      "title": "Face value: how are mainland Chinese clients helping remake Hong Kong’s beauty scene?",
-      "summary": "In the second of a two-part series on Hong Kong’s beauty industry, Elizabeth Cheung, Fiona Chow and Lo Hoi-ying look at how an influx of non-local customers is reshaping the sector. Read part one here.",
+      "category": "政治",
+      "title": "Judge Legco as a whole, not by lawmakers’ mistakes, Starry Lee says",
+      "summary": "Hong Kong’s legislative chief has urged the public not to focus on individual lawmakers’ mistakes or stand-out moments, and instead judge the Legislative Council by its overall performance.",
       "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377641/face-value-how-are-mainland-chinese-clients-helping-remake-hong-kongs-beauty-scene",
-      "published_at": "2026-12-11T08:30:06+08:00"
+      "url": "https://www.scmp.com/news/hong-kong/politics/article/3377722/judge-legco-whole-not-lawmakers-mistakes-starry-lee-says",
+      "published_at": "2026-12-11T15:38:41+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "UK economy stagnated in October despite growth boost from AI – business live",
+      "summary": "Rolling coverage of the latest economic and financial news US stocks tumble amid fears over AI overspending and higher interest rates Uncertainty ahead of John Healey’s budget in late October is being blamed for the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+      "published_at": "2026-12-11T15:31:26+08:00"
     },
     {
       "region": "美国",
-      "category": "市场",
-      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-      "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+      "category": "政治",
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-      "published_at": "2026-12-11T08:22:24+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges",
-      "summary": "South Korea’s LS Group plans to begin producing a rare-earth metal used in fighter jets and missiles at a factory in Vietnam next month, and will prioritize shipments to the US as Washington seeks to secure supplies of",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges",
-      "published_at": "2026-12-11T08:17:31+08:00"
+      "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+      "published_at": "2026-12-11T15:26:54+08:00"
     },
     {
       "region": "美国",
       "category": "市场",
-      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
-      "summary": "Stocks were rocked on Thursday as anxiety over the AI trade and data showing stubborn inflation dragged the Dow Industrials down by nearly 1,600 points.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "published_at": "2026-12-11T08:16:09+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "S&P 500 futures are flat after Thursday’s broad sell-off rocks major indexes: Live updates",
+      "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
       "summary": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-      "published_at": "2026-12-11T08:14:21+08:00"
+      "published_at": "2026-12-11T15:09:53+08:00"
     },
     {
       "region": "中国",
       "category": "政治",
-      "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
-      "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
-      "published_at": "2026-12-11T08:11:36+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Houston Schools Consider Resignation of Superintendent Mike Miles",
-      "summary": "Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html",
-      "published_at": "2026-12-11T08:08:53+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
-      "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-      "published_at": "2026-12-11T08:07:25+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win",
-      "summary": "The dollar is headed for its longest weekly winning streak since President Donald Trump’s 2024 election victory, as US inflation data bolsters bets for further Federal Reserve interest-rate hikes in the coming year.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win",
-      "published_at": "2026-12-11T08:03:51+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Why packaging is becoming collectable",
-      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T08:02:31+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Cost of Palantir’s NHS data contract triples to £570m",
-      "summary": "National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost The cost of Palantir’s controversial NHS medical data contract has soared to more than triple the original",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
-      "published_at": "2026-12-11T08:01:41+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Should you always go to work socials?",
-      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T08:01:36+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "UK signs clinical trial deal with weight-loss drugmaker Novo",
-      "summary": "Partnership is the most extensive between a pharmaceutical company and Our Future Health",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/f8f0dd0f-143e-4531-93c0-d6f49ef8895b?syn-25a6b1a6=1",
-      "published_at": "2026-12-11T08:01:10+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "BAE Lands $5 Billion Contract to Support UK Typhoon Fighters",
-      "summary": "BAE Systems Plc has won a £3.85 billion ($5 billion) 10-year contract from the UK Ministry of Defence to assist the Royal Air Force with Typhoon fighter jet maintenance and pilot support.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/bae-lands-3-85-billion-contract-to-support-uk-typhoon-fighters",
-      "published_at": "2026-12-11T08:01:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T08:00:21+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
-      "summary": "Japanese pharmaceutical stocks are emerging as one of the most promising alternatives to the faltering AI trade, as hopes for an easing of US drug-price pressure and a stronger pipeline of new treatments add to their",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-pharma-shares-seen-rallying-on-new-drugs-pricing-hopes",
-      "published_at": "2026-12-11T08:00:17+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Short Sellers Recircle BYD as Profit Woes Show No End in Sight",
-      "summary": "Bearish bets on BYD Co. have surged to a six-month high, as the Chinese electric-vehicle leader faces increased difficulties expanding overseas to offset a sales slump at home.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/short-sellers-recircle-byd-as-profit-woes-show-no-end-in-sight",
-      "published_at": "2026-12-11T08:00:16+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "‘Our own journey’: Jacky Liang’s death stirs grief, anger among shared Asian identities",
-      "summary": "The killing of Jacky Liang Jiecai in New York has stung Asian communities in the US whose own migrant journeys mirrored that of the chef before the 42-year-old Chinese national was brutally attacked in a subway station.",
+      "title": "China confirms Xi Jinping will travel to Miami G20 summit for latest Donald Trump meeting",
+      "summary": "Chinese President Xi Jinping will head to the United States for the G20 summit next week between December 13 and 16, Beijing has announced.",
       "source": "南华早报",
-      "url": "https://www.scmp.com/week-asia/people/article/3377640/our-own-journey-jacky-liangs-death-stirs-grief-anger-among-shared-asian-identities",
-      "published_at": "2026-12-11T08:00:11+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Tokyo Woman’s University Targets 50% in Alternative Assets",
-      "summary": "Tokyo Woman’s Christian University plans to allocate as much as half its investment portfolio to alternative assets over the next several years, joining a push by Japanese higher learning institutions to overhaul their",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/tokyo-woman-s-university-targets-50-in-alternative-assets",
-      "published_at": "2026-12-11T08:00:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
-      "summary": "‘All of these attacks are coming at the same time but they’re not necessarily coming from the same place,’ treasurer says of incidents spreading across Australia Get our breaking news email , free app or daily news",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "published_at": "2026-12-11T07:56:09+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Cramer's lightning round: Buy Nextpower",
-      "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
-      "published_at": "2026-12-11T07:50:58+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-      "summary": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-      "published_at": "2026-12-11T07:43:37+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
-      "summary": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
-      "published_at": "2026-12-11T07:43:04+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-      "summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-      "published_at": "2026-12-11T07:37:58+08:00"
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
+      "published_at": "2026-12-11T15:07:31+08:00"
     },
     {
       "region": "欧洲",
       "category": "经济",
-      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-      "summary": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments John Healey has refused to guarantee that the government can afford pay rises for millions of public",
+      "title": "UK Economy Stagnated in October, Ending Strong Run of Growth",
+      "summary": "Britain’s strong run of growth fizzled out in October, when higher energy prices and lending costs tightened the squeeze on households and businesses.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/uk-economy-stagnated-in-october-ending-strong-run-of-growth",
+      "published_at": "2026-12-11T15:05:06+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "summary": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+      "published_at": "2026-12-11T15:02:01+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "UK economy stalled in October as consumers faced higher energy costs",
+      "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month Business live – latest updates Britain’s economy unexpectedly stalled in October as households come under mounting pressure from",
       "source": "卫报",
-      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
-      "published_at": "2026-12-11T07:21:48+08:00"
+      "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+      "published_at": "2026-12-11T15:01:21+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+      "summary": "Half of Dublin’s electricity and 23% of Ireland’s is swallowed by the power-hungry tech units, and anger is building Lesley Cowper lives on the craggy Atlantic coastline of County Clare in the west of Ireland.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
+      "published_at": "2026-12-11T15:00:50+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Homes for sale with big kitchens for hosting in England and Wales – in pictures",
+      "summary": "From a deliberately rustic kitchen in an Arts and Crafts property to a grand one in a Grade I-listed stately home Continue reading...",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/money/gallery/2026/dec/11/homes-for-sale-big-kitchens-christmas-hosting-england-wales",
+      "published_at": "2026-12-11T15:00:49+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Poon’s HK$1.5m fine, fat bank bonuses: 5 figures investors are watching this week",
+      "summary": "From Hong Kong rising above Tokyo in a global financial centre ranking to Nasdaq extending its trading hours, this week brought a diverse mix of financial news.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/markets/article/3377698/poons-hk15m-fine-fat-bank-bonuses-5-figures-investors-are-watching-week",
+      "published_at": "2026-12-11T15:00:10+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Suspected gas blast injures couple, forces 50 residents out of Hong Kong flats",
+      "summary": "A suspected liquefied petroleum gas (LPG) leak has triggered an explosion and fire at a Hong Kong flat, shattering glass and window frames, injuring a couple and forcing about 50 residents to evacuate.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377713/suspected-gas-blast-injures-couple-forces-50-residents-out-hong-kong-flats",
+      "published_at": "2026-12-11T14:54:12+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Stock markets and oil fall on fears of further US rate rises",
+      "summary": "Wall Street set to open lower following sharp declines in Asia on Friday",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "published_at": "2026-12-11T14:52:18+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
+      "summary": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today",
+      "published_at": "2026-12-11T14:49:38+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T14:46:28+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Reliance to Pay India $1.77 Billion to Settle Gas Dispute",
+      "summary": "Reliance Industries Ltd.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/reliance-to-pay-india-govt-1-77b-to-settle-kg-basin-case",
+      "published_at": "2026-12-11T14:40:47+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "‘Historical necessity’: China joins ranks of WTO countries in 2001 – SCMP archive",
+      "summary": "This article was first published on November 11, 2001. China would officially join as a WTO member state on December 11 the same year.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/politics/article/3377533/historical-necessity-china-joins-ranks-wto-countries-2001-scmp-archive",
+      "published_at": "2026-12-11T14:30:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids",
+      "summary": "Benchmark Treasuries headed for a third day of gains as losses in technology stocks fueled demand for the safety of US government debt.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
+      "published_at": "2026-12-11T14:29:47+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "What GWR renationalisation means for passengers",
+      "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T14:20:05+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+      "summary": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "published_at": "2026-12-11T14:16:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Japan plots tax breaks to kick-start corporate consolidation",
+      "summary": "Move would defer bulk of charges on disposals if those gains are used to make acquisitions",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/26cd8f63-df47-4e14-81ea-c8e979149bd9?syn-25a6b1a6=1",
+      "published_at": "2026-12-11T14:12:38+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "China Stocks Drop as Selloff Overshadows Policy Pledges",
+      "summary": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-china-show-12-11-2026-video",
+      "published_at": "2026-12-11T14:06:33+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
+      "summary": "Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here A",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
+      "published_at": "2026-12-11T14:05:18+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+      "published_at": "2026-12-11T14:02:14+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Chinese EV makers say tighter US export controls have not hit self-driving chip supply",
+      "summary": "China’s major intelligent electric vehicle makers – in an effort to soothe consumers’ and investors’ concerns about the supply of advanced self-driving chips – have said that tightened US export controls have had no",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/china-evs/article/3377693/chinese-ev-makers-say-tighter-us-export-controls-have-not-hit-self-driving-chip-supply",
+      "published_at": "2026-12-11T14:00:12+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "summary": "Forward-deployed engineers help companies deploy AI. U.K.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "published_at": "2026-12-11T14:00:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "China Warns of Possible Retaliation After Nvidia Curbs",
+      "summary": "Washington and Beijing are sending contrasting signals on trade ahead of next week’s G20 summit in Florida, where President Donald Trump and Chinese President Xi Jinping are expected to meet.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/china-warns-of-possible-retaliation-after-nvidia-curbs-video",
+      "published_at": "2026-12-11T13:55:27+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Hong Kong plants a ‘seed’ in global chip race with first pilot production lines",
+      "summary": "Hong Kong’s semiconductor research institute has launched its first pilot production lines, with the chief executive pledging to harness the city’s scientific strengths to support national tech ambitions amid the global",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377699/hong-kong-plants-seed-global-chip-race-first-pilot-production-lines",
+      "published_at": "2026-12-11T13:55:17+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "AI Selloff Sends Asian Stocks Tumbling",
+      "summary": "Asian stocks plunged as concerns over the sustainability of the AI boom and the prospect of further Federal Reserve tightening fueled a selloff in technology shares. Bloomberg's Winnie Hsu reports.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-sends-asian-stocks-tumbling-video",
+      "published_at": "2026-12-11T13:52:27+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+      "summary": "Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according to remarks",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+      "published_at": "2026-12-11T13:10:11+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "專訪成蕾：我不能讓中國監獄的故事沒人知道",
+      "summary": "「出來以後我有很強烈的使命感，我不能夠讓這個苦白受了。」華裔澳洲記者成蕾近日出版回憶錄，詳述她從官媒主播淪為階下囚，在中國被關押1154天的經歷。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/專訪成蕾：我不能讓中國監獄的故事沒人知道/a-80186090?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-11T11:29:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Confessions of a Vinted addict – podcast",
+      "summary": "Morwenna Ferrier thought buying secondhand was helping the planet – until the 4.30am shopping sprees began and the unopened packages started piling up Guardian lifestyle writer Morwenna Ferrier made an inventory of",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/11/confessions-of-a-vinted-addict-podcast",
+      "published_at": "2026-12-11T11:00:44+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
+      "summary": "A trip to Kansas City for the company’s holiday bash gave the author’s mother a chance to see a stage show, pick up limited-edition merchandise and even kiss her TV movie crush.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
+      "published_at": "2026-12-11T09:21:14+08:00"
     },
     {
       "region": "欧洲",
@@ -236,15 +317,6 @@
       "published_at": "2026-12-11T07:18:36+08:00"
     },
     {
-      "region": "中国",
-      "category": "科技",
-      "title": "Man’s Atherton Steps Up Japan AI Bets as Fear Drives Others Out",
-      "summary": "Man Group Plc’s Japanese equities team bought AI-linked stocks following November’s selloff and may buy more if shares tumble again, betting that markets have become overly pessimistic about the sector.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/man-s-atherton-steps-up-japan-ai-bets-as-fear-drives-others-out",
-      "published_at": "2026-12-11T07:07:25+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "政治",
       "title": "马克龙：法国“已准备好”就乌克兰问题重启和谈，遗憾俄罗斯仍在回避谈判",
@@ -254,33 +326,6 @@
       "published_at": "2026-12-11T07:05:42+08:00"
     },
     {
-      "region": "中国",
-      "category": "经济",
-      "title": "China property developers face prolonged funding squeeze despite Beijing’s pledge",
-      "summary": "China’s property developers face a prolonged funding squeeze despite Beijing’s renewed pledge to stabilise the housing market, as fresh equity raises and debt extensions offer little relief from accumulated liabilities,",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/china-business/article/3377574/china-property-developers-face-prolonged-funding-squeeze-despite-beijings-pledge",
-      "published_at": "2026-12-11T07:00:09+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "RBNZ Urges People to Consider Second Bank Account on Cyber Risks",
-      "summary": "New Zealand’s central bank is urging bank customers to consider having a relationship with a second lender as a precaution against disruptions such as cyber attacks.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/rbnz-urges-people-to-consider-second-bank-account-on-cyber-risks",
-      "published_at": "2026-12-11T06:57:22+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
-      "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-      "published_at": "2026-12-11T06:41:59+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "政治",
       "title": "陷入战争泥潭的普京设法安慰俄罗斯民众",
@@ -288,15 +333,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E9%99%B7%E5%85%A5%E6%88%98%E4%BA%89%E6%B3%A5%E6%BD%AD%E7%9A%84%E6%99%AE%E4%BA%AC%E8%AE%BE%E6%B3%95%E5%AE%89%E6%85%B0%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97",
       "published_at": "2026-12-11T06:32:29+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "China’s Strategy in the Race for AI Chip Supremacy",
-      "summary": "In this Bloomberg Originals weekly documentary, we explain the three workarounds Beijing is employing when it comes to US export controls.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-s-strategy-in-the-race-for-ai-chip-supremacy",
-      "published_at": "2026-12-11T06:18:09+08:00"
     },
     {
       "region": "美国",
@@ -353,33 +389,6 @@
       "published_at": "2026-12-11T05:34:55+08:00"
     },
     {
-      "region": "中国",
-      "category": "经济",
-      "title": "Is Kim leaning towards Deng Xiaoping-style reforms in North Korea?",
-      "summary": "North Korean leader Kim Jong-un’s recent state visit to China raises a question that has hovered over the Korean peninsula for more than four decades: is North Korea finally prepared to attempt the kind of economic",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377188/kim-leaning-towards-deng-xiaoping-style-reforms-north-korea",
-      "published_at": "2026-12-11T05:30:07+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Australia Unveils $8.5 Billion of Savings to Fight Inflation",
-      "summary": "Australia’s government will slash spending across a range of programs to help contain inflation, targeting more than A$13 billion ($8.5 billion) in savings even as a slowing economy and rising unemployment push the",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/australia-unveils-8-5-billion-in-budget-cuts-to-fight-inflation",
-      "published_at": "2026-12-11T05:30:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-11T05:05:53+08:00"
-    },
-    {
       "region": "美国",
       "category": "政治",
       "title": "G20特习会晤前夕，特朗普称美中贸易休战“将获延长”",
@@ -396,15 +405,6 @@
       "source": "德国之声",
       "url": "https://www.dw.com/zh/中国-入世-25年-利弊之辩与全球贸易秩序之变/a-80192771?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2026-12-10T22:41:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "德语媒体：面对中美霸凌 欧洲不再忍气吞声",
-      "summary": "欧盟委员会周三出台了一系列政策工具，以应对中美两大贸易伙伴随时可能采取的霸凌行动。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德语媒体：面对中美霸凌-欧洲不再忍气吞声/a-80192342?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-10T22:33:00+08:00"
     }
   ]
 }
