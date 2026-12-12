@@ -1,68 +1,23 @@
 {
-  "updated_at": "2026-12-12T15:48:03+08:00",
+  "updated_at": "2026-12-12T20:26:12+08:00",
   "items": [
     {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T15:37:42+08:00"
-    },
-    {
       "region": "中国",
-      "category": "科技",
-      "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
-      "summary": "Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in China’s",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
-      "published_at": "2026-12-12T15:19:18+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "AXA Identifies Unauthorized Access to Some HK, Macau Client Data",
-      "summary": "AXA SA’s Hong Kong and Macau unit discovered unauthorized access to personal information belonging to some clients and their financial consultants, it said in a notice on its website.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/axa-identifies-unauthorized-access-to-some-hk-macau-client-data",
-      "published_at": "2026-12-12T15:09:50+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Recycling centre looking to make Christmas more affordable",
-      "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T15:05:58+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Mechanics warn social media DIY car repairs can be dangerous",
-      "summary": "Garage owners report increase in DIY repairs as drivers turn to social media for advice.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T15:05:38+08:00"
-    },
-    {
-      "region": "欧洲",
       "category": "政治",
-      "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
-      "summary": "Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids The use of bee-killing pesticides in the UK is being approved “in secret” say campaigners, as the",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
-      "published_at": "2026-12-12T15:00:30+08:00"
+      "title": "Residents welcome bid-rigging task force at Hong Kong estate meeting",
+      "summary": "Law enforcement officers from a government task force have attended an owners’ meeting at a large private housing estate in Hong Kong, in a move some residents hope will deter bid-rigging in a future maintenance",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377841/residents-welcome-bid-rigging-task-force-hong-kong-estate-meeting",
+      "published_at": "2026-12-12T20:21:02+08:00"
     },
     {
       "region": "欧洲",
       "category": "社会",
-      "title": "Axolotls to pythons: UK tenants ask landlords to house increasingly exotic pets",
-      "summary": "Introduction of Renters’ Rights Act in May has given tenants a stronger hand when asking to keep animals New rights for tenants have led to a rise in demand for pet-friendly properties, including “unusual” requests from",
+      "title": "More than 1,000 injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+      "summary": "‘There is almost no house that has not been damaged,’ local official says, as authorities investigate all possible causes including ‘sabotage’ This drone footage shows the aftermath of the explosion in Barič this",
       "source": "卫报",
-      "url": "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
-      "published_at": "2026-12-12T15:00:29+08:00"
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "published_at": "2026-12-12T20:14:40+08:00"
     },
     {
       "region": "美国",
@@ -71,34 +26,151 @@
       "summary": "One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.",
       "source": "纽约时报",
       "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html",
-      "published_at": "2026-12-12T14:46:04+08:00"
+      "published_at": "2026-12-12T20:13:46+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "published_at": "2026-12-12T20:06:27+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "Live Video Streamed Out to the World During Milwaukee Mosque Attack",
-      "summary": "“I hope that this is not something that people think, this is entertainment,” said the city’s police chief. “This is not a game.”",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/11/us/live-stream-milwaukee-islamic-center-shooting.html",
-      "published_at": "2026-12-12T14:33:52+08:00"
+      "title": "‘Run for the hills’: New York City braces for another year of SantaCon",
+      "summary": "Billed as a charity event, the annual extravaganza of fights, pee and vomit for costumed revelers is set to hit Manhattan New Yorkers don’t always agree on everything, but once a year there is something that unites the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon",
+      "published_at": "2026-12-12T20:00:35+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain evasive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "published_at": "2026-12-12T20:00:35+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
+      "summary": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies Diana has spent years taking in parcels that are not hers.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+      "published_at": "2026-12-12T20:00:34+08:00"
     },
     {
       "region": "美国",
-      "category": "科技",
-      "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
-      "summary": "China’s AI talent war is opening a new front: the race to hire researchers who can make advanced systems safer as well as more capable.",
+      "category": "社会",
+      "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+      "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipes Bernie remembers when her favorite recipe for a chocolate",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+      "published_at": "2026-12-12T20:00:33+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Money thicker than blood? 5 of Hong Kong’s most bitter family feuds",
+      "summary": "Hong Kong businesswoman Lily Chow has lost her legal bid to claim an interest in the HK$796 million controlling stake in Chevalier Group, the multinational conglomerate founded by her late father, entrepreneur and",
       "source": "南华早报",
-      "url": "https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers",
-      "published_at": "2026-12-12T14:00:13+08:00"
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377837/money-thicker-blood-5-hong-kongs-most-bitter-family-feuds",
+      "published_at": "2026-12-12T20:00:14+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "China’s first dynasty rose from a climate shock that toppled ancient civilisations",
+      "summary": "Thousands of years ago, an abrupt extreme climate event swept across the Earth, triggering severe environmental disruptions believed to have contributed to the collapse of major ancient civilisations, including in",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/science/article/3377835/chinas-first-dynasty-rose-climate-shock-toppled-ancient-civilisations",
+      "published_at": "2026-12-12T20:00:12+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "published_at": "2026-12-12T20:00:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+      "published_at": "2026-12-12T20:00:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "summary": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+      "published_at": "2026-12-12T20:00:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Data centers are eyesores. Better design could help more than just their looks",
+      "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+      "published_at": "2026-12-12T20:00:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Data breach hits European airlines including Ryanair, Wizz Air",
+      "summary": "The personal data ⁠of more than 575,000 passengers was stolen in cyberattacks reported on Friday at three budget airlines operating in Europe – Ryanair, Wizz Air and Jet2 – according to the companies and a media report,",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
+      "published_at": "2026-12-12T19:58:08+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Hong Kong to step up fight against fake qualifications, rogue agents",
+      "summary": "Hong Kong’s education chief has pledged to crack down on fake qualifications and closely monitor false advertising by unlicensed agents, after non-local students were found to have enrolled in universities using forged",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3377838/hong-kong-step-fight-against-fake-qualifications-rogue-agents",
+      "published_at": "2026-12-12T19:48:18+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "高处不胜寒：习近平的用人困局",
+      "summary": "中共领导人习近平连任几乎已成定局。随着党内人事调整临近，持续不断的清洗行动也让一个问题愈发突出：在绝对忠诚与治国能力之间，习近平将如何取舍？",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/高处不胜寒：习近平的用人困局/a-80207933?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-12T19:38:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "特朗普称普京同意节日停火 泽连斯基表示支持",
+      "summary": "特朗普与普京通话后宣布，俄方同意在12月31日至1月2日、1月6日至8日两度停火，双方还将交换3404名战俘。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/特朗普称普京同意节日停火　泽连斯基表示支持/a-80207832?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-12T19:25:00+08:00"
     },
     {
       "region": "欧洲",
       "category": "科技",
-      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-      "published_at": "2026-12-12T14:00:01+08:00"
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "published_at": "2026-12-12T19:22:22+08:00"
     },
     {
       "region": "欧洲",
@@ -107,187 +179,178 @@
       "summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
-      "published_at": "2026-12-12T14:00:01+08:00"
+      "published_at": "2026-12-12T19:17:34+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T19:14:55+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "US rallies over Jacky Liang’s death spotlight rising Asian-American political voice",
-      "summary": "Rallies are expected to draw tens of thousands of people across the United States on Saturday, organised to demand justice, push for improved safety and celebrate the life of Chinese chef Jacky Liang Jiecai, who died",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/us/article/3377822/us-rallies-over-jacky-liangs-death-spotlight-rising-asian-american-political-voice",
-      "published_at": "2026-12-12T13:56:00+08:00"
+      "title": "美商务部对进口电池及衍生产品启动国家安全调查",
+      "summary": "美国商务部周五表示，已针对电池、高性能储能系统及其他相关组件的进口启动了一项新的国家安全调查。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261212-%E7%BE%8E%E5%9B%BD%E5%AF%B9%E8%BF%9B%E5%8F%A3%E7%94%B5%E6%B1%A0%E5%8F%8A%E8%A1%8D%E7%94%9F%E4%BA%A7%E5%93%81%E5%90%AF%E5%8A%A8%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E8%B0%83%E6%9F%A5",
+      "published_at": "2026-12-12T19:07:41+08:00"
     },
     {
-      "region": "中国",
+      "region": "美国",
       "category": "市场",
-      "title": "Hong Kong aiming for gold standard in bullion trading, not just storage: officials",
-      "summary": "Hong Kong remains confident it can overcome competition from Singapore and develop into a major international bullion-trading hub, the city’s financial officials have said.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377821/hong-kong-aiming-gold-standard-bullion-trading-not-just-storage-officials",
-      "published_at": "2026-12-12T13:47:05+08:00"
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "published_at": "2026-12-12T19:05:01+08:00"
     },
     {
-      "region": "中国",
-      "category": "社会",
-      "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
-      "summary": "Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week Get our breaking news email , free app or daily news podcast The second major",
+      "region": "欧洲",
+      "category": "政治",
+      "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
+      "summary": "Move would remove reason for avoiding full-blown nationalisation of sector in England and Wales, say campaigners The UK’s statistics agency is considering whether to reclassify more than £90bn-worth of liabilities owed",
       "source": "卫报",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
-      "published_at": "2026-12-12T13:41:26+08:00"
+      "url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+      "published_at": "2026-12-12T19:00:37+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-      "summary": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-      "published_at": "2026-12-12T13:01:17+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "UK borrowers coming off five-year mortgages face ‘massive’ payment shock",
-      "summary": "This year’s increases in fixed rates have dramatically sharpened the impact of when the previous deal was secured",
+      "region": "美国",
+      "category": "科技",
+      "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+      "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
       "source": "金融时报",
-      "url": "https://www.ft.com/content/a17fa210-ac15-497b-bd2e-f3c8d6aea41a?syn-25a6b1a6=1",
-      "published_at": "2026-12-12T13:00:27+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "A rare glimpse of daily life in Russian-occupied Oleshky: starvation, drones and bodies in the street",
-      "summary": "Residents trapped for years in the Ukrainian town describe the constant fear of strikes, terrifying run-ins with drunk soldiers and the joy of finding a chocolate bar Early one morning, 73-year-old Iryna Serdiukova went",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/global-development/2026/dec/12/a-rare-glimpse-of-daily-life-in-russian-occupied-oleshky-starvation-drones-and-bodies-in-the-street",
-      "published_at": "2026-12-12T13:00:26+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "Removal of pro-Israel military tech clauses in US bill signals midterms’ impact",
-      "summary": "The outgoing Republican-majority Congress has dropped controversial budget proposals that would have given Israel unprecedented influence over the development and production of cutting-edge US military technology.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/week-asia/politics/article/3377820/removal-pro-israel-military-tech-clauses-us-bill-signals-midterms-impact",
-      "published_at": "2026-12-12T12:46:53+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Cathay helps probe how teen boarded South Africa-Hong Kong flight without checks",
-      "summary": "Cathay Pacific Airways is working with South African authorities to find out how a 16-year-old boarded a flight from Johannesburg to Hong Kong without completing the required immigration checks.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks",
-      "published_at": "2026-12-12T12:29:38+08:00"
+      "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+      "published_at": "2026-12-12T19:00:08+08:00"
     },
     {
       "region": "中国",
       "category": "科技",
-      "title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations",
-      "summary": "Huawei Technologies Co.’s shipments of its Ascend AI computing products exceeded 1 million in 2026, beating expectations, and the Chinese technology company predicted continued growth in coming years.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
-      "published_at": "2026-12-12T12:21:39+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "CK Hutchison-backed drug developer considers expansion into Hetao innovation zone",
-      "summary": "A Hong Kong-based pharmaceutical firm backed by CK Hutchison is aiming to expand its research and development operations in the city as it considers entering a flagship cross-border innovation zone between the city and",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377804/ck-hutchison-backed-drug-developer-considers-expansion-hetao-innovation-zone",
-      "published_at": "2026-12-12T12:00:17+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "From deep space to the deep seas, how China is exploring new diplomatic frontiers",
-      "summary": "China’s scientific research vessels are offering partner countries exclusive access to “strategic new frontiers” that range from the deepest depths of the ocean to outer space as a way for Beijing to expand its",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377752/deep-space-deep-seas-how-china-exploring-new-diplomatic-frontiers",
-      "published_at": "2026-12-12T12:00:09+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Move over, James Bond: Canada finally gets its own real-life spies",
-      "summary": "Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T11:55:33+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T11:54:14+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "China Orders State Firms to Back Property, Push Reforms",
-      "summary": "China urged its state-owned companies to help create a new model for property development as part of reforms to revive the crisis-stricken industry.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
-      "published_at": "2026-12-12T11:33:19+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
-      "summary": "Hong Kong-founded manufacturing-technology firm Laservall bought three grade-A office units in Kowloon Bay for HK$35.56 million (US$4.5 million), acquiring the space at a discount from a descendant of the founder of Liu",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy",
-      "published_at": "2026-12-12T11:00:10+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Woolworths Shelves Empty as Stores Feel Cyberattack Impact",
-      "summary": "Woolworths Group Ltd. is facing shortfalls in its grocery supplies in some stores around Australia less than two weeks before Christmas, after cyberattacks over the last week disrupted operations.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
-      "published_at": "2026-12-12T10:44:38+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Modi hosts rally in Toronto as India and Canada seek trade deal",
-      "summary": "Prime minister’s visit to country is first since relations were scarred by murder of a Sikh separatist in British Columbia",
+      "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
+      "summary": "The high correlation overshadows other parts of the investment story",
       "source": "金融时报",
-      "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1",
-      "published_at": "2026-12-12T10:16:51+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
-      "summary": "Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution, the benchmark’s overseer said Friday.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
-      "published_at": "2026-12-12T09:43:33+08:00"
+      "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
+      "published_at": "2026-12-12T18:30:06+08:00"
     },
     {
       "region": "美国",
       "category": "经济",
-      "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
-      "summary": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
+      "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
+      "summary": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-      "published_at": "2026-12-12T09:42:15+08:00"
+      "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
+      "published_at": "2026-12-12T18:01:52+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "The Electrical Grid That Couldn’t Stay Current",
+      "summary": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result?",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+      "published_at": "2026-12-12T18:01:52+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+      "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+      "published_at": "2026-12-12T18:01:37+08:00"
     },
     {
       "region": "欧洲",
       "category": "科技",
-      "title": "Tech Now",
-      "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+      "summary": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+      "published_at": "2026-12-12T18:01:33+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "published_at": "2026-12-12T18:00:09+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge",
+      "summary": "Ant Group chairman Eric Jing has pledged to step up strategic investments in Hong Kong’s frontier artificial intelligence sector, as the company co-hosted a high-stakes outdoor robotics competition in the city to signal",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge",
+      "published_at": "2026-12-12T17:22:23+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Free kids' Christmas events at 'challenging time'",
+      "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-12T09:00:00+08:00"
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T17:17:46+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Food bank fears closure could lead to shoplifting",
+      "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T17:07:35+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "China and Britain hold diplomatic and military talks as ties thaw ahead of G20",
+      "summary": "China stands ready to take relations with Britain to a “higher level” by seizing “new opportunities”, Beijing’s top diplomat, Wang Yi, told visiting UK National Security Adviser Jonathan Powell on Friday.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377832/china-and-britain-hold-diplomatic-and-military-talks-ties-thaw-ahead-g20",
+      "published_at": "2026-12-12T17:02:01+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+      "summary": "Europe’s role as a hedge against the AI volatility that’s roiling global markets helped regional stocks outperform this year. Some of the world’s biggest asset managers are skeptical of a repeat in 2027.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+      "published_at": "2026-12-12T17:00:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "日本欢迎并祝贺以色列迎来新总理 高市首相致祝贺信函",
+      "summary": "日本首相高市早苗12月11日向12月10日经以色列议会信任投票后就任以色列总理的加迪·艾森科特（Gadi Eisenkot）致函，表示祝贺。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261212-%E6%97%A5%E6%9C%AC%E6%AC%A2%E8%BF%8E%E5%B9%B6%E7%A5%9D%E8%B4%BA%E4%BB%A5%E8%89%B2%E5%88%97%E8%BF%8E%E6%9D%A5%E6%96%B0%E6%80%BB%E7%90%86-%E9%AB%98%E5%B8%82%E9%A6%96%E7%9B%B8%E8%87%B4%E7%A5%9D%E8%B4%BA%E4%BF%A1%E5%87%BD",
+      "published_at": "2026-12-12T16:39:59+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Banks need a post-quantum, post-AI upgrade – starting now",
+      "summary": "Every time someone in Hong Kong splits a bill by the Faster Payment System (FPS) or logs into a banking app, encryption keeps the transaction safe.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377234/banks-need-post-quantum-post-ai-upgrade-starting-now",
+      "published_at": "2026-12-12T16:30:07+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "美国国会通过预算案 避免圣诞节前联邦政府停摆",
+      "summary": "美国参议院在周五至周六的午夜截止时间前通过了预算案，避免了美国联邦政府在圣诞节前停摆。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261212-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E9%A2%84%E7%AE%97%E6%A1%88-%E9%81%BF%E5%85%8D%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%89%8D%E8%81%94%E9%82%A6%E6%94%BF%E5%BA%9C%E5%81%9C%E6%91%86",
+      "published_at": "2026-12-12T16:25:36+08:00"
     },
     {
       "region": "中国",
@@ -297,15 +360,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261211-%E8%BF%88%E9%98%BF%E5%AF%86g20%E5%B3%B0%E4%BC%9A-%E4%B9%A0%E7%89%B9%E4%BB%8A%E5%B9%B4%E5%B0%86%E7%AC%AC4%E6%AC%A1%E4%BC%9A%E6%99%A4%EF%BC%8C%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E8%83%BD%E5%90%A6%E5%BB%B6%E9%95%BF-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E6%9B%BF%E9%87%91%E6%AD%A3%E6%81%A9%E4%BC%A0%E4%BF%A1%E6%81%AF",
       "published_at": "2026-12-12T07:55:45+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
-      "summary": "OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-      "published_at": "2026-12-12T07:53:57+08:00"
     },
     {
       "region": "中国",
@@ -335,15 +389,6 @@
       "published_at": "2026-12-12T04:32:17+08:00"
     },
     {
-      "region": "美国",
-      "category": "政治",
-      "title": "特朗普邀以色列新总理艾森科特赴白宫会谈",
-      "summary": "据美联社和法新社报道，美国总统特朗普已邀请新任以色列总理加迪·艾森科特访问白宫，双方表示，希望修复过去一段时间因前总理内塔尼亚胡执政而趋于紧张的美以关系。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261211-%E7%89%B9%E6%9C%97%E6%99%AE%E9%82%80%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E8%B5%B4%E7%99%BD%E5%AE%AB%E4%BC%9A%E8%B0%88",
-      "published_at": "2026-12-12T02:46:36+08:00"
-    },
-    {
       "region": "中国",
       "category": "社会",
       "title": "因抱玩偶走红 日本小猕猴Punch离世",
@@ -360,51 +405,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261211-%E6%97%A5%E6%9C%AC%E9%A6%96%E7%9B%B8%E5%AE%A3%E5%B8%83%E5%9B%BD%E9%98%B2%E5%BC%80%E6%94%AF%E5%B0%86%E5%A2%9E%E8%87%B3gdp%E7%9A%843",
       "published_at": "2026-12-12T01:41:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "特朗普称俄乌将于节日期间停火并交换战俘",
-      "summary": "据法新社报道，美国总统特朗普周五表示，俄罗斯总统普京在一次电话交谈中同意，在新年和东正教圣诞节期间，在乌克兰实施短暂停火。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261211-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%99%AE%E4%BA%AC%E5%90%8C%E6%84%8F%E5%9C%A8%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8A%82%E5%81%87%E6%97%A5%E6%9C%9F%E9%97%B4%E5%81%9C%E7%81%AB%E5%B9%B6%E4%BA%A4%E6%8D%A2%E6%88%98%E4%BF%98",
-      "published_at": "2026-12-12T01:31:54+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "挪威情报部门：俄罗斯曾试图招募挪威公民实施破坏活动",
-      "summary": "挪威警察安全局（PST）周五宣布成立专门打击破坏行动的新部门，并表示俄罗斯曾试图招募挪威公民，在挪威境内实施破坏活动。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E6%8C%AA%E5%A8%81%E6%83%85%E6%8A%A5%E9%83%A8%E9%97%A8-%E4%BF%84%E7%BD%97%E6%96%AF%E6%9B%BE%E8%AF%95%E5%9B%BE%E6%8B%9B%E5%8B%9F%E6%8C%AA%E5%A8%81%E5%85%AC%E6%B0%91%E5%AE%9E%E6%96%BD%E7%A0%B4%E5%9D%8F%E6%B4%BB%E5%8A%A8",
-      "published_at": "2026-12-12T01:09:06+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "路透独家：中国一研究所被控与间谍活动有关 资助范围遍布全球",
-      "summary": "路透社周五（12月11号）报道，经其对学术数据库的审查显示，英国称帮助中国提升间谍能力的一家中国机构，资助了欧洲、北美及其他地区的研究人员，研究领域涵盖密码学到隐形技术等。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261211-%E8%B7%AF%E9%80%8F%E7%8B%AC%E5%AE%B6-%E4%B8%AD%E5%9B%BD%E4%B8%80%E7%A0%94%E7%A9%B6%E6%89%80%E8%A2%AB%E6%8E%A7%E4%B8%8E%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8%E6%9C%89%E5%85%B3-%E8%B5%84%E5%8A%A9%E8%8C%83%E5%9B%B4%E9%81%8D%E5%B8%83%E5%85%A8%E7%90%83",
-      "published_at": "2026-12-12T00:58:52+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "德语媒体：入世25周年——中国的崛起与西方的衰落",
-      "summary": "中国加入世界贸易组织25周年之际，《法兰克福汇报》发表评论写道，从地缘政治角度来看，当年让中国“入世”绝对是西方阵营的误判，但从道义层面而言，这又是一个正确的决定。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德语媒体：入世25周年-中国的崛起与西方的衰落/a-80202962?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-11T22:54:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "习近平将再会特朗普 本届G20有哪些看点？",
-      "summary": "二十国集团峰会下周将在美国佛罗里达州多勒尔的特朗普多拉高尔夫俱乐部举行。特朗普和习近平预计将在峰会期间举行今年第四次会晤。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/习近平将再会特朗普-本届g20有哪些看点？/a-80200789?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-11T21:53:00+08:00"
     }
   ]
 }
