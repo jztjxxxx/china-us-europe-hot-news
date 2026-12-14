@@ -1,185 +1,23 @@
 {
-  "updated_at": "2026-12-14T06:59:53+08:00",
+  "updated_at": "2026-12-14T13:49:41+08:00",
   "items": [
     {
       "region": "美国",
-      "category": "科技",
-      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-      "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "published_at": "2026-12-14T06:44:25+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "NFL week 14: Rams v 49ers, Giants v Seahawks after Bengals beat Chiefs and more – live",
-      "summary": "NFL updates from 9pm GMT kick-offs Mahomes crumbles as Bengals beat Chiefs | Mail Graham TOUCHDOWN!",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live",
-      "published_at": "2026-12-14T06:38:05+08:00"
-    },
-    {
-      "region": "中国",
       "category": "市场",
-      "title": "Australia Mulls Tighter Regulations for Private Credit Funds",
-      "summary": "Australia’s corporate regulator has unveiled stricter proposals for private credit funds in an effort to crackdown on misleading investor claims and to improve transparency across the embattled sector.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-mulls-tighter-regulations-for-private-credit-funds",
-      "published_at": "2026-12-14T06:29:08+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-      "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-      "published_at": "2026-12-14T06:28:54+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Former Canadian prime minister Paul Martin dies at 88",
-      "summary": "Former Canadian Prime Minister Paul Martin, who eliminated the country’s federal deficit as finance minister and helped create the Group of 20, has died. He was 88.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88",
-      "published_at": "2026-12-14T06:28:21+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
-      "summary": "President Volodymyr ​Zelenskyy has urged President Donald Trump to \"change tactics\" and push Russian President Vladimir Putin into negotiations.",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
+      "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
-      "published_at": "2026-12-14T06:27:24+08:00"
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "published_at": "2026-12-14T13:46:19+08:00"
     },
     {
-      "region": "美国",
-      "category": "科技",
-      "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
-      "summary": "Our favorite screen alternatives, including guided watercolor books, jigsaw puzzles and a Mexican cookbook The best holiday gifts – obsessively tested Logging off is en vogue.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
-      "published_at": "2026-12-14T06:15:47+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
-      "summary": "Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
-      "published_at": "2026-12-14T06:14:02+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "UK’s Andy Burnham arrives at G20 in Miami with AI aims, challenge to Putin",
-      "summary": "Prime Minister Andy Burnham arrived in Miami on Sunday hoping to win Britain a leading role in persuading nations to agree rules to better control artificial intelligence (AI) at a Group of 20 (G20) meeting where he",
+      "region": "中国",
+      "category": "社会",
+      "title": "Hong Kong man loses HK$15 million in Ethereum romance scam",
+      "summary": "A Hong Kong man lost more than HK$15 million (US$1.9 million) in Ethereum to an online romance scam after someone posing as a cryptocurrency investment expert allegedly lured him into a fake scheme promising guaranteed",
       "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377920/uks-andy-burnham-arrives-g20-miami-ai-aims-challenge-putin",
-      "published_at": "2026-12-14T06:01:12+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Historian Alan Macfarlane on why 2.6 million young Chinese ask him for life and AI advice",
-      "summary": "Alan Macfarlane is a British anthropologist and historian, emeritus professor at the University of Cambridge, a life fellow of King’s College and co-founder of Cam Rivers Publishing.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/article/3377876/historian-alan-macfarlane-why-26-million-young-chinese-ask-him-life-and-ai-advice",
-      "published_at": "2026-12-14T06:00:22+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Global Economy 2027: The Economic Cost of Eight Major Risks",
-      "summary": "From AI-powered hacks to conflict in Taiwan — modeling scenarios that could upend markets and economies in the year ahead.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/features/2026-12-13/global-economy-2027-the-economic-cost-of-eight-major-risks",
-      "published_at": "2026-12-14T06:00:17+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Philadelphia to Host 2028 Democratic National Convention",
-      "summary": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
-      "published_at": "2026-12-14T05:59:12+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "A New Mayor and New Promises for L.A., With the Same Thorny Challenges",
-      "summary": "Nithya Raman will be sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
-      "published_at": "2026-12-14T05:58:59+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "US-China trade breakthrough ‘unlikely’ at G20 meeting between Xi and Trump, companies say",
-      "summary": "Companies and business experts worldwide say they are closely watching the Group of 20 meeting this week and sideline events between US President Donald Trump and Chinese President Xi Jinping but expect little progress",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377919/us-china-trade-breakthrough-unlikely-g20-meeting-between-xi-and-trump-companies-say",
-      "published_at": "2026-12-14T05:48:20+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "NFL roundup: Bengals overcome sloppy Chiefs; furious Clark restrained by Lions teammates",
-      "summary": "Eagles shutout for first time since 2017 Browns continue to shine under Sanders Cincinnati’s Bryan Cook intercepted Patrick Mahomes in the end zone with less than four minutes remaining as the Bengals moved atop ⁠the",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/2026/dec/13/nfl-roundup-sunday-football-scores",
-      "published_at": "2026-12-14T05:45:54+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "FirstFT: Glitz and low expectations at Trump’s Miami G20 summit",
-      "summary": "Also in today’s newsletter: Kremlin-backed fintech laundered $10bn using Tether and Serbia steps up security after arms factory explosions",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
-      "published_at": "2026-12-14T05:42:57+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Ukraine: Russian strikes hit a hospital in Zaporizhzhia and an industrial site in Chernihiv region",
-      "summary": "At least six people were injured and 29 patients transferred to other medical facilities after a Russian strike hit a hospital in Zaporizhzhia on Sunday 13 December 2026.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv",
-      "published_at": "2026-12-14T05:24:35+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Albanese Turns to AI Execs as Woolworths Takes $118 Million Hit",
-      "summary": "Prime Minister Anthony Albanese is pressing some of the world’s most powerful technology executives to help Australia fend off a wave of cyberattacks that has cost its biggest supermarket chain A$180 million ($118",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers",
-      "published_at": "2026-12-14T05:19:50+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
-      "summary": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
-      "published_at": "2026-12-14T04:51:39+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Maryland set NCAA record as they shut out Mount St Mary’s for entire first-half",
-      "summary": "Terrapins led opponents 57-0 at half-time Game ends with 105-30 win for Maryland Lea Bartelme scored 19 points off the bench and Maryland became the first team in NCAA history to shut out an opponent through half-time",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/2026/dec/13/maryland-set-ncaa-record-as-they-shut-out-mount-st-marys-for-entire-first-half",
-      "published_at": "2026-12-14T04:48:15+08:00"
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377960/hong-kong-man-loses-hk15-million-ethereum-romance-scam",
+      "published_at": "2026-12-14T13:44:00+08:00"
     },
     {
       "region": "美国",
@@ -188,7 +26,286 @@
       "summary": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
       "source": "纽约时报",
       "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
-      "published_at": "2026-12-14T04:33:32+08:00"
+      "published_at": "2026-12-14T13:37:57+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "FirstFT: Borrowing against AI chips tops $200bn",
+      "summary": "Also in today’s newsletter: Xi’s warning to Europe and US equities outlook",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T13:30:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Stock futures rise following a losing week for traders: Live updates",
+      "summary": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "published_at": "2026-12-14T13:27:23+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
+      "summary": "The Gaza-based agency says it has recorded at least 24 deaths since Friday in various Israeli attacks across the enclave.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+      "published_at": "2026-12-14T13:19:15+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+      "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+      "published_at": "2026-12-14T13:10:05+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
+      "summary": "The US and Vietnam are set to sign a trade deal Monday, weeks after Washington threatened higher tariffs against the nation.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
+      "published_at": "2026-12-14T13:06:38+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Banks scramble to block credit card rate cap as Washington eyes crackdown",
+      "summary": "Banks across the US are rallying to stop Washington from taking a cut of one of their biggest sources of profit.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/banks-scramble-to-block-credit-card-rate-cap-as-washington-eyes-crackdown",
+      "published_at": "2026-12-14T13:02:04+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU has been urged to press for human rights reforms in the Gulf as European ministers meet",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "published_at": "2026-12-14T13:00:27+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "UK house prices could fall by 1% in 2027, Rightmove says",
+      "summary": "New seller asking prices fell by 2.9% this month to £353,791 compared with November – largest monthly drop since 2012 UK house prices could drop by 1% in 2027, Rightmove has predicted, after a sharp fall in December as",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
+      "published_at": "2026-12-14T13:00:27+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "‘Our dad played Satan. That’s maximum metal’: Horndal, the Swedish sludge metallers with a very big conscience",
+      "summary": "They sing about datacentres and union spats – and each song on their upcoming album is about a horrific fatality at various steelworks around the world. Is it true they still use landlines and answering machines?",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/music/2026/dec/14/horndal-swedish-sludge-metal-skinripper-steelworks",
+      "published_at": "2026-12-14T13:00:26+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+      "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+      "published_at": "2026-12-14T13:00:25+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
+      "summary": "Poland’s Białowieża Forest is a reminder of the wildwood that once stretched across the continent – and so precious that parts are closed to all but scientists At an undisclosed location, in the strictest part of the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+      "published_at": "2026-12-14T13:00:24+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "In its South Korean venture, China’s Zeekr seeks a spot in the luxury car market",
+      "summary": "This article was first published by The Korea Times in a partnership with the South China Morning Post.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/china-evs/article/3377955/its-south-korean-venture-chinas-zeekr-seeks-spot-luxury-car-market",
+      "published_at": "2026-12-14T13:00:23+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Not content with destroying Earth, Trump, Putin and Xi have set their sights on space | Simon Tisdall",
+      "summary": "The world’s biggest nuclear powers are recklessly weaponising the cosmos.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi",
+      "published_at": "2026-12-14T13:00:23+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "China keeps disappointing even the pessimists",
+      "summary": "The world’s worst-performing major stock market reveals a lot about the country’s problems",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T13:00:19+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Most UK utilities yet to start critical cyber defence work",
+      "summary": "New warnings about AI cracking encryption have put a spotlight on the sector’s vulnerabilities",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/46b416bf-d005-4b75-82b4-b4402f62abb1?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T13:00:10+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
+      "summary": "Big lenders bet that tech sell-off has run its course with bullish forecasts",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T13:00:10+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "The local lawmakers reining in AI",
+      "summary": "Trump opposes robust regulation. Statehouses are stepping it up",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T13:00:10+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Pipeline Politics: Canada's oil and Trump's trade war | FT Film",
+      "summary": "The FT's Canada correspondent Ilya Gridneff travels to the heart of Canada's oil sands to investigate the divisive politics of pipelines amid the country's trade war with the US",
+      "source": "金融时报",
+      "url": "https://www.ft.com/video/dcf4d992-11e3-4658-8f48-8bc3cb91934d?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T13:00:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures",
+      "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to 61 with about 90",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+      "published_at": "2026-12-14T12:56:11+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Japan faces police interpreter shortage as foreign crime grows",
+      "summary": "Police in Japan are struggling to secure enough interpreters as the country’s foreign population grows rapidly and the increasingly multinational nature of organised crime adds to the complexities of criminal",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377950/japan-faces-police-interpreter-shortage-foreign-crime-grows",
+      "published_at": "2026-12-14T12:38:32+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "China commits to ‘dynamic balance’ in trade, Xi Jinping tells EU leaders on G20 sidelines",
+      "summary": "Beijing is committed to a “dynamic balance” in trade with the EU, Chinese President Xi Jinping has told bloc chiefs Ursula von der Leyen and Antonio Costa, casting China as a “fellow traveller” of Europe that can help",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377946/china-commits-dynamic-balance-trade-xi-jinping-tells-eu-leaders-g20-sidelines",
+      "published_at": "2026-12-14T12:37:09+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Asian Stocks Rise on Tech Rebound",
+      "summary": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video",
+      "published_at": "2026-12-14T12:34:14+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+      "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "published_at": "2026-12-14T12:29:59+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Woman, 32, allegedly linked to Islamic State granted bail in Sydney",
+      "summary": "Court hears Janai Samarra Safar, arrested in May after returning to Australia from Syria, had ‘long rejected’ extremism and violence Get our breaking news email , free app or daily news podcast A woman who allegedly",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
+      "published_at": "2026-12-14T12:22:26+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "India’s Black Box Announces $500 Million US Data Center Deal",
+      "summary": "Black Box Ltd. announced a deal worth more than $500 million with an unnamed global company for a large-scale US data center infrastructure project, the largest contract in the Indian firm’s history.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal",
+      "published_at": "2026-12-14T12:15:25+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "China’s Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
+      "summary": "Comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T11:57:25+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T11:42:45+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Woolworths Hack Roils Australian Farm Supply Chains at Christmas",
+      "summary": "Australia’s agriculture sector is struggling to reroute supply chains as a major hack targeting supermarket giant Woolworths Group Ltd.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/woolworths-hack-roils-australian-farm-supply-chains-at-christmas",
+      "published_at": "2026-12-14T11:32:04+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Malaysia Interbank Rate Hits Decade High as Liquidity Tightens",
+      "summary": "Malaysia’s interbank rate climbed to the highest in more than 10 years as onshore liquidity tightened amid robust credit growth.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/malaysia-interbank-rate-hits-decade-high-as-liquidity-tightens",
+      "published_at": "2026-12-14T11:13:16+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale",
+      "summary": "Oil major’s deal with London-listed Serica Energy will create the largest publicly owned company operating in UK waters",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T08:10:14+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T08:01:45+08:00"
     },
     {
       "region": "欧洲",
@@ -209,42 +326,6 @@
       "published_at": "2026-12-14T04:17:53+08:00"
     },
     {
-      "region": "美国",
-      "category": "经济",
-      "title": "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns",
-      "summary": "Capital Brands is recalling Nutribullet 600 and 900 series blenders after more than 300 reports of consumers being injured, officials said on Thursday.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html",
-      "published_at": "2026-12-14T04:14:30+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
-      "summary": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-      "published_at": "2026-12-14T04:07:05+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Australia’s ‘Widow-Maker’ Trade Stings Bank Short Sellers Again",
-      "summary": "Short sellers betting on Australia’s worst housing slump in decades to batter the nation’s mortgage-reliant banks have been left largely disappointed this year, in a replay of the infamous “widow-maker” trade.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-widow-maker-trade-stings-bank-short-sellers-again",
-      "published_at": "2026-12-14T04:00:56+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
-      "summary": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
-      "published_at": "2026-12-14T04:00:00+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "政治",
       "title": "法国总统选举：法国绿党批准与梅朗雄阵营结盟",
@@ -263,42 +344,6 @@
       "published_at": "2026-12-14T02:13:25+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
-      "summary": "Chancellor says Britain in discussions with alliance as he prepares pathway to 3.5% of GDP on defence by 2035 John Healey has indicated that the UK could seek to redefine spending on defence as it prepares to set a",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
-      "published_at": "2026-12-14T02:00:10+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-      "summary": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-      "published_at": "2026-12-14T01:56:46+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "How to mitigate the impact of datacentres | Letters",
-      "summary": "Philip Oliver points to some solutions to the problems caused by datacentres, while Elizabeth Grist questions the idea that humanity needs them John Harris recites the familiar objections to datacentres ( As datacentres",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
-      "published_at": "2026-12-14T01:56:30+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "A very tiny gift guide: 19 little things that we’re not calling stocking stuffers",
-      "summary": "These little gifts prove good things come in small packages – no stocking required The best gifts under $10 The best gifts under $50 For more obsessively vetted gifts ideas, visit our ultimate holiday gift guide or our",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts",
-      "published_at": "2026-12-14T01:33:15+08:00"
-    },
-    {
       "region": "美国",
       "category": "政治",
       "title": "美议员指不排除通过传票获取鲁比奥领导撰写的黄仁勋机密备忘录",
@@ -306,15 +351,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261213-%E7%BE%8E%E8%AE%AE%E5%91%98%E6%8C%87%E4%B8%8D%E6%8E%92%E9%99%A4%E9%80%9A%E8%BF%87%E4%BC%A0%E7%A5%A8%E8%8E%B7%E5%8F%96%E9%B2%81%E6%AF%94%E5%A5%A5%E9%A2%86%E5%AF%BC%E6%92%B0%E5%86%99%E7%9A%84%E9%BB%84%E4%BB%81%E5%8B%8B%E6%9C%BA%E5%AF%86%E5%A4%87%E5%BF%98%E5%BD%95",
       "published_at": "2026-12-14T00:44:39+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "BBC chief suggests he does not support household levy through council tax",
-      "summary": "Matt Brittin says licence fee payers could pay less if every household contributed, as ministers prepare to publish proposals Matt Brittin, the director general of the BBC, has indicated he does not support funding the",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy",
-      "published_at": "2026-12-14T00:35:51+08:00"
     },
     {
       "region": "中国",
@@ -333,15 +369,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261213-%E8%BF%88%E9%98%BF%E5%AF%86%E7%89%B9%E4%B9%A0%E4%BC%9A%E5%9C%A8%E5%8D%B3-%E4%B8%AD%E7%BE%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%B9%E8%AF%9D%E6%8D%AE%E6%8A%A5%E9%99%B7%E5%85%A5%E5%81%9C%E6%BB%9E",
       "published_at": "2026-12-13T23:53:07+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Bank of England expected to raise interest rates for second month in row",
-      "summary": "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for fear",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
-      "published_at": "2026-12-13T23:00:07+08:00"
     },
     {
       "region": "中国",
@@ -371,15 +398,6 @@
       "published_at": "2026-12-13T22:18:00+08:00"
     },
     {
-      "region": "中国",
-      "category": "科技",
-      "title": "Burns Warns Chip Curbs Could Trigger China Retaliation",
-      "summary": "Former US Ambassador to China and NATO Nicholas Burns tells Bloomberg This Weekend host David Gura that the Nvidia controversy and proposed congressional restrictions on advanced semiconductor exports could threaten",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video",
-      "published_at": "2026-12-13T22:05:23+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "政治",
       "title": "特朗普的G20表演秀场已就绪，高光时刻留给与习近平的双边会晤",
@@ -387,24 +405,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261213-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84g20%E8%A1%A8%E6%BC%94%E7%A7%80%E5%9C%BA%E5%B7%B2%E5%B0%B1%E7%BB%AA%EF%BC%8C%E9%AB%98%E5%85%89%E6%97%B6%E5%88%BB%E7%95%99%E7%BB%99%E4%B8%8E%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E5%8F%8C%E8%BE%B9%E4%BC%9A%E6%99%A4",
       "published_at": "2026-12-13T21:45:36+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "德国外长：期待北京终于能向普京发出明确信息",
-      "summary": "本周曾对中国进行访问的德国外交部长瓦德富尔（Johann Wadephul）在受访时就俄乌战争表示：“中国必须顾及我们的核心利益，这包括俄罗斯结束这场战争。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261213-%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF-%E6%9C%9F%E5%BE%85%E5%8C%97%E4%BA%AC%E7%BB%88%E4%BA%8E%E8%83%BD%E5%90%91%E6%99%AE%E4%BA%AC%E5%8F%91%E5%87%BA%E6%98%8E%E7%A1%AE%E4%BF%A1%E6%81%AF",
-      "published_at": "2026-12-13T21:34:39+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Was the Industrial Revolution good for ordinary people? It depends",
-      "summary": "The BBC recently held a panel debate on the promise and perils of artificial intelligence.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3377696/was-industrial-revolution-good-ordinary-people-it-depends",
-      "published_at": "2026-12-13T20:30:06+08:00"
     }
   ]
 }
