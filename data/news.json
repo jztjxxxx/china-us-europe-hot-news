@@ -1,6 +1,303 @@
 {
-  "updated_at": "2026-12-17T06:43:46+08:00",
+  "updated_at": "2026-12-17T11:26:47+08:00",
   "items": [
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Bridgewater’s flagship China fund may post first annual loss amid stock rout",
+      "summary": "The flagship China fund under Ray Dalio’s Bridgewater Associates may post its first annual loss since inception after reporting a decline in net asset values for a third consecutive month, highlighting the challenging",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
+      "published_at": "2026-12-17T11:25:37+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
+      "summary": "Thailand’s stocks are set for a fourth year of foreign outflows as one of Southeast Asia’s biggest comeback stories loses steam.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/thailand-s-stocks-on-brink-of-fourth-year-of-foreign-outflows",
+      "published_at": "2026-12-17T11:16:16+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
+      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "published_at": "2026-12-17T11:15:57+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "UK police bring facial recognition to London’s West End to curb street crime",
+      "summary": "Tourists, revellers and workers in London’s West End nightlife ⁠district will have their ⁠faces scanned by police cameras and ⁠checked against a list of wanted criminals, a high-profile expansion of divisive facial",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/europe/article/3378400/uk-police-bring-facial-recognition-londons-west-end-curb-street-crime",
+      "published_at": "2026-12-17T11:14:41+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+      "summary": "Amanda Bardwell says it will take weeks to restore systems after cyber-attacks Get our breaking news email , free app or daily news podcast Woolworths has shed more than $7bn in market value after cyber-attacks",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+      "published_at": "2026-12-17T11:12:57+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
+      "summary": "Follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "published_at": "2026-12-17T11:04:38+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Cyberattacks surge across Asia as AI supercharges hacks",
+      "summary": "Empty supermarket shelves in Australia are the most visible fallout from a recent wave of cyberattacks that officials and experts warn is being supercharged by AI, outpacing government defences across the Asia-Pacific.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378395/cyberattacks-surge-across-asia-ai-supercharges-hacks",
+      "published_at": "2026-12-17T11:00:11+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+      "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T10:58:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+      "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "published_at": "2026-12-17T10:54:58+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "The PLA’s newest aircraft, anti-ship missiles and torpedoes spotted on state TV",
+      "summary": "Chinese state media reports have unofficially confirmed the deployment of multiple advanced weapon systems across the People’s Liberation Army as part of its modernisation drive.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/military/article/3378397/plas-newest-aircraft-anti-ship-missiles-and-torpedoes-spotted-state-tv",
+      "published_at": "2026-12-17T10:52:35+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Russia and Ukraine Swap Record Number of POWs",
+      "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "published_at": "2026-12-17T10:52:25+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "National Park Service Allows Visitors to Bring Guns Into Public Facilities",
+      "summary": "The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, service said.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
+      "published_at": "2026-12-17T10:41:56+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
+      "summary": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T10:36:51+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
+      "summary": "A gauge of state-run lenders’ shares has fallen more than 6% this week.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/drought-risks-hit-india-bank-stocks-as-nifty-s-record-bid-stalls",
+      "published_at": "2026-12-17T10:36:36+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
+      "summary": "The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+      "published_at": "2026-12-17T10:29:31+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
+      "summary": "Japanese refiner and oil trading company Idemitsu Kosan Co. Ltd.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/japanese-oil-trader-idemitsu-eyes-lng-opportunities-in-the-us",
+      "published_at": "2026-12-17T10:25:11+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
+      "summary": "The outgoing House speaker, whose tenure has been marked by dysfunction, division and ceding of congressional power, presided over chaos in his chamber right until the bitter end.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
+      "published_at": "2026-12-17T10:25:04+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T10:23:09+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "summary": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "published_at": "2026-12-17T10:09:37+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email , free app or daily news podcast Daniel Duggan has been extradited",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "published_at": "2026-12-17T10:05:08+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
+      "summary": "China’s central bank stepped up its support for the yuan, setting its daily reference rate for the currency stronger than analysts and traders had estimated for the first time since March.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/pboc-fixes-yuan-stronger-than-estimates-first-time-since-march",
+      "published_at": "2026-12-17T10:04:44+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "published_at": "2026-12-17T09:39:29+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "published_at": "2026-12-17T09:34:16+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "published_at": "2026-12-17T09:22:57+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T09:19:32+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "published_at": "2026-12-17T09:16:25+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "India, EU Sign Landmark Trade Agreement",
+      "summary": "India and the European Union inked a trade agreement reached earlier this year, cementing their economic partnership as mounting uncertainty in global commerce drives both to diversify their ties.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
+      "published_at": "2026-12-17T09:03:46+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base",
+      "summary": "With two domestically built large cruise ships completed, China is pushing ahead with serial production by constructing a multibillion-yuan manufacturing base in Shanghai, a key step in its efforts to develop a globally",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base",
+      "published_at": "2026-12-17T09:00:12+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T08:10:30+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T08:07:29+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Australia Dec. Inflation Expectations Fall to Lowest Since July",
+      "summary": "Australia’s expected inflation rate fell to 4.8% in December, the lowest level since July 2026, according to a survey released by the Melbourne Institute.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/australia-dec-inflation-expectations-fall-to-lowest-since-july",
+      "published_at": "2026-12-17T08:06:30+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+      "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+      "published_at": "2026-12-17T08:01:58+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+      "summary": "Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+      "published_at": "2026-12-17T07:30:06+08:00"
+    },
     {
       "region": "中国",
       "category": "政治",
@@ -9,150 +306,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%B9%A0%E7%89%B9%E4%BC%9A-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%80%E8%8E%B7%E6%97%A0%E5%87%A0",
       "published_at": "2026-12-17T06:39:58+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
-      "summary": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
-      "published_at": "2026-12-17T06:38:59+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Rebecca Patterson: Lower Gas Prices Are a Consumer Tax Cut",
-      "summary": "Rebecca Patterson says investors have reason to reassess AI-related stocks as inflation remains sticky, the Federal Reserve signals further rate hikes, and potential AI guardrails could raise costs and slow data-center",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/patterson-lower-gas-prices-are-a-consumer-tax-cut-video",
-      "published_at": "2026-12-17T06:37:46+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
-      "summary": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
-      "published_at": "2026-12-17T06:37:16+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T06:33:13+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer",
-      "summary": "Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop in Austin, Texas.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html",
-      "published_at": "2026-12-17T06:28:12+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Rapper Doechii responds to Gotye's lawsuit over Anxiety sample",
-      "summary": "Doechii and record label Top Dawg Entertainment blame Capitol Records for not paying Gotye to use his Somebody That I Used to Know.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T06:17:20+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "This Blood Test Promises Early Cancer Detection. For Many Patients, It Sows Confusion",
-      "summary": "A newly approved cancer-detection test could lead to fruitless and frightening searches, experts say.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
-      "published_at": "2026-12-17T06:16:58+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-      "published_at": "2026-12-17T06:16:56+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap",
-      "summary": "Asian stocks were poised to open higher on Thursday as a rally in US chipmakers revived optimism over the artificial intelligence trade, outweighing concerns over further Federal Reserve interest-rate hikes.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
-      "published_at": "2026-12-17T06:13:27+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-      "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-      "published_at": "2026-12-17T06:11:21+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-      "summary": "The pullback comes as Starbucks CEO Brian Niccol is increasingly confident about the company's trajectory after more than two years at the helm",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
-      "published_at": "2026-12-17T06:08:35+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-      "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-      "published_at": "2026-12-17T06:01:42+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Justice Department breached as part of AI-powered hacking wave",
-      "summary": "A hacker or hackers broke into a DOJ emergency alert system as part of an AI-powered hacking wave that exploited vulnerable Microsoft systems.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
-      "published_at": "2026-12-17T06:01:35+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "A reunified Taiwan could keep its electoral practices, mainland Chinese academics suggest",
-      "summary": "Taiwan could retain its existing electoral practices and freedom of speech after reunification, under a five-point proposal unveiled at a forum hosted by a top mainland university.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/politics/article/3378308/reunified-taiwan-could-keep-its-electoral-practices-mainland-academics-suggest",
-      "published_at": "2026-12-17T06:00:12+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
-      "summary": "Pablo Hernandez de Cos got the final nod from European leaders to take over as European Central Bank president next year.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/de-cos-gets-eu-leaders-green-light-to-succeed-lagarde-at-ecb",
-      "published_at": "2026-12-17T05:51:37+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "New Zealand Economy Grew Less Than Forecast on Soft Spending",
-      "summary": "New Zealand’s economic growth undershot estimates in the three months through September as high living costs and rising interest rates curbed domestic demand and weighed on residential investment.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-zealand-economy-grew-less-than-forecast-on-soft-spending",
-      "published_at": "2026-12-17T05:49:41+08:00"
     },
     {
       "region": "欧洲",
@@ -200,24 +353,6 @@
       "published_at": "2026-12-17T05:27:43+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
-      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T05:27:42+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
-      "summary": "Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
-      "published_at": "2026-12-17T05:27:10+08:00"
-    },
-    {
       "region": "美国",
       "category": "科技",
       "title": "美国四州联手起诉中美AI巨头 要求实施独立安全监管",
@@ -236,123 +371,6 @@
       "published_at": "2026-12-17T05:21:29+08:00"
     },
     {
-      "region": "中国",
-      "category": "经济",
-      "title": "China Fends Off Another Push to Curb Its Cheap Exports",
-      "summary": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
-      "published_at": "2026-12-17T05:13:51+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "BOJ Set to Cap Year With Most Rate Hikes in 37 Years: Day Guide",
-      "summary": "The Bank of Japan is set to finish 2026 having delivered the most interest-rate increases in a calendar year since 1989 as it seeks to prevent inflation from overshooting its target.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/boj-set-to-cap-year-with-most-rate-hikes-in-37-years-day-guide",
-      "published_at": "2026-12-17T05:00:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
-      "summary": "Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
-      "published_at": "2026-12-17T04:25:34+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Australia Becomes Cautionary Tale of Hackers Roiling a Country",
-      "summary": "In just over a week, hackers gained access to over 14 million peoples’ data and wiped $4 billion off the value of Australia’s largest retailer.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/australia-becomes-cautionary-tale-of-hackers-roiling-a-country",
-      "published_at": "2026-12-17T04:00:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Nvidia Halves From Record High as Huang Scrutiny Grows",
-      "summary": "Bloomberg’s Ed Ludlow breaks down Nvidia’s deepening selloff, with shares down 50% from their all-time high amid reports that CEO Jensen Huang admitted to additional affairs with foreign nationals.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-tech-12-16-2026-video",
-      "published_at": "2026-12-17T03:32:16+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
-      "summary": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
-      "published_at": "2026-12-17T03:27:35+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-      "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if you’re caught in a data hack The owner of",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-      "published_at": "2026-12-17T03:24:46+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "India, EU Sign Trade Pact in Shift Away From Trump",
-      "summary": "India and the European Union inked a trade agreement, cementing their economic partnership as President Trump’s tariff war and China’s moves to restrict critical mineral exports drive both to diversify their ties",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/india-eu-sign-trade-pact-in-shift-away-from-trump-video",
-      "published_at": "2026-12-17T03:18:26+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Erebor Bank Teams Up With Taiwan to Counter Chinese Investment",
-      "summary": "Erebor Bank is partnering with Taiwan to mobilize billions of dollars in American capital as an alternative to Chinese investment in AI, energy and critical materials.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/palmer-luckey-bets-on-american-capital-to-counter-china-video",
-      "published_at": "2026-12-17T03:16:53+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-      "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
-      "published_at": "2026-12-17T03:11:48+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Prosecutors charge two former WHSmith executives with fraud",
-      "summary": "Justice department declines to charge UK retailer itself after it self-disclosed accounting irregularities",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/c4ccbdbe-a84f-413b-8675-b0ecddb9ab9a?syn-25a6b1a6=1",
-      "published_at": "2026-12-17T02:55:49+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Altnet M&A tests the UK’s willingness to move with the times",
-      "summary": "In trying to protect competition, CMA risks leaving the UK with a weaker broadband market and consumers worse off in the long run",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/f37099fc-a8b5-44cc-a0bc-ae97367622f0?syn-25a6b1a6=1",
-      "published_at": "2026-12-17T02:48:16+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Albanian fisher jailed for trying to smuggle 17 people into UK",
-      "summary": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into the UK on a sailing yacht has been jailed",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
-      "published_at": "2026-12-17T02:46:24+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "科技",
       "title": "Firewall breached: inside the 18 December Guardian Weekly",
@@ -360,15 +378,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/news/2026/dec/16/firewall-breached-inside-the-18-december-guardian-weekly",
       "published_at": "2026-12-17T02:00:51+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "They were laid off in the AI boom. But they’re still betting on tech",
-      "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-      "published_at": "2026-12-17T01:00:49+08:00"
     },
     {
       "region": "中国",
@@ -396,15 +405,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261216-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A3%8E%E6%B3%A2%E4%BB%A4%E7%89%B9-%E4%B9%A0%E4%BA%8C%E4%BA%BA%E5%8F%97%E6%8C%AB-%E7%BB%A7%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%BD%AE%E5%88%B0%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E6%89%BF%E5%8E%8B",
       "published_at": "2026-12-17T00:01:45+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "德语媒体：中国也同样需要欧洲",
-      "summary": "《南德意志报》评论指出，G20峰会上，中国党和国家领导人习近平就中欧贸易失衡问题所做出的善意表述，也折射出了中国对欧洲市场的依赖。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德语媒体：中国也同样需要欧洲/a-80241996?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-16T23:13:00+08:00"
     }
   ]
 }
