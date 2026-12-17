@@ -1,230 +1,248 @@
 {
-  "updated_at": "2026-12-17T11:26:47+08:00",
+  "updated_at": "2026-12-17T22:32:28+08:00",
   "items": [
     {
-      "region": "中国",
-      "category": "市场",
-      "title": "Bridgewater’s flagship China fund may post first annual loss amid stock rout",
-      "summary": "The flagship China fund under Ray Dalio’s Bridgewater Associates may post its first annual loss since inception after reporting a decline in net asset values for a third consecutive month, highlighting the challenging",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
-      "published_at": "2026-12-17T11:25:37+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
-      "summary": "Thailand’s stocks are set for a fourth year of foreign outflows as one of Southeast Asia’s biggest comeback stories loses steam.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/thailand-s-stocks-on-brink-of-fourth-year-of-foreign-outflows",
-      "published_at": "2026-12-17T11:16:16+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
-      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "region": "美国",
+      "category": "科技",
+      "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
+      "summary": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "published_at": "2026-12-17T11:15:57+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "UK police bring facial recognition to London’s West End to curb street crime",
-      "summary": "Tourists, revellers and workers in London’s West End nightlife ⁠district will have their ⁠faces scanned by police cameras and ⁠checked against a list of wanted criminals, a high-profile expansion of divisive facial",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/europe/article/3378400/uk-police-bring-facial-recognition-londons-west-end-curb-street-crime",
-      "published_at": "2026-12-17T11:14:41+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-      "summary": "Amanda Bardwell says it will take weeks to restore systems after cyber-attacks Get our breaking news email , free app or daily news podcast Woolworths has shed more than $7bn in market value after cyber-attacks",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-      "published_at": "2026-12-17T11:12:57+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
-      "summary": "Follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a parliamentary inquiry into the",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "published_at": "2026-12-17T11:04:38+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Cyberattacks surge across Asia as AI supercharges hacks",
-      "summary": "Empty supermarket shelves in Australia are the most visible fallout from a recent wave of cyberattacks that officials and experts warn is being supercharged by AI, outpacing government defences across the Asia-Pacific.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378395/cyberattacks-surge-across-asia-ai-supercharges-hacks",
-      "published_at": "2026-12-17T11:00:11+08:00"
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "published_at": "2026-12-17T22:30:40+08:00"
     },
     {
       "region": "美国",
       "category": "科技",
-      "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
-      "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T10:58:08+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-      "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-      "published_at": "2026-12-17T10:54:58+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "The PLA’s newest aircraft, anti-ship missiles and torpedoes spotted on state TV",
-      "summary": "Chinese state media reports have unofficially confirmed the deployment of multiple advanced weapon systems across the People’s Liberation Army as part of its modernisation drive.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3378397/plas-newest-aircraft-anti-ship-missiles-and-torpedoes-spotted-state-tv",
-      "published_at": "2026-12-17T10:52:35+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Russia and Ukraine Swap Record Number of POWs",
-      "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-      "published_at": "2026-12-17T10:52:25+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "National Park Service Allows Visitors to Bring Guns Into Public Facilities",
-      "summary": "The new rules, effective Wednesday, apply to spaces such as visitor centers and exhibit halls. Their application will depend on federal, state and local laws, service said.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
-      "published_at": "2026-12-17T10:41:56+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
-      "summary": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T10:36:51+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
-      "summary": "A gauge of state-run lenders’ shares has fallen more than 6% this week.",
+      "title": "Lutnick Defends Record on Chip Controls to Start Senate Hearing",
+      "summary": "Commerce Secretary Howard Lutnick defended his department’s efforts to enforce export restrictions on advanced AI chips, directing criticism away from President Donald Trump and toward the previous administration.",
       "source": "彭博",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/drought-risks-hit-india-bank-stocks-as-nifty-s-record-bid-stalls",
-      "published_at": "2026-12-17T10:36:36+08:00"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
+      "published_at": "2026-12-17T22:23:44+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Here’s the latest.",
+      "summary": "Here’s the latest.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/heres-the-latest",
+      "published_at": "2026-12-17T22:21:41+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
+      "summary": "President calls his last-minute veto ‘courageous’; Republican House speaker to call vote to override it Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "published_at": "2026-12-17T22:21:39+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "House of Lords to be replaced by indirectly elected senate, says Burnham as he sets out 10-year plan – UK politics live",
+      "summary": "Prime minister addresses Commons on his 10-year plan and says Lords will be scrapped in favour of a representative second chamber Another care worker follows Sam.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+      "published_at": "2026-12-17T22:20:45+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T22:19:13+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
+      "summary": "Julius Baer Group Ltd. has settled a labor court lawsuit with a staffer who claimed he was dismissed after raising the alarm about alleged sanctions violations linked to the taking on of clients from Iran and Russia.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
+      "published_at": "2026-12-17T22:18:24+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Hong Kong’s CityU investigates reports of students using smart glasses in exams",
+      "summary": "Hong Kong’s City University has received a few reports of students suspected of cheating with smart glasses in exams this year, warning that offenders could face disciplinary action up to termination of their studies.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378522/hong-kongs-cityu-investigates-reports-students-using-smart-glasses-exams",
+      "published_at": "2026-12-17T22:16:16+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "European Central Bank Raises Rates for Third Time This Year",
+      "summary": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+      "published_at": "2026-12-17T22:15:54+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "What’s in the Epstein Bill Trump Vetoed?",
+      "summary": "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html",
+      "published_at": "2026-12-17T22:15:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
+      "summary": "CNBC is launching the Inside Wealth Calendar — your guide to the most intriguing events on the global wealth circuit in 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
+      "published_at": "2026-12-17T22:11:33+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "published_at": "2026-12-17T22:09:02+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
+      "summary": "Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision Bank of England leaves interest rates on hold at 4% Andy Burnham’s pledge to cap train ticket prices has hit the share price of",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+      "published_at": "2026-12-17T22:08:54+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "德语媒体：中美博弈正是欧洲的机会",
+      "summary": "《商报》评论认为，在内需疲软以及中美冲突不断加剧的大背景下，欧洲市场对北京而言比以往任何时候都更有吸引力，这也使欧洲在与中国的博弈中变得更为主动。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/德语媒体：中美博弈正是欧洲的机会/a-80255031?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-17T22:07:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+      "published_at": "2026-12-17T22:06:47+08:00"
     },
     {
       "region": "美国",
       "category": "经济",
-      "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
-      "summary": "The dining world was scrambling for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-      "published_at": "2026-12-17T10:29:31+08:00"
+      "title": "Fed’s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace",
+      "summary": "Federal Reserve Bank of Chicago President Austan Goolsbee said future interest-rate moves will depend on whether inflation cools toward the US central bank’s target.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/fed-s-goolsbee-says-fed-rate-path-depends-on-disinflation-pace",
+      "published_at": "2026-12-17T22:06:23+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T22:04:59+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "Hong Kong urges stronger collaboration as cyberattacks surge, breaches rise 76%",
+      "summary": "Hong Kong’s innovation minister has called for stronger collaboration to fight off an unprecedented wave of cyberattacks heavily targeting the financial hub, with the privacy watchdog revealing a 76 per cent",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378521/hong-kong-urges-stronger-collaboration-cyberattacks-surge-breaches-rise-76",
+      "published_at": "2026-12-17T22:04:48+08:00"
     },
     {
       "region": "美国",
       "category": "市场",
-      "title": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
-      "summary": "Japanese refiner and oil trading company Idemitsu Kosan Co. Ltd.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/japanese-oil-trader-idemitsu-eyes-lng-opportunities-in-the-us",
-      "published_at": "2026-12-17T10:25:11+08:00"
+      "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+      "summary": "Nvidia is up big premarket, and Micron reports earnings tonight.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "published_at": "2026-12-17T22:04:01+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
-      "summary": "The outgoing House speaker, whose tenure has been marked by dysfunction, division and ceding of congressional power, presided over chaos in his chamber right until the bitter end.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
-      "published_at": "2026-12-17T10:25:04+08:00"
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T22:03:48+08:00"
     },
     {
       "region": "美国",
       "category": "科技",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T10:23:09+08:00"
+      "title": "President of Nasdaq Texas Outlines Plans for the State",
+      "summary": "Rachel Racz, President of Nasdaq Texas and Senior Vice President, Listings, spoke with Texas Bureau Chief Julie Fine about their expanding presence in the state and why she believes competition is good.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/president-of-nasdaq-texas-outlines-plans-for-the-state-video",
+      "published_at": "2026-12-17T22:02:31+08:00"
     },
     {
-      "region": "中国",
-      "category": "市场",
-      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-      "summary": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-      "published_at": "2026-12-17T10:09:37+08:00"
-    },
-    {
-      "region": "中国",
+      "region": "欧洲",
       "category": "社会",
-      "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
-      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email , free app or daily news podcast Daniel Duggan has been extradited",
+      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+      "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this",
       "source": "卫报",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-      "published_at": "2026-12-17T10:05:08+08:00"
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "published_at": "2026-12-17T22:02:04+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+      "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+      "published_at": "2026-12-17T22:01:48+08:00"
     },
     {
       "region": "中国",
-      "category": "市场",
-      "title": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
-      "summary": "China’s central bank stepped up its support for the yuan, setting its daily reference rate for the currency stronger than analysts and traders had estimated for the first time since March.",
+      "category": "科技",
+      "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+      "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+      "published_at": "2026-12-17T22:00:42+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+      "summary": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is tedious – which is",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+      "published_at": "2026-12-17T22:00:42+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark conservation’ deal",
+      "summary": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes The US Forest Service has acquired a massive plot of land near California’s Lake Tahoe, in one of the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+      "published_at": "2026-12-17T22:00:41+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "‘Grand Theft Auto VI’ and Zelda Fuel 31% Game Spending",
+      "summary": "Gamers in the US spent $7.13 billion in November, setting a new high for the month thanks to the release of Grand Theft Auto VI and the remake of The Legend of Zelda: Ocarina of Time, according to market tracker",
       "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/pboc-fixes-yuan-stronger-than-estimates-first-time-since-march",
-      "published_at": "2026-12-17T10:04:44+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "published_at": "2026-12-17T09:39:29+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-      "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-      "published_at": "2026-12-17T09:34:16+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "published_at": "2026-12-17T09:22:57+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T09:19:32+08:00"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending",
+      "published_at": "2026-12-17T22:00:00+08:00"
     },
     {
       "region": "美国",
@@ -233,178 +251,160 @@
       "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
       "source": "纽约时报",
       "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "published_at": "2026-12-17T09:16:25+08:00"
+      "published_at": "2026-12-17T21:59:09+08:00"
     },
     {
       "region": "欧洲",
       "category": "经济",
-      "title": "India, EU Sign Landmark Trade Agreement",
-      "summary": "India and the European Union inked a trade agreement reached earlier this year, cementing their economic partnership as mounting uncertainty in global commerce drives both to diversify their ties.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
-      "published_at": "2026-12-17T09:03:46+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base",
-      "summary": "With two domestically built large cruise ships completed, China is pushing ahead with serial production by constructing a multibillion-yuan manufacturing base in Shanghai, a key step in its efforts to develop a globally",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base",
-      "published_at": "2026-12-17T09:00:12+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T08:10:30+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Interest rate vote on knife-edge ahead of decision",
-      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T08:07:29+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Australia Dec. Inflation Expectations Fall to Lowest Since July",
-      "summary": "Australia’s expected inflation rate fell to 4.8% in December, the lowest level since July 2026, according to a survey released by the Melbourne Institute.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/australia-dec-inflation-expectations-fall-to-lowest-since-july",
-      "published_at": "2026-12-17T08:06:30+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
-      "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an",
+      "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+      "summary": "British promoter went from Brighton club nights to global stadiums, and brokered a series of major philanthropic events Harvey Goldsmith, the British concert promoter behind giant events such as Live Aid, has died aged",
       "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-      "published_at": "2026-12-17T08:01:58+08:00"
+      "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+      "published_at": "2026-12-17T21:58:14+08:00"
     },
     {
-      "region": "美国",
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Highland Spring Taps Bridge Lender as Owner’s Debt Sours",
+      "summary": "Highland Spring Ltd., the bottled-water company controlled by the Emirati Al Tajir family, has turned to a bridge lender to help refinance its bank debt as some of the dynasty’s prized London properties come under",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/highland-spring-taps-bridge-lender-as-owner-s-debt-sours",
+      "published_at": "2026-12-17T21:46:59+08:00"
+    },
+    {
+      "region": "欧洲",
       "category": "经济",
-      "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
-      "summary": "Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
-      "published_at": "2026-12-17T07:30:06+08:00"
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T21:43:08+08:00"
     },
     {
       "region": "中国",
       "category": "政治",
-      "title": "年内四次习特会 特朗普所获无几 ？",
-      "summary": "G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国家主席习近平坐在自己身边，显得非常亲密。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%B9%A0%E7%89%B9%E4%BC%9A-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%80%E8%8E%B7%E6%97%A0%E5%87%A0",
-      "published_at": "2026-12-17T06:39:58+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "旅法大熊猫双胞胎即将回国 新一对明年1月抵法",
-      "summary": "目前旅居法国的最后两只大熊猫将于12月17日启程返回中国。在明年1月迎来新一对大熊猫之前，法国各动物园将自2012年以来首次没有大熊猫与游客见面。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261216-%E6%97%85%E6%B3%95%E5%A4%A7%E7%86%8A%E7%8C%AB%E5%8F%8C%E8%83%9E%E8%83%8E%E5%8D%B3%E5%B0%86%E5%9B%9E%E5%9B%BD-%E6%96%B0%E4%B8%80%E5%AF%B9%E6%98%8E%E5%B9%B41%E6%9C%88%E6%8A%B5%E6%B3%95",
-      "published_at": "2026-12-17T05:47:02+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "俄乌再度互换战俘 双方各释放502人 美国特使现场见证",
-      "summary": "乌克兰和俄罗斯周三（12月16日）在白俄罗斯再次交换战俘，双方各释放502人。美国特使威特科夫和库什纳现场见证了此次交换，并表示切身感受到这场持续近五年的战争给民众带来的深重苦难。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261216-%E4%BF%84%E4%B9%8C%E5%86%8D%E5%BA%A6%E4%BA%92%E6%8D%A2%E6%88%98%E4%BF%98-%E5%8F%8C%E6%96%B9%E5%90%84%E9%87%8A%E6%94%BE502%E4%BA%BA-%E7%BE%8E%E5%9B%BD%E7%89%B9%E4%BD%BF%E7%8E%B0%E5%9C%BA%E8%A7%81%E8%AF%81",
-      "published_at": "2026-12-17T05:43:25+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "中国副外长华春莹再出任外交部发言人",
-      "summary": "中国国务院新闻办公室周三（12月16日）公布“中央国家机关和地方2027年新闻发言人名录”，中国外交部副部长华春莹再度出任中国外交部新闻发言人。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E4%B8%AD%E5%9B%BD%E5%89%AF%E5%A4%96%E9%95%BF%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%87%BA%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%91%E8%A8%80%E4%BA%BA",
-      "published_at": "2026-12-17T05:38:39+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "特朗普抛弃乌克兰 法国主持“反导联盟”力挺泽连斯基",
-      "summary": "在美国总统特朗普拒绝邀请泽连斯基出席G20并显示明显的亲俄立场后，乌克兰总统周三在巴黎和布鲁塞尔寻求欧洲领袖的支持。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%9B%E5%BC%83%E4%B9%8C%E5%85%8B%E5%85%B0-%E6%B3%95%E5%9B%BD%E4%B8%BB%E6%8C%81-%E5%8F%8D%E5%AF%BC%E8%81%94%E7%9B%9F-%E5%8A%9B%E6%8C%BA%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA",
-      "published_at": "2026-12-17T05:38:12+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "英伟达丑闻持续发酵 纽约州总检察长启动调查",
-      "summary": "法新社周三（12月16日）从知情人士处获悉，美国纽约州民主党籍总检察长詹姆斯已对深陷丑闻的芯片巨头英伟达启动独立调查。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261216-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%B8%91%E9%97%BB%E6%8C%81%E7%BB%AD%E5%8F%91%E9%85%B5-%E7%BA%BD%E7%BA%A6%E5%B7%9E%E6%80%BB%E6%A3%80%E5%AF%9F%E9%95%BF%E5%90%AF%E5%8A%A8%E8%B0%83%E6%9F%A5",
-      "published_at": "2026-12-17T05:27:43+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "美国四州联手起诉中美AI巨头 要求实施独立安全监管",
-      "summary": "美国四个州对中美两国多家主要人工智能（AI）企业提起诉讼，要求法院下令阻止这些企业开发和发布被指对儿童及公共安全构成不可接受风险的人工智能系统。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261216-%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%81%94%E6%89%8B%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8Eai%E5%B7%A8%E5%A4%B4-%E8%A6%81%E6%B1%82%E5%AE%9E%E6%96%BD%E7%8B%AC%E7%AB%8B%E5%AE%89%E5%85%A8%E7%9B%91%E7%AE%A1",
-      "published_at": "2026-12-17T05:25:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "泽连斯基抵达布鲁塞尔出席欧盟峰会 寻求欧洲盟友支持",
-      "summary": "乌克兰总统泽连斯基周三（12月16日）晚抵达布鲁塞尔，将在欧盟峰会上寻求欧洲盟友的支持。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261216-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%8A%B5%E8%BE%BE%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E5%87%BA%E5%B8%AD%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A-%E5%AF%BB%E6%B1%82%E6%AC%A7%E6%B4%B2%E7%9B%9F%E5%8F%8B%E6%94%AF%E6%8C%81",
-      "published_at": "2026-12-17T05:21:29+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Firewall breached: inside the 18 December Guardian Weekly",
-      "summary": "Germany’s AfD in power. Plus: 2026 in review Get the Guardian Weekly delivered to your home address Welcome to our final issue of 2026.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/news/2026/dec/16/firewall-breached-inside-the-18-december-guardian-weekly",
-      "published_at": "2026-12-17T02:00:51+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "韩国芯片工程师在中国被判八年监禁，曾任职三星，后加入长鑫存储",
-      "summary": "一名韩国工程师的女儿向路透社透露，中国安徽合肥的一家法院周三（12月16日）以间谍罪判处她的父亲八年有期徒刑。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261216-%E9%9F%A9%E5%9B%BD%E8%8A%AF%E7%89%87%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%A2%AB%E5%88%A4%E5%A4%84%E5%85%AB%E5%B9%B4%E7%9B%91%E7%A6%81%EF%BC%8C%E6%9B%BE%E4%BB%BB%E8%81%8C%E4%B8%89%E6%98%9F%EF%BC%8C%E5%90%8E%E5%8A%A0%E5%85%A5%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8",
-      "published_at": "2026-12-17T00:18:24+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "泽连斯基称愿卸任换停战 特朗普相信普京想要达成协议",
-      "summary": "乌克兰总统泽连斯基12月15日接受路透社采访时表示，如果俄罗斯愿意结束战争，他愿意卸任且不再寻求连任。",
+      "title": "剑指中国制造：美国国会将通过《2026年联网汽车安全法案》",
+      "summary": "美国国会即将通过《2026年联网汽车安全法案》，这意味着美国汽车市场的大门将继续对中国关闭几十年。",
       "source": "德国之声",
-      "url": "https://www.dw.com/zh/泽连斯基称愿卸任换停战-特朗普相信普京想要达成协议/a-80243450?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-17T00:15:00+08:00"
+      "url": "https://www.dw.com/zh/剑指中国制造：美国国会将通过《2026年联网汽车安全法案》/a-80253689?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-17T21:37:00+08:00"
     },
     {
       "region": "欧洲",
+      "category": "科技",
+      "title": "EU slaps TikTok with record US$2 billion fine over alleged ‘addictive design’",
+      "summary": "The European Commission has slapped TikTok with a record €1.91 billion (US$2.04 billion) fine for its alleged “addictive design” and failure to properly assess risks to users’ well-being, while the social media platform",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design",
+      "published_at": "2026-12-17T21:35:43+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Staff and customers relieved budget retailer Poundland saved",
+      "summary": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T21:35:42+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "“成瘾性设计”：欧盟对TikTok处以天价罚款",
+      "summary": "欧盟周四宣布对TikTok处以19.1亿欧元罚款，理由是该平台未能保护用户、尤其是少年儿童免受其“成瘾性设计带来的有害影响”。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/成瘾性设计-：欧盟对tiktok处以天价罚款/a-80253506?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-17T20:56:00+08:00"
+    },
+    {
+      "region": "中国",
       "category": "政治",
-      "title": "英伟达风波令特、习二人受挫；继黄仁勋之后，轮到卢特尼克承压",
-      "summary": "各位好，本次出刊的法国世界报头版聚焦以下内容：二十国集团峰会上，特朗普大肆展示他与普京的默契；",
+      "title": "美驻台官员曾在外交电报中警告：英伟达芯片经台湾大规模走私至中国",
+      "summary": "美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。",
       "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261216-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A3%8E%E6%B3%A2%E4%BB%A4%E7%89%B9-%E4%B9%A0%E4%BA%8C%E4%BA%BA%E5%8F%97%E6%8C%AB-%E7%BB%A7%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%BD%AE%E5%88%B0%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E6%89%BF%E5%8E%8B",
-      "published_at": "2026-12-17T00:01:45+08:00"
+      "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261217-%E7%BE%8E%E9%A9%BB%E5%8F%B0%E5%AE%98%E5%91%98%E6%9B%BE%E5%9C%A8%E5%A4%96%E4%BA%A4%E7%94%B5%E6%8A%A5%E4%B8%AD%E8%AD%A6%E5%91%8A-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%BB%8F%E5%8F%B0%E6%B9%BE%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B5%B0%E7%A7%81%E8%87%B3%E4%B8%AD%E5%9B%BD",
+      "published_at": "2026-12-17T20:51:19+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "澎湃新闻揭露病猪宰销产业链遭删文 食安信任危机叠加政务信任危机",
+      "summary": "上海报业旗下的澎湃新闻12月11日发布题为《追踪濒死病猪宰销产业链》的调查报道和视频，揭露哈尔滨猪贩收购的病猪在官方认定的屠宰企业拿到“合格证”后被做成加工肉类流向市场。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/澎湃新闻揭露病猪宰销产业链遭删文-食安信任危机叠加政务信任危机/a-80252678?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-17T20:33:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
+      "summary": "Chinese AI chipmaker Hygon Information Technology is betting that its newly unveiled DCU-4G processor and compatibility with mainstream software will help scale domestic artificial intelligence training towards the",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
+      "published_at": "2026-12-17T20:30:13+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "中美斗而不破，东南亚分化突围",
+      "summary": "随着二十国集团（G20）领导人峰会在美国迈阿密落下帷幕，亚太经贸博弈正逼近2027年1月的最终决断窗口。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261217-%E4%B8%AD%E7%BE%8E%E6%96%97%E8%80%8C%E4%B8%8D%E7%A0%B4%EF%BC%8C%E4%B8%9C%E5%8D%97%E4%BA%9A%E5%88%86%E5%8C%96%E7%AA%81%E5%9B%B4",
+      "published_at": "2026-12-17T20:28:17+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "中国在古巴站稳脚跟，美国“不会长期容忍”，警告哈瓦那“勿蹈马杜罗覆辙”",
+      "summary": "本台订阅的12月17日出刊的法国主流日刊与中国相关的话题有两则，首先一起来看费加罗报刊出的“中国在古巴有条不紊地推进布局”。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261217-%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8F%A4%E5%B7%B4%E7%AB%99%E7%A8%B3%E8%84%9A%E8%B7%9F%EF%BC%8C%E7%BE%8E%E5%9B%BD-%E4%B8%8D%E4%BC%9A%E9%95%BF%E6%9C%9F%E5%AE%B9%E5%BF%8D-%EF%BC%8C%E8%AD%A6%E5%91%8A%E5%93%88%E7%93%A6%E9%82%A3-%E5%8B%BF%E8%B9%88%E9%A9%AC%E6%9D%9C%E7%BD%97%E8%A6%86%E8%BE%99",
+      "published_at": "2026-12-17T18:47:12+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "特朗普否决公开爱波斯坦案文件新法案 国会将紧急投票推翻总统的否决",
+      "summary": "美国总统特朗普周三午夜在最后期限到期前几分钟否决一项法案，该法案迫使国司法部公布更多爱泼斯坦案相关档案。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%A6%E5%86%B3%E5%85%AC%E5%BC%80%E7%88%B1%E6%B3%A2%E6%96%AF%E5%9D%A6%E6%A1%88%E6%96%87%E4%BB%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E5%9B%BD%E4%BC%9A%E5%B0%86%E7%B4%A7%E6%80%A5%E6%8A%95%E7%A5%A8%E6%8E%A8%E7%BF%BB%E6%80%BB%E7%BB%9F%E7%9A%84%E5%90%A6%E5%86%B3",
+      "published_at": "2026-12-17T18:05:47+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "中国商务部称中美将进一步延长贸易休战协议，但未透露具体期限",
+      "summary": "中国商务部周四（12月17日）表示，中美两国将落实进一步延长贸易休战协议的安排，但未透露具体延期期限。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E4%B8%AD%E5%9B%BD%E5%95%86%E5%8A%A1%E9%83%A8-%E4%B8%AD%E7%BE%8E%E5%B0%86%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%EF%BC%8C%E4%BD%86%E6%9C%AA%E9%80%8F%E9%9C%B2%E5%85%B7%E4%BD%93%E6%9C%9F%E9%99%90",
+      "published_at": "2026-12-17T18:01:36+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "新闻自由组织：中国依旧是全球监禁记者人数最多的国家",
+      "summary": "非营利组织“保护记者委员会”周三表示，截至2026年12月，全球共有341名记者因从事新闻工作而身陷囹圄，其中超过半数的人所面临的指控与“国家安全”有关。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/新闻自由组织：中国依旧是全球监禁记者人数最多的国家/a-80248658?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-17T17:58:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "特朗普：与习近平会晤时很少谈及台湾问题",
+      "summary": "美国总统特朗普周三（12月16日）向路透社表示，他与中国国家主席习近平会晤期间很少讨论台湾问题。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8E%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E6%99%A4%E6%97%B6%E5%BE%88%E5%B0%91%E8%B0%88%E5%8F%8A%E5%8F%B0%E6%B9%BE%E9%97%AE%E9%A2%98",
+      "published_at": "2026-12-17T17:54:54+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "美财长：H200是目前对华出口芯片上限，未来或逐步放宽",
+      "summary": "美国财政部长贝森特周三（12月16日）表示，美国不会向中国出售性能超过英伟达H200的人工智能芯片。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E8%B4%A2%E9%95%BF-h200%E6%98%AF%E7%9B%AE%E5%89%8D%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%8F%A3%E8%8A%AF%E7%89%87%E4%B8%8A%E9%99%90%EF%BC%8C%E6%9C%AA%E6%9D%A5%E6%88%96%E9%80%90%E6%AD%A5%E6%94%BE%E5%AE%BD",
+      "published_at": "2026-12-17T17:42:20+08:00"
     }
   ]
 }
