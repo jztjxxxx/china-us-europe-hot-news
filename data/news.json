@@ -1,77 +1,149 @@
 {
-  "updated_at": "2026-12-17T22:32:28+08:00",
+  "updated_at": "2026-12-18T03:53:09+08:00",
   "items": [
     {
       "region": "美国",
-      "category": "科技",
-      "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
-      "summary": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
+      "category": "市场",
+      "title": "Dow surges 900 points, S&P 500 gains almost 3% as tech rally accelerates: Live updates",
+      "summary": "Traders are weighing the tech-led rebound while concerns about rate hikes and cybersecurity continue to weigh on sentiment.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "published_at": "2026-12-17T22:30:40+08:00"
+      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+      "published_at": "2026-12-18T03:52:27+08:00"
     },
     {
       "region": "美国",
-      "category": "科技",
-      "title": "Lutnick Defends Record on Chip Controls to Start Senate Hearing",
-      "summary": "Commerce Secretary Howard Lutnick defended his department’s efforts to enforce export restrictions on advanced AI chips, directing criticism away from President Donald Trump and toward the previous administration.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing",
-      "published_at": "2026-12-17T22:23:44+08:00"
+      "category": "市场",
+      "title": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
+      "summary": "Dollar General is poised to see some upside as low-income consumers seem likely to spend more, per Citi.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/dollar-general-is-bound-for-a-boost-in-2027-citi-says.html",
+      "published_at": "2026-12-18T03:50:13+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
+      "title": "The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?",
+      "summary": "The court’s chief justice wants a grand jury to examine a bar exam rigging scandal. Her move raises the question: Who should investigate when a state’s highest legal authority is involved?",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html",
+      "published_at": "2026-12-18T03:49:21+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
+      "summary": "The New England Revolution goalkeeper is back at the club where he made his name, playing better than ever with his international career in limbo New England Revolution goalkeeper Matt Turner sat alone in a cramped,",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
+      "published_at": "2026-12-18T03:41:44+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "published_at": "2026-12-18T03:40:59+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+      "summary": "Police to step up ‘visible presence’ after threatening messages claimed links to recent mass shooting attempt in US Mosques around Britain have been warned to be vigilant as counter-terrorism police investigate threats",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+      "published_at": "2026-12-18T03:39:06+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Nvidia Proposes Revenue-Sharing Terms to Cloud Providers",
+      "summary": "Nvidia is proposing a new business model under which it will retain ownership of data center servers outside the US and share revenue with cloud providers. Ed Ludlow reports.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/nvidia-proposes-revenue-sharing-terms-to-cloud-providers-video",
+      "published_at": "2026-12-18T03:39:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+      "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+      "published_at": "2026-12-18T03:35:39+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+      "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+      "published_at": "2026-12-18T03:32:41+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
       "title": "Here’s the latest.",
       "summary": "Here’s the latest.",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/heres-the-latest",
-      "published_at": "2026-12-17T22:21:41+08:00"
+      "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
+      "published_at": "2026-12-18T03:31:23+08:00"
     },
     {
       "region": "美国",
-      "category": "政治",
-      "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote – live",
-      "summary": "President calls his last-minute veto ‘courageous’; Republican House speaker to call vote to override it Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that",
+      "category": "科技",
+      "title": "Key moments from Howard Lutnick's defensive Senate hearing – video",
+      "summary": "Howard Lutnick, Donald Trump's commerce secretary, testified in front of the Senate banking committee on Thursday.",
       "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "published_at": "2026-12-17T22:21:39+08:00"
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/17/key-moments-from-howard-lutnicks-defensive-senate-hearing-video",
+      "published_at": "2026-12-18T03:30:47+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "House of Lords to be replaced by indirectly elected senate, says Burnham as he sets out 10-year plan – UK politics live",
-      "summary": "Prime minister addresses Commons on his 10-year plan and says Lords will be scrapped in favour of a representative second chamber Another care worker follows Sam.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-      "published_at": "2026-12-17T22:20:45+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "region": "美国",
+      "category": "科技",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T22:19:13+08:00"
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T03:29:17+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
-      "summary": "Julius Baer Group Ltd. has settled a labor court lawsuit with a staffer who claimed he was dismissed after raising the alarm about alleged sanctions violations linked to the taking on of clients from Iran and Russia.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
-      "published_at": "2026-12-17T22:18:24+08:00"
+      "region": "美国",
+      "category": "科技",
+      "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
+      "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+      "published_at": "2026-12-18T03:24:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+      "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+      "published_at": "2026-12-18T03:22:20+08:00"
     },
     {
       "region": "中国",
-      "category": "社会",
-      "title": "Hong Kong’s CityU investigates reports of students using smart glasses in exams",
-      "summary": "Hong Kong’s City University has received a few reports of students suspected of cheating with smart glasses in exams this year, warning that offenders could face disciplinary action up to termination of their studies.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3378522/hong-kongs-cityu-investigates-reports-students-using-smart-glasses-exams",
-      "published_at": "2026-12-17T22:16:16+08:00"
+      "category": "经济",
+      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+      "summary": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+      "published_at": "2026-12-18T03:21:57+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+      "summary": "Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+      "published_at": "2026-12-18T03:10:12+08:00"
     },
     {
       "region": "欧洲",
@@ -80,43 +152,160 @@
       "summary": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
       "source": "纽约时报",
       "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-      "published_at": "2026-12-17T22:15:54+08:00"
+      "published_at": "2026-12-18T03:06:37+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "What’s in the Epstein Bill Trump Vetoed?",
-      "summary": "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.",
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
+      "summary": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html",
-      "published_at": "2026-12-17T22:15:01+08:00"
+      "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
+      "published_at": "2026-12-18T02:57:49+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "BYD Can’t Catch Toyota Without America",
+      "summary": "Congress passed a bill to ban Chinese automakers from the US, and BYD has vowed to become the world's biggest carmaker by 2030 regardless.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/opinion-byd-can-t-catch-toyota-without-america-video",
+      "published_at": "2026-12-18T02:46:02+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial",
+      "summary": "The phasing out of a functional object that evoked a city is a melancholy moment.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-the-final-demise-of-the-paris-metro-ticket-a-thin-strip-of-slimline-chic-that-will-be-missed",
+      "published_at": "2026-12-18T02:42:39+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Christmas joy for Poundland workers after jobs are saved",
+      "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T02:35:47+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
+      "summary": "Andy Burnham’s 10-year plan proposes big changes to how the UK electricity market works in what looks like a scaling back of clean energy ambitions Hope for Britain? Here’s one bit that qualifies from the 10-year plan.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+      "published_at": "2026-12-18T02:29:37+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+      "summary": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+      "published_at": "2026-12-18T02:10:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn’t face charges – as it happened",
+      "summary": "Trump’s commerce secretary grilled on how China gained access to advanced AI chips and whether he made policy decisions that benefited his own family Suspected Chinese spy Alice Huang expected to be indicted over Nvidia",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/howard-lutnick-commerce-secretary-senate-testimony-nvidia-latest-updates",
+      "published_at": "2026-12-18T02:03:25+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
+      "summary": "While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited UK politics live – latest updates Continue reading...",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+      "published_at": "2026-12-18T01:39:14+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "When the Nazis Stole Our Photo Trove",
+      "summary": "Germany looted the images for propaganda purposes. The Monuments Men brought them back.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+      "published_at": "2026-12-18T00:52:55+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts",
+      "summary": "Capping the cost of long-distance journeys could diminish financial incentive for commuters to travel off-peak",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/a60a1c7e-c2a6-42b6-a387-1f593c899748?syn-25a6b1a6=1",
+      "published_at": "2026-12-18T00:36:15+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "EU's Gulf envoy foresees 'a new era' for strategic EU-Gulf alliance",
+      "summary": "As Qatar and the Gulf countries continue seeking intensified cooperation with Europe as one bloc in a joint effort to address global wars and geopolitical rivalries, the EU’s special envoy to the Gulf outlined to",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/17/eus-gulf-envoy-foresees-a-new-era-for-strategic-eu-gulf-alliance",
+      "published_at": "2026-12-18T00:02:03+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
+      "summary": "Denmark’s central bank raised borrowing costs by a quarter point, matching the European Central Bank to defend the krone’s peg to the euro.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/danish-central-bank-matches-ecb-rate-hike-to-defend-krone-peg",
+      "published_at": "2026-12-18T00:01:03+08:00"
     },
     {
       "region": "美国",
-      "category": "市场",
-      "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
-      "summary": "CNBC is launching the Inside Wealth Calendar — your guide to the most intriguing events on the global wealth circuit in 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
-      "published_at": "2026-12-17T22:11:33+08:00"
+      "category": "政治",
+      "title": "美商务部长在国会否认监管不力指控，并称黄乐预计“很快”受到刑事起诉",
+      "summary": "美国商务部长卢特尼克周四在国会就英伟达丑闻接受听证时，否认自己在国家安全问题上存在“监管不力”的情况。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%9C%A8%E5%9B%BD%E4%BC%9A%E5%90%A6%E8%AE%A4%E7%9B%91%E7%AE%A1%E4%B8%8D%E5%8A%9B%E6%8C%87%E6%8E%A7%EF%BC%8C%E5%B9%B6%E7%A7%B0%E9%BB%84%E4%B9%90%E9%A2%84%E8%AE%A1-%E5%BE%88%E5%BF%AB-%E5%8F%97%E5%88%B0%E5%88%91%E4%BA%8B%E8%B5%B7%E8%AF%89",
+      "published_at": "2026-12-17T23:55:01+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "published_at": "2026-12-17T22:09:02+08:00"
+      "region": "中国",
+      "category": "社会",
+      "title": "India coal mine explosion kills at least 33 as rescuers hunt for missing workers",
+      "summary": "The blast at the state-run mine has prompted fresh questions over safety standards and the role of a private operator, as police make a third arrest in connection with the disaster.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers",
+      "published_at": "2026-12-17T23:43:34+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
-      "summary": "Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision Bank of England leaves interest rates on hold at 4% Andy Burnham’s pledge to cap train ticket prices has hit the share price of",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-      "published_at": "2026-12-17T22:08:54+08:00"
+      "region": "美国",
+      "category": "政治",
+      "title": "美参议院拟传唤英伟达董事会成员作证：若拒绝出席，或采取强制措施",
+      "summary": "据路透社报导，美国参议院银行委员会主席蒂姆·斯科特（Tim Scott）周四上午表示，如果英伟达董事会主席哈维·琼斯（Harvey Jones）和总法律顾问蒂姆·泰特（Tim Teter）拒绝自愿出席听证会，该委员会领导层将采取强制措施，要求两人作证。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%8F%82%E8%AE%AE%E9%99%A2%E6%8B%9F%E4%BC%A0%E5%94%A4%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%91%A3%E4%BA%8B%E4%BC%9A%E6%88%90%E5%91%98%E4%BD%9C%E8%AF%81-%E8%8B%A5%E6%8B%92%E7%BB%9D%E5%87%BA%E5%B8%AD%EF%BC%8C%E6%88%96%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD",
+      "published_at": "2026-12-17T23:14:11+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Queen Mary Hospital to move services to new block from January 11 after lift scandal",
+      "summary": "Hong Kong’s Queen Mary Hospital will move clinical services to a new HK$13.5 billion (US$1.73 billion) block in stages from January 11 next year, about six months after a scandal involving defective lifts at the",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378523/queen-mary-hospital-move-services-new-block-january-11-after-lift-scandal",
+      "published_at": "2026-12-17T23:10:06+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "【专访】从新闻主播到国安囚犯：成蕾的1154天牢狱岁月",
+      "summary": "澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE/20261217-%E5%BE%9E%E6%96%B0%E8%81%9E%E4%B8%BB%E6%92%AD%E5%88%B0%E5%9C%8B%E5%AE%89%E5%9B%9A%E7%8A%AF-%E6%88%90%E8%95%BE%E7%9A%841154%E5%A4%A9%E7%89%A2%E7%8D%84%E6%AD%B2%E6%9C%88",
+      "published_at": "2026-12-17T22:43:04+08:00"
     },
     {
       "region": "中国",
@@ -128,96 +317,6 @@
       "published_at": "2026-12-17T22:07:00+08:00"
     },
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
-      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
-      "published_at": "2026-12-17T22:06:47+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Fed’s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace",
-      "summary": "Federal Reserve Bank of Chicago President Austan Goolsbee said future interest-rate moves will depend on whether inflation cools toward the US central bank’s target.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/fed-s-goolsbee-says-fed-rate-path-depends-on-disinflation-pace",
-      "published_at": "2026-12-17T22:06:23+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T22:04:59+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Hong Kong urges stronger collaboration as cyberattacks surge, breaches rise 76%",
-      "summary": "Hong Kong’s innovation minister has called for stronger collaboration to fight off an unprecedented wave of cyberattacks heavily targeting the financial hub, with the privacy watchdog revealing a 76 per cent",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378521/hong-kong-urges-stronger-collaboration-cyberattacks-surge-breaches-rise-76",
-      "published_at": "2026-12-17T22:04:48+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-      "summary": "Nvidia is up big premarket, and Micron reports earnings tonight.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-      "published_at": "2026-12-17T22:04:01+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T22:03:48+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "President of Nasdaq Texas Outlines Plans for the State",
-      "summary": "Rachel Racz, President of Nasdaq Texas and Senior Vice President, Listings, spoke with Texas Bureau Chief Julie Fine about their expanding presence in the state and why she believes competition is good.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-17/president-of-nasdaq-texas-outlines-plans-for-the-state-video",
-      "published_at": "2026-12-17T22:02:31+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
-      "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-      "published_at": "2026-12-17T22:02:04+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-      "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-      "published_at": "2026-12-17T22:01:48+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-      "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-      "published_at": "2026-12-17T22:00:42+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "科技",
       "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
@@ -225,60 +324,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
       "published_at": "2026-12-17T22:00:42+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark conservation’ deal",
-      "summary": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes The US Forest Service has acquired a massive plot of land near California’s Lake Tahoe, in one of the",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
-      "published_at": "2026-12-17T22:00:41+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "‘Grand Theft Auto VI’ and Zelda Fuel 31% Game Spending",
-      "summary": "Gamers in the US spent $7.13 billion in November, setting a new high for the month thanks to the release of Grand Theft Auto VI and the remake of The Legend of Zelda: Ocarina of Time, according to market tracker",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/-grand-theft-auto-vi-and-zelda-fuel-31-game-spending",
-      "published_at": "2026-12-17T22:00:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "published_at": "2026-12-17T21:59:09+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
-      "summary": "British promoter went from Brighton club nights to global stadiums, and brokered a series of major philanthropic events Harvey Goldsmith, the British concert promoter behind giant events such as Live Aid, has died aged",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
-      "published_at": "2026-12-17T21:58:14+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Highland Spring Taps Bridge Lender as Owner’s Debt Sours",
-      "summary": "Highland Spring Ltd., the bottled-water company controlled by the Emirati Al Tajir family, has turned to a bridge lender to help refinance its bank debt as some of the dynasty’s prized London properties come under",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/highland-spring-taps-bridge-lender-as-owner-s-debt-sours",
-      "published_at": "2026-12-17T21:46:59+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T21:43:08+08:00"
     },
     {
       "region": "中国",
@@ -292,20 +337,11 @@
     {
       "region": "欧洲",
       "category": "科技",
-      "title": "EU slaps TikTok with record US$2 billion fine over alleged ‘addictive design’",
-      "summary": "The European Commission has slapped TikTok with a record €1.91 billion (US$2.04 billion) fine for its alleged “addictive design” and failure to properly assess risks to users’ well-being, while the social media platform",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design",
-      "published_at": "2026-12-17T21:35:43+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Staff and customers relieved budget retailer Poundland saved",
-      "summary": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T21:35:42+08:00"
+      "title": "HSBC prevents AI agents from accessing customer accounts",
+      "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "published_at": "2026-12-17T21:33:05+08:00"
     },
     {
       "region": "欧洲",
@@ -333,15 +369,6 @@
       "source": "德国之声",
       "url": "https://www.dw.com/zh/澎湃新闻揭露病猪宰销产业链遭删文-食安信任危机叠加政务信任危机/a-80252678?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2026-12-17T20:33:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
-      "summary": "Chinese AI chipmaker Hygon Information Technology is betting that its newly unveiled DCU-4G processor and compatibility with mainstream software will help scale domestic artificial intelligence training towards the",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
-      "published_at": "2026-12-17T20:30:13+08:00"
     },
     {
       "region": "中国",
@@ -378,33 +405,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E4%B8%AD%E5%9B%BD%E5%95%86%E5%8A%A1%E9%83%A8-%E4%B8%AD%E7%BE%8E%E5%B0%86%E8%BF%9B%E4%B8%80%E6%AD%A5%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%EF%BC%8C%E4%BD%86%E6%9C%AA%E9%80%8F%E9%9C%B2%E5%85%B7%E4%BD%93%E6%9C%9F%E9%99%90",
       "published_at": "2026-12-17T18:01:36+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "新闻自由组织：中国依旧是全球监禁记者人数最多的国家",
-      "summary": "非营利组织“保护记者委员会”周三表示，截至2026年12月，全球共有341名记者因从事新闻工作而身陷囹圄，其中超过半数的人所面临的指控与“国家安全”有关。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/新闻自由组织：中国依旧是全球监禁记者人数最多的国家/a-80248658?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-17T17:58:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "特朗普：与习近平会晤时很少谈及台湾问题",
-      "summary": "美国总统特朗普周三（12月16日）向路透社表示，他与中国国家主席习近平会晤期间很少讨论台湾问题。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%89%B9%E6%9C%97%E6%99%AE-%E4%B8%8E%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E6%99%A4%E6%97%B6%E5%BE%88%E5%B0%91%E8%B0%88%E5%8F%8A%E5%8F%B0%E6%B9%BE%E9%97%AE%E9%A2%98",
-      "published_at": "2026-12-17T17:54:54+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "美财长：H200是目前对华出口芯片上限，未来或逐步放宽",
-      "summary": "美国财政部长贝森特周三（12月16日）表示，美国不会向中国出售性能超过英伟达H200的人工智能芯片。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E8%B4%A2%E9%95%BF-h200%E6%98%AF%E7%9B%AE%E5%89%8D%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%8F%A3%E8%8A%AF%E7%89%87%E4%B8%8A%E9%99%90%EF%BC%8C%E6%9C%AA%E6%9D%A5%E6%88%96%E9%80%90%E6%AD%A5%E6%94%BE%E5%AE%BD",
-      "published_at": "2026-12-17T17:42:20+08:00"
     }
   ]
 }
