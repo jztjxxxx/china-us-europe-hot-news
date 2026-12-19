@@ -1,23 +1,257 @@
 {
-  "updated_at": "2026-12-19T21:29:03+08:00",
+  "updated_at": "2026-12-20T03:13:51+08:00",
   "items": [
     {
       "region": "美国",
       "category": "社会",
-      "title": "A Surprise Deal for a New Arena in Dallas Leaves Unanswered Questions",
-      "summary": "The Dallas Mavericks and the city of Dallas reached an unexpected agreement to keep the team in downtown. But economists and some city leaders have raised concerns about the proposal.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/19/us/dallas-mavericks-arena-deal.html",
-      "published_at": "2026-12-19T21:27:54+08:00"
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T03:12:38+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-      "summary": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
+      "title": "F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway",
+      "summary": "Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I.",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "published_at": "2026-12-19T21:27:09+08:00"
+      "url": "https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html",
+      "published_at": "2026-12-20T02:57:12+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "published_at": "2026-12-20T02:39:05+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+      "summary": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
+      "published_at": "2026-12-20T02:33:53+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "published_at": "2026-12-20T02:33:48+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "published_at": "2026-12-20T02:19:58+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "published_at": "2026-12-20T02:17:53+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+      "summary": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+      "published_at": "2026-12-20T01:46:33+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "台湾学者侍建宇看特朗普台湾芯片产地说背后的“战略退却”",
+      "summary": "中美两国围绕几天前两国领导人在迈阿密举行的双边会谈中关于台湾议题的不同陈述的争议余音未了，美国总统特朗普18日关于台湾芯片产地的发言又引来台湾外交部的反驳。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261219-%E5%8F%B0%E6%B9%BE%E5%AD%A6%E8%80%85%E4%BE%8D%E5%BB%BA%E5%AE%87%E7%9C%8B%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%B0%E6%B9%BE%E8%8A%AF%E7%89%87%E4%BA%A7%E5%9C%B0%E8%AF%B4%E8%83%8C%E5%90%8E%E7%9A%84-%E6%88%98%E7%95%A5%E9%80%80%E5%8D%B4",
+      "published_at": "2026-12-20T01:33:28+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "US Chip Export Controls Face Mounting Scrutiny",
+      "summary": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video",
+      "published_at": "2026-12-20T01:20:38+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+      "summary": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+      "published_at": "2026-12-20T01:01:05+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "published_at": "2026-12-20T01:00:41+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "By The Way: Headlines You May Have Missed",
+      "summary": "“Cash maxxing”, “vibe schooling”, New York's Plaza Hotel closing and mounting pressure on mothers during the holidays.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
+      "published_at": "2026-12-20T00:58:10+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+      "summary": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+      "published_at": "2026-12-20T00:50:19+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+      "summary": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+      "published_at": "2026-12-20T00:16:45+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "上市仅一个月，Anthropic市值突破2万亿美元，位居全球第七",
+      "summary": "人工智能Claude的开发商Anthropic周五在华尔街收盘时，市值首次突破2万亿美元大关。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261219-%E4%B8%8A%E5%B8%82%E4%B8%80%E4%B8%AA%E6%9C%88%EF%BC%8Canthropic%E5%B8%82%E5%80%BC%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B42%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83",
+      "published_at": "2026-12-20T00:04:26+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "published_at": "2026-12-19T23:37:06+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "published_at": "2026-12-19T23:30:01+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "马克龙第二个总统任期内收入近97.5万欧元",
+      "summary": "根据周六(12月19日)刊登在法国《官方公报》(Journal officiel)上的财产申报文件，法国总统马克龙在第二个总统任期内，即2022年5月至2026年11月30日期间，共获得近97.5万欧元收入。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E9%A9%AC%E5%85%8B%E9%BE%99%E7%AC%AC%E4%BA%8C%E4%B8%AA%E6%80%BB%E7%BB%9F%E4%BB%BB%E6%9C%9F%E5%86%85%E6%94%B6%E5%85%A5%E8%BF%9197-5%E4%B8%87%E6%AC%A7%E5%85%83",
+      "published_at": "2026-12-19T23:24:04+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "published_at": "2026-12-19T23:23:08+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+      "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "published_at": "2026-12-19T23:19:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "美国参议院将调查特朗普如何将美国拖入伊朗战争",
+      "summary": "美国参议院外交关系委员会主席周五（12月18日）向路透社表示，他计划就总统特朗普如何将美国拖入对伊朗战争展开调查。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E5%B0%86%E8%B0%83%E6%9F%A5%E7%89%B9%E6%9C%97%E6%99%AE%E5%A6%82%E4%BD%95%E5%B0%86%E7%BE%8E%E5%9B%BD%E6%8B%96%E5%85%A5%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89",
+      "published_at": "2026-12-19T23:08:24+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
+      "summary": "Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on Saturday, leaving at least five people dead and more than 60 injured, many reportedly with gunshot wounds, as tensions ran high ahead",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
+      "published_at": "2026-12-19T23:06:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
+      "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+      "published_at": "2026-12-19T22:45:52+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "万斯成保守派大会焦点，酝酿竞选总统",
+      "summary": "美联社报导，美国副总统万斯将于周六（12月19日）在保守派组织“美国转折点”（Turning Point USA）的年度大会上发表讲话。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E4%B8%87%E6%96%AF%E6%88%90%E4%BF%9D%E5%AE%88%E6%B4%BE%E5%A4%A7%E4%BC%9A%E7%84%A6%E7%82%B9%EF%BC%8C%E9%85%9D%E9%85%BF%E7%AB%9E%E9%80%89%E6%80%BB%E7%BB%9F",
+      "published_at": "2026-12-19T22:17:37+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "published_at": "2026-12-19T22:00:38+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
+      "summary": "Chinese Foreign Minister Wang Yi called for joint efforts to avoid unrestrained AI development as the World Artificial Intelligence Cooperation Organisation (Waico) held its inaugural council meeting in Shanghai on",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+      "published_at": "2026-12-19T21:49:50+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "涉达赖喇嘛戏服争议 《沙丘3》中国首映取消",
+      "summary": "据报道，《沙丘3》服装设计师称主角的一件长袍灵感来自达赖喇嘛着装，中国监管部门认为影片越过“红线”。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/涉达赖喇嘛戏服争议　《沙丘3》中国首映取消/a-80266270?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-19T21:46:00+08:00"
     },
     {
       "region": "欧洲",
@@ -29,69 +263,6 @@
       "published_at": "2026-12-19T21:21:24+08:00"
     },
     {
-      "region": "美国",
-      "category": "科技",
-      "title": "Trump’s Asia Policy Raises Risks for US Allies",
-      "summary": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
-      "published_at": "2026-12-19T21:12:02+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Can Trump Sustain His Embrace of Xi?",
-      "summary": "The G20 meetings in Miami offered a fresh look at the strains running through America’s relationships with traditional allies.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
-      "published_at": "2026-12-19T21:03:07+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "A measure honoring the WNBA champs has too much ‘DEI’ for Ted Cruz | Arwa Madhawi",
-      "summary": "The senator blocked a resolution that mentioned ‘the advancement of women’s sports’ and celebrated diverse fans There’s nothing Republicans love more than guns, God, and women’s sports.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei",
-      "published_at": "2026-12-19T21:00:38+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-      "summary": "Olivier Janssens wants to build a ‘Monaco-Dubai’ for 30,000 people on an island of just 13,500, but residents of Nevis fear the Destiny project would be a ‘state within a state’, with its own criminal procedure and",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-      "published_at": "2026-12-19T21:00:37+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
-      "summary": "The Trump administration’s politicized approach to crises fuels chaos and misinformation during critical moments With a poorly handled hantavirus outbreak, rumors of Siberian plague and the hasty detonation of lead",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
-      "published_at": "2026-12-19T21:00:36+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
-      "summary": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
-      "published_at": "2026-12-19T21:00:05+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
-      "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
-      "published_at": "2026-12-19T21:00:01+08:00"
-    },
-    {
       "region": "中国",
       "category": "经济",
       "title": "日台协议激怒北京 中日关系短期难解冻",
@@ -99,15 +270,6 @@
       "source": "德国之声",
       "url": "https://www.dw.com/zh/日台协议激怒北京-中日关系短期难解冻/a-80266151?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2026-12-19T20:29:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.",
-      "summary": "In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html",
-      "published_at": "2026-12-19T20:22:54+08:00"
     },
     {
       "region": "欧洲",
@@ -128,15 +290,6 @@
       "published_at": "2026-12-19T20:02:59+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Italy death toll in migrant shipwreck rises to 17, all women and children",
-      "summary": "Italian firefighters recovered two more bodies on Saturday after a rubber dinghy hit rocks and sank the previous day off Italy’s Lampedusa island, raising the death toll to 17 migrants, all women and children.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
-      "published_at": "2026-12-19T20:02:47+08:00"
-    },
-    {
       "region": "中国",
       "category": "科技",
       "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
@@ -155,33 +308,6 @@
       "published_at": "2026-12-19T20:00:38+08:00"
     },
     {
-      "region": "美国",
-      "category": "科技",
-      "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-      "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-      "published_at": "2026-12-19T20:00:38+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "I was once a celebrity makeup artist. Then I spent 224 days in New York City homeless shelters",
-      "summary": "My time in the shelter system taught me that the institutions designed to catch people in crisis could also entangle them in new ones A particular kind of disorientation comes with losing stability.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/makeup-artist-homelessness",
-      "published_at": "2026-12-19T20:00:37+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "China could lose the lead in humanoid robot race against US, industry experts warn",
-      "summary": "The United States leads the frontier AI race. China dominates global humanoid shipments.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
-      "published_at": "2026-12-19T20:00:05+08:00"
-    },
-    {
       "region": "中国",
       "category": "政治",
       "title": "四部门约谈哈尔滨官员，病猪肉事件追查升级",
@@ -198,15 +324,6 @@
       "source": "金融时报",
       "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
       "published_at": "2026-12-19T19:39:02+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Could China’s GJ-12 stealth drone variants form an ‘eyes and fist’ team?",
-      "summary": "A CCTV military programme has revealed new information about the mysterious dual-variant GJ-12 stealth drone showcased at the Zhuhai air show, describing the two distinct airframes as an “eyes and fist” system.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3378719/could-chinas-gj-12-stealth-drone-variants-form-eyes-and-fist-team",
-      "published_at": "2026-12-19T19:21:14+08:00"
     },
     {
       "region": "中国",
@@ -237,66 +354,12 @@
     },
     {
       "region": "中国",
-      "category": "社会",
-      "title": "Malaysian banks limit digital payments amid cybercrime",
-      "summary": "Banks and financial institutions in Malaysia have imposed a temporary RM10,000 (US$2,400) limit per transaction on selected digital payment services amid rising cyberthreats against the financial sector.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
-      "published_at": "2026-12-19T18:54:30+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Trump presses South Korea on trade gap, troop costs at summit",
-      "summary": "President Trump threatened to withdraw U.S. troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the U.S.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
-      "published_at": "2026-12-19T18:50:35+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Man found dead in waters off Hong Kong’s Hung Hom",
-      "summary": "A man of unknown age has been found dead after being spotted floating in the waters off Hong Kong’s Hung Hom, with police believing he drowned. The force said they received a report at about 2pm on Saturday.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378717/man-found-dead-waters-hong-kongs-hung-hom",
-      "published_at": "2026-12-19T18:50:10+08:00"
-    },
-    {
-      "region": "中国",
       "category": "经济",
       "title": "中国2026年应届毕业生创新高1,270万人 高等教育不再保证美好未来",
       "summary": "2026年中国大专院校毕业生人数达1,270万人，创下新高，中国青年失业率已逼近20 %。",
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD/20261219-%E4%B8%AD%E5%9B%BD2026%E5%B9%B4%E5%BA%94%E5%B1%8A%E6%AF%95%E4%B8%9A%E7%94%9F%E5%88%9B%E6%96%B0%E9%AB%981-270%E4%B8%87%E4%BA%BA-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E4%B8%8D%E5%86%8D%E4%BF%9D%E8%AF%81%E7%BE%8E%E5%A5%BD%E6%9C%AA%E6%9D%A5",
       "published_at": "2026-12-19T18:49:12+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
-      "summary": "美国总统特朗普12月18日表示，预计明年会和朝鲜领导人金正恩会晤；同时，他还警告正在美国访问的韩国总统李在明，要求缩小贸易逆差，并声称美军可能会撤出韩国。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/特朗普称2027将与金正恩会晤-警告削减驻韩美军/a-80265834?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-19T18:19:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "特朗普称台湾芯片“中国制造” 台湾外交部：错误论述",
-      "summary": "美国总统特朗普谈及芯片出口管制时，称台湾生产的先进芯片“是在中国制造的”。台湾外交部周六驳斥这是错误论述，强调“台湾制造”就是“台湾制造”。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/特朗普称台湾芯片-中国制造-台湾外交部：错误论述/a-80265754?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-19T18:15:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Researchers uncover detailed process ancient Chinese used to brew alcohol 5,000 years ago",
-      "summary": "Making alcohol is as much an art as a science, demanding experimentation, repeated adjustments and plenty of trial and error.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378711/researchers-uncover-detailed-process-ancient-chinese-used-brew-alcohol-5000-years-ago",
-      "published_at": "2026-12-19T18:09:37+08:00"
     },
     {
       "region": "中国",
@@ -306,33 +369,6 @@
       "source": "纽约时报",
       "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
       "published_at": "2026-12-19T18:01:35+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
-      "summary": "Having drawn 400,000 UK visitors a year by opening in Manchester, they are aiming their sleigh further afield “I always say that Father Christmas does not do marketing, so you’ll never see an advert for LaplandUK,” says",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
-      "published_at": "2026-12-19T18:00:34+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "圣诞前的大游行：法国担忧重演10月17日骚乱，当局部署7万警力严阵以待",
-      "summary": "本周六（12月19日）也是圣诞节前的最后一个周末，法国民众再次举行抗议活动。由于担忧10月17日的骚乱重演，法国当局计划部署大规模安保力量，应对这次抗议生活成本高涨运动的第十轮行动。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E5%9C%A3%E8%AF%9E%E5%89%8D%E7%9A%84%E5%A4%A7%E6%B8%B8%E8%A1%8C-%E6%B3%95%E5%9B%BD%E6%8B%85%E5%BF%A7%E9%87%8D%E6%BC%9410%E6%9C%8817%E6%97%A5%E9%AA%9A%E4%B9%B1%EF%BC%8C%E5%BD%93%E5%B1%80%E9%83%A8%E7%BD%B27%E4%B8%87%E8%AD%A6%E5%8A%9B%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85",
-      "published_at": "2026-12-19T17:55:55+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "published_at": "2026-12-19T17:46:52+08:00"
     },
     {
       "region": "欧洲",
@@ -369,42 +405,6 @@
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2026-12-19/merz-is-piling-debt-onto-world-s-last-big-top-rated-sovereign",
       "published_at": "2026-12-19T16:30:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
-      "summary": "In the 206 pages of Andy Burnham’s 10-year plan for fixing Britain and bringing growth to every postcode in the land, there was a stark omission: London’s centuries old stock market.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
-      "published_at": "2026-12-19T16:00:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "为什么这位经济学家表示德国应向东南欧学习？",
-      "summary": "保加利亚裔德国经济学家克列夫认为，在应对危机的问题上，长期养尊处优的德国人应当学习东欧人接受新生事物的意愿和韧性。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/为什么这位经济学家表示德国应向东南欧学习？/a-80262815?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-19T15:40:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Is it still affordable to study in Bristol?",
-      "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T15:20:07+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Tech Now",
-      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-19T09:00:00+08:00"
     }
   ]
 }
