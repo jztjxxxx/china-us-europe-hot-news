@@ -1,23 +1,266 @@
 {
-  "updated_at": "2026-12-20T21:38:56+08:00",
+  "updated_at": "2026-12-21T03:27:48+08:00",
   "items": [
     {
-      "region": "中国",
+      "region": "美国",
       "category": "社会",
-      "title": "Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge",
-      "summary": "An unvaccinated six-year-old girl is in critical condition with influenza, as Hong Kong authorities warn of a spike in flu activity during cold weather that could prolong the season’s impact.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
-      "published_at": "2026-12-20T21:23:52+08:00"
+      "title": "NFL week 15: Bengals v Panthers, Browns v Giants, Ravens v Steelers, and more – live",
+      "summary": "NFL updates from the 6pm GMT / 1pm ET kick-offs Bills battle past Bears to clinch AFC East | Mail Graham TOUCHDOWN!",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live",
+      "published_at": "2026-12-21T03:20:02+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+      "summary": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+      "published_at": "2026-12-21T03:14:23+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+      "summary": "PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Keir Starmer started calling the House of Lords “indefensible” back in 2022 – so it can",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+      "published_at": "2026-12-21T03:09:32+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "published_at": "2026-12-21T03:07:28+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "published_at": "2026-12-21T03:06:43+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
-      "summary": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
+      "title": "Lake Superior Shipwreck From 1880 Is Found Intact",
+      "summary": "The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
-      "published_at": "2026-12-20T21:12:15+08:00"
+      "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html",
+      "published_at": "2026-12-21T03:03:57+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’",
+      "summary": "In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
+      "published_at": "2026-12-21T03:00:26+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
+      "summary": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
+      "published_at": "2026-12-21T02:59:13+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "summary": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+      "published_at": "2026-12-21T02:45:41+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+      "summary": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+      "published_at": "2026-12-21T02:41:30+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Cancer Research Has Been Disrupted Under Trump",
+      "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "published_at": "2026-12-21T02:38:26+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "UK PM Burnham says briefings against King Charles over House of Lords abolition must stop",
+      "summary": "UK Prime Minister Andy Burnham’s office has said that “unauthorised briefings” against King Charles must “stop immediately” amid fallout over plans to abolish the House of Lords.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop",
+      "published_at": "2026-12-21T02:23:43+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary": "It's going to be a white Christmas for some, but this week's storm is likely to create travel chaos.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T02:20:30+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "published_at": "2026-12-21T02:19:02+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "China’s AI industry is in a dark mood",
+      "summary": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+      "published_at": "2026-12-21T02:00:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
+      "summary": "The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for “Dune: Part Three,” which nonetheless had a sizable $78 million debut.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "published_at": "2026-12-21T01:48:15+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Paris Métro tickets and a homage to Sartre | Letters",
+      "summary": "Readers respond to an editorial on the Paris underground system going digital However inevitable the demise of the Paris Métro ticket, it will bring sorrow to pilgrims to the grave of Jean-Paul Sartre in the Cimetière",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/20/paris-metro-tickets-and-a-homage-to-sartre",
+      "published_at": "2026-12-21T01:48:14+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "We must support the European court of human rights | Letter",
+      "summary": "The ECHR provides an incontrovertible historical record to which we can turn when there is the political will, writes Philip Leach Your delving into the National Archives underscores two lessons to remember about human",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/law/2026/dec/20/we-must-support-the-european-court-of-human-rights",
+      "published_at": "2026-12-21T01:47:12+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Bookmarked: News Stories On Our Reading List",
+      "summary": "Declining mistletoe sales in the UK, L’Oréal’s expansion into cosmetic injectables, American Airlines’ plans for a new entry-level loyalty tier and a recent outage at restaurant reservation platform Resy.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
+      "published_at": "2026-12-21T01:01:56+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Co-op@CUHK wins Silver Award for Nurturing Employability at QS Reimagine Education Awards 2026",
+      "summary": "[The content of this article has been produced by our advertising partner.] The Chinese University of Hong Kong’s (CUHK) Co-operative Education Programme, Co-op@CUHK, has won the Silver Award in the Nurturing",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/presented/business/topics/co-opcuhk-wins-qs-silver-award/article/3378445/co-opcuhk-wins-silver-award-nurturing-employability-qs-reimagine-education-awards-2026",
+      "published_at": "2026-12-21T00:00:11+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "从之禾到山下有松，中国本土奢侈品品牌崛起，挑战欧洲老牌霸主地位",
+      "summary": "路透社周六（12月19日）发布的一篇报道称，中国高档购物中心里，几乎看不到中国本土品牌与爱马仕、香奈儿等欧洲奢侈品牌一起竞争的场景。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261220-%E4%BB%8E%E4%B9%8B%E7%A6%BE%E5%88%B0%E5%B1%B1%E4%B8%8B%E6%9C%89%E6%9D%BE%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%9C%AC%E5%9C%9F%E5%A5%A2%E4%BE%88%E5%93%81%E5%93%81%E7%89%8C%E5%B4%9B%E8%B5%B7%EF%BC%8C%E6%8C%91%E6%88%98%E6%AC%A7%E6%B4%B2%E8%80%81%E7%89%8C%E9%9C%B8%E4%B8%BB%E5%9C%B0%E4%BD%8D",
+      "published_at": "2026-12-20T23:53:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+      "summary": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are being stopped from fully charging their electric cars because of",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+      "published_at": "2026-12-20T23:33:54+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+      "summary": "Kyiv said a multi-stage operation resulted in more than 20 strikes on the railway portion, which damaged an arch, support pillar, structural joint and tracks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html",
+      "published_at": "2026-12-20T23:30:27+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "法国外长巴罗访问以色列，法以关系或迎来改善契机",
+      "summary": "法国外交部长巴罗当天将在以色列会见以外交部长亚伊尔·拉皮德。随着以色列新政府宣誓就职，近年来在前总理内塔尼亚胡执政期间持续恶化的法以关系迎来改善契机。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261220-%E6%B3%95%E5%9B%BD%E5%A4%96%E9%95%BF%E5%B7%B4%E7%BD%97%E8%AE%BF%E9%97%AE%E4%BB%A5%E8%89%B2%E5%88%97%EF%BC%8C%E6%B3%95%E4%BB%A5%E5%85%B3%E7%B3%BB%E6%88%96%E8%BF%8E%E6%9D%A5%E6%94%B9%E5%96%84%E5%A5%91%E6%9C%BA",
+      "published_at": "2026-12-20T22:56:05+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
+      "summary": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+      "published_at": "2026-12-20T22:00:08+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Stage Tour review – Guitar Hero revival hits a bum note",
+      "summary": "PlayStation 5, Xbox, PC, Switch 2; RedOctane I wanted to like this pop-rock rhythm game – but as I picked out a Duran Duran keyboard melody on the neck of my plastic guitar, I felt only disappointment Whatever possessed",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
+      "published_at": "2026-12-20T22:00:08+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
+      "summary": "Salim Patel’s Adhan Group has been more low key than rivals the Issa brothers – but the tough dealer has high hopes With his acquisition of Poundland, Salim Patel is being propelled from low-key Blackburn property",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+      "published_at": "2026-12-20T22:00:07+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "特拉维夫反政府示威变暴力冲突 华盛顿拟售以色列70亿美元武器",
+      "summary": "以色列前总理内塔尼亚胡的支持者举行的反政府示威现已演变成暴力冲突，造成数十人受伤，新任总理艾森科特（Gadi Eisenkot）星期天12月20日表示，政府绝不会向暴力屈服。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261220-%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81%E5%8F%98%E6%9A%B4%E5%8A%9B%E5%86%B2%E7%AA%81-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%8B%9F%E5%94%AE%E4%BB%A5%E8%89%B2%E5%88%9770%E4%BA%BF%E7%BE%8E%E5%85%83%E6%AD%A6%E5%99%A8",
+      "published_at": "2026-12-20T21:41:51+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "熊猫外交：中国让世界各地动物园付出高昂代价",
+      "summary": "周末版法国《世界报》的头版头条主题是宣布参加明年总统选举的法国戛纳市长的竞选主张。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261220-%E7%86%8A%E7%8C%AB%E5%A4%96%E4%BA%A4-%E4%B8%AD%E5%9B%BD%E8%AE%A9%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E5%8A%A8%E7%89%A9%E5%9B%AD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E4%BB%A3%E4%BB%B7",
+      "published_at": "2026-12-20T21:35:54+08:00"
     },
     {
       "region": "美国",
@@ -29,15 +272,6 @@
       "published_at": "2026-12-20T21:12:00+08:00"
     },
     {
-      "region": "中国",
-      "category": "社会",
-      "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
-      "summary": "Group greenlights Xuewu Liu, who calls himself ‘an independent inventor’, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-      "published_at": "2026-12-20T21:10:23+08:00"
-    },
-    {
       "region": "美国",
       "category": "社会",
       "title": "“我不是英雄”：枪杀医保巨头CEO的曼吉奥内获刑35年",
@@ -47,22 +281,13 @@
       "published_at": "2026-12-20T21:10:00+08:00"
     },
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "published_at": "2026-12-20T21:08:38+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-      "summary": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-      "published_at": "2026-12-20T21:04:02+08:00"
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+      "summary": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules “People from overseas have always made a major contribution to the UK, economically and culturally,”",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+      "published_at": "2026-12-20T21:07:30+08:00"
     },
     {
       "region": "中国",
@@ -72,87 +297,6 @@
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
       "published_at": "2026-12-20T21:03:43+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments",
-      "summary": "As DEA moves to restrict access to certain psychedelics, researchers say they might help treat serious conditions A proposed federal ban on five lesser-known psychedelics could hamper efforts to develop new psychiatric",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
-      "published_at": "2026-12-20T21:00:08+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Mamdani helped Jacky Jia Cai Liang’s family get emergency visas. For others, it’s not so simple",
-      "summary": "Immigration attorneys say the US visa system leaves families navigating lengthy waits and limited options during medical emergencies or funerals Following the brutal killing of Chinese chef Jacky Jia Cai Liang on a",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/us-emergency-visas-families",
-      "published_at": "2026-12-20T21:00:08+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
-      "summary": "Experts caution against sports teams promoting conspiracy theories as quirky hot takes in an age of misinformation St Louis Blues forward Dylan Holloway recently said his mother “fully believes” in the moon landing,",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
-      "published_at": "2026-12-20T21:00:07+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Running shoes are booming. Wall Street isn't sold",
-      "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-      "published_at": "2026-12-20T21:00:01+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-      "summary": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
-      "published_at": "2026-12-20T21:00:01+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-      "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-      "published_at": "2026-12-20T20:45:45+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "New Berkshire buys push its Delta stake above 10%",
-      "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-      "published_at": "2026-12-20T20:30:21+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
-      "summary": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-      "published_at": "2026-12-20T20:13:03+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "EV owners on how ditching petrol has improved their finances: ‘It’s a huge saving’",
-      "summary": "Drivers say lower charging prices have eased cost of living pressure, but the UK government may still slash ZEV target “We don’t pay road tax, we don’t pay certain congestion charges and we also got the electric vehicle",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
-      "published_at": "2026-12-20T20:00:08+08:00"
     },
     {
       "region": "欧洲",
@@ -192,24 +336,6 @@
     },
     {
       "region": "美国",
-      "category": "科技",
-      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-      "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
-      "published_at": "2026-12-20T19:00:01+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Australia's home affairs department hit by cyberattack",
-      "summary": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
-      "published_at": "2026-12-20T18:56:02+08:00"
-    },
-    {
-      "region": "美国",
       "category": "社会",
       "title": "梁杰财事件唤起美国亚裔集体痛苦记忆 或成民权运动分水岭",
       "summary": "专家认为，亚裔美国人群体对梁杰财之死的强烈反应，折射出他们在疫情期间所经历的集体种族创伤，以及他们在美国社会中长期感受到的边缘化处境。",
@@ -228,12 +354,12 @@
     },
     {
       "region": "美国",
-      "category": "经济",
-      "title": "Do My Colleagues Want to Ruin My Health?",
-      "summary": "Plus: Surprise days off and a co-worker who throws herself a party.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-      "published_at": "2026-12-20T18:01:43+08:00"
+      "category": "政治",
+      "title": "美国副总统万斯演讲频遭起哄，共和党内部分歧严重",
+      "summary": "美国副总统JD·万斯周六（12月19日）在亚利桑那州凤凰城发表演讲时，多次遭到听众打断和嘘声抗议。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261220-%E7%BE%8E%E5%9B%BD%E5%89%AF%E6%80%BB%E7%BB%9F%E4%B8%87%E6%96%AF%E6%BC%94%E8%AE%B2%E9%A2%91%E9%81%AD%E8%B5%B7%E5%93%84%EF%BC%8C%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E9%83%A8%E5%88%86%E6%AD%A7%E4%B8%A5%E9%87%8D",
+      "published_at": "2026-12-20T18:00:35+08:00"
     },
     {
       "region": "中国",
@@ -243,15 +369,6 @@
       "source": "南华早报",
       "url": "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers",
       "published_at": "2026-12-20T18:00:09+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
-      "summary": "‘Cinderella’ mode of transport attracting new operators and routes in Great Britain as travellers lured by cheapness, comfort and convenience Come Christmas, there is one mode of transport that sparkles – and it’s not",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
-      "published_at": "2026-12-20T18:00:03+08:00"
     },
     {
       "region": "欧洲",
@@ -281,24 +398,6 @@
       "published_at": "2026-12-20T17:10:14+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "俄方称乌方再次袭击克里米亚大桥，乌克兰东部城市沦为无人机“猎杀区”",
-      "summary": "俄罗斯一名官员周日（12月20日）表示，乌克兰动用无人机和导弹袭击连接俄罗斯本土与被吞并的克里米亚半岛的大桥，导致铁路交通中断。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261220-%E4%BF%84%E6%96%B9%E7%A7%B0%E4%B9%8C%E6%96%B9%E5%86%8D%E6%AC%A1%E8%A2%AD%E5%87%BB%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0%E4%B8%9C%E9%83%A8%E5%9F%8E%E5%B8%82%E6%B2%A6%E4%B8%BA%E6%97%A0%E4%BA%BA%E6%9C%BA-%E7%8C%8E%E6%9D%80%E5%8C%BA",
-      "published_at": "2026-12-20T17:08:48+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "墙外文摘：九合一选战刚落幕，北京已在备战2028",
-      "summary": "九合一选举结束两天后，国民党副主席张荣恭便率团赴北京。有评论指出，北京为这场选举设了类似“选对会”的工作小组；",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/墙外文摘：九合一选战刚落幕，北京已在备战2028/a-80267444?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-20T16:57:00+08:00"
-    },
-    {
       "region": "中国",
       "category": "经济",
       "title": "JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw",
@@ -306,105 +405,6 @@
       "source": "南华早报",
       "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
       "published_at": "2026-12-20T16:31:25+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "上半年飙涨 下半年暴跌：中国AI泡沫已濒临破裂？",
-      "summary": "中国投入巨资发展人工智能，但回报不足，同时需要防范可能来自美国的冲击。北京方面推行的“低成本”人工智能战略，能否经受住这两重考验？",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/上半年飙涨-下半年暴跌：中国ai泡沫已濒临破裂？/a-80256758?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-20T16:17:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "德国一个州长拥有的权力：什么能做？什么不能做？",
-      "summary": "德国一个联邦州的州长拥有哪些权力？在AfD的西格蒙德12月8日当选萨安州州长后，人们开始关注这个问题，以及询问州长的权力受到哪些限制？",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德国一个州长拥有的权力：什么能做？什么不能做？/a-80254975?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-20T16:17:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "私家屋顶设基站 每年酬金500美元 台湾政府警告国安风险",
-      "summary": "美资企业、高精度定位服务商Geodnet不久前招募台湾民众在自家屋顶安装卫星基站，酬劳为每年500美元。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/私家屋顶设基站-每年酬金500美元-台湾政府警告国安风险/a-80261470?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-20T16:16:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Chinese own over half of South Korea’s foreign-held homes. Where are they settling down?",
-      "summary": "Chinese businesses dominate a block south of Bucheon Station in Gyeonggi province.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/economy/policy/article/3378334/chinese-own-over-half-south-koreas-foreign-held-homes-where-are-they-settling-down",
-      "published_at": "2026-12-20T16:00:08+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "BBQ was used to heat home, fire service says",
-      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T15:40:58+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
-      "summary": "How much a traveller is refunded, if at all, varies – even between operators on the same route – but change is afoot Tom Davison* frequently travels by train between Sheffield and London.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
-      "published_at": "2026-12-20T15:00:03+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
-      "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-      "published_at": "2026-12-20T15:00:03+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-      "summary": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-      "published_at": "2026-12-20T15:00:02+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "The food banks relieving Christmas anxiety",
-      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-20T14:47:12+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised",
-      "summary": "Businesses should be vigilant about the risks of automating tasks with artificial intelligence (AI), a Hong Kong government-owned agency has warned, with 7.5 million personal data records affected by leaks over the past",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378743/hong-kong-businesses-warned-ai-automation-risks-data-leaks-hit-75-million",
-      "published_at": "2026-12-20T14:00:39+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
-      "summary": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
-      "published_at": "2026-12-20T13:00:11+08:00"
     }
   ]
 }
