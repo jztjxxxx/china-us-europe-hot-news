@@ -1,122 +1,293 @@
 {
-  "updated_at": "2026-12-24T23:00:06+08:00",
+  "updated_at": "2026-12-25T04:47:22+08:00",
   "items": [
     {
       "region": "美国",
-      "category": "市场",
-      "title": "Stocks making the biggest moves Thursday: XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
-      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
-      "published_at": "2026-12-24T22:55:49+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
-      "summary": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "published_at": "2026-12-24T22:54:43+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Business is booming in the year-round Christmas town",
-      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "published_at": "2026-12-24T22:45:10+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Hollywood’s New King Wants You to Have a Good Cry",
-      "summary": "“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros.",
+      "category": "科技",
+      "title": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+      "summary": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told NBC News on Thursday that it could “cause lots of problems” but that he would sign it.",
       "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
-      "published_at": "2026-12-24T22:42:03+08:00"
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+      "published_at": "2026-12-25T04:27:49+08:00"
     },
     {
       "region": "美国",
       "category": "市场",
-      "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-      "summary": "Oil prices held above $90 on Thursday after U.S. President Donald Trump ruled out ​immediate military action against Iran.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-      "published_at": "2026-12-24T22:42:00+08:00"
+      "title": "Bloomberg News Now",
+      "summary": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+      "published_at": "2026-12-25T04:00:49+08:00"
     },
     {
-      "region": "欧洲",
+      "region": "美国",
       "category": "社会",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "published_at": "2026-12-24T22:40:34+08:00"
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "published_at": "2026-12-25T03:39:49+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Aron Kay Has Died. He Took Aim at the Powerful — With Pies.",
+      "summary": "He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html",
+      "published_at": "2026-12-25T03:36:09+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Wretched weather in US prompts holiday travel chaos",
+      "summary": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
+      "published_at": "2026-12-25T03:33:27+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "U.S. and China Extend Trade Truce to July",
+      "summary": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+      "published_at": "2026-12-25T03:32:54+08:00"
     },
     {
       "region": "美国",
       "category": "科技",
-      "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
-      "summary": "Washington and Beijing have agreed to extend their trade truce by six months, offering temporary stability to global markets even as proposed US semiconductor restrictions draw opposition from China and American allies.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
-      "published_at": "2026-12-24T22:39:24+08:00"
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T03:16:27+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "The Supreme Court’s Mixed Record on Respecting Precedent",
+      "summary": "The current court overturns relatively few rulings. When it does, though, it veers right.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html",
+      "published_at": "2026-12-25T03:13:04+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "published_at": "2026-12-25T03:09:46+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
+      "summary": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
+      "published_at": "2026-12-25T03:06:12+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Cowboys’ CeeDee Lamb vents about NFL fines: ‘If you don’t want me here just say dat’",
+      "summary": "Lamb says he’s paid ‘well over’ $200,000 in fines Receiver says he has been fined for every game Five-time Pro Bowler tied for NFL lead in receptions Dallas Cowboys wide receiver CeeDee Lamb feels as though he has been",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000",
+      "published_at": "2026-12-25T03:05:42+08:00"
     },
     {
       "region": "欧洲",
-      "category": "经济",
-      "title": "Santa rally lifts Wall Street, after London stock market hits two-week closing high – business live",
-      "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is heading towards a sixth consecutive year of gains –",
+      "category": "社会",
+      "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+      "summary": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash A 19-year-old man has been arrested on suspicion of murder after a 17-year-old boy was found with stab wounds",
       "source": "卫报",
-      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-      "published_at": "2026-12-24T22:39:15+08:00"
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
+      "published_at": "2026-12-25T02:55:36+08:00"
     },
     {
       "region": "美国",
-      "category": "市场",
-      "title": "Stocks pare gains after final inflation print of the year",
-      "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
-      "published_at": "2026-12-24T22:38:22+08:00"
+      "category": "科技",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+      "published_at": "2026-12-25T02:55:21+08:00"
     },
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-      "summary": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed a threat to privacy.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
-      "published_at": "2026-12-24T22:33:56+08:00"
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Several UK festive swims cancelled over new water safety guidelines",
+      "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
+      "published_at": "2026-12-25T02:29:53+08:00"
     },
     {
-      "region": "美国",
+      "region": "中国",
+      "category": "科技",
+      "title": "中国考虑停止出口稀土—— 德国汽车业可能受影响",
+      "summary": "据德国《焦点》周刊报道，美国试图限制中国获取高性能人工智能芯片。北京可能采取的反制措施，也可能波及德国汽车制造商。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%AD%E5%9B%BD%E8%80%83%E8%99%91%E5%81%9C%E6%AD%A2%E5%87%BA%E5%8F%A3%E7%A8%80%E5%9C%9F-%E5%BE%B7%E5%9B%BD%E6%B1%BD%E8%BD%A6%E4%B8%9A%E5%8F%AF%E8%83%BD%E5%8F%97%E5%BD%B1%E5%93%8D",
+      "published_at": "2026-12-25T02:25:05+08:00"
+    },
+    {
+      "region": "中国",
       "category": "市场",
-      "title": "Our top 10 things to watch in the stock market Thursday",
-      "summary": "Wall Street looks to keep its December rebound going.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-      "published_at": "2026-12-24T22:27:06+08:00"
+      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+      "published_at": "2026-12-25T02:13:50+08:00"
     },
     {
       "region": "欧洲",
       "category": "政治",
-      "title": "Bridget Phillipson’s plea for women to have more babies prompts calls for better conditions for parents",
-      "summary": "Campaigners urge government to increase parental leave and invest in childcare and maternal safety to increase birthrates Ministers must invest in better-paid parental leave, childcare and maternal safety to prevent a",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates",
-      "published_at": "2026-12-24T22:25:57+08:00"
+      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "published_at": "2026-12-25T02:10:23+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "美国收紧移民退税资格 H-1B工作签证受影响",
+      "summary": "美国总统特朗普（Donald Trump）政府进一步收紧非公民领取联邦福利的资格。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261224-%E7%BE%8E%E5%9B%BD%E6%94%B6%E7%B4%A7%E7%A7%BB%E6%B0%91%E9%80%80%E7%A8%8E%E8%B5%84%E6%A0%BC-h-1b%E5%B7%A5%E4%BD%9C%E7%AD%BE%E8%AF%81%E5%8F%97%E5%BD%B1%E5%93%8D",
+      "published_at": "2026-12-25T02:01:04+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "published_at": "2026-12-25T01:40:31+08:00"
     },
     {
       "region": "美国",
       "category": "经济",
-      "title": "US-China trade truce extended by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+      "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+      "published_at": "2026-12-25T01:34:55+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+      "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+      "published_at": "2026-12-25T01:00:28+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+      "summary": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam,",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+      "published_at": "2026-12-25T00:00:27+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Council seeks to reassure people over bank details request",
+      "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T22:25:11+08:00"
+      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T23:44:29+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
+      "summary": "中国防长董军提出应推动两军关系提质增效，哈立德亲王则表示沙方愿同中方加强两军战略沟通。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-24T23:39:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
+      "summary": "Carlyle Group Inc.-backed Quest Global Ltd. has filed its documents to raise as much as 107.66 billion rupees ($1.2 billion) in an Indian initial public offering.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
+      "published_at": "2026-12-24T23:28:18+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T23:28:06+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
+      "summary": "The London Metal Exchange made a fourth intervention in the trading of aluminum as a protracted market squeeze continues to expose producers and traders to potential losses.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
+      "published_at": "2026-12-24T23:18:18+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Year after Syria cuts two zeros, new pound weakens as inflation hits 38%",
+      "summary": "Almost a year after Syria knocked two zeros off its currency, prices are rising and the new pound is weakening. Experts say redenomination alone was never going to be enough.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/year-after-syria-cuts-two-zeros-new-pound-weakens-as-inflation-hits-38",
+      "published_at": "2026-12-24T23:05:43+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "How China Runs an Alleged Intelligence Asset Like Alice Huang",
+      "summary": "David Gura and Bloomberg’s Drake Bennett and Jordan Robertson break down what we know about China’s targeting of Jensen Huang. (Source: Bloomberg)",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/how-china-runs-an-alleged-intelligence-asset-like-alice-huang",
+      "published_at": "2026-12-24T23:00:05+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
+      "summary": "Mitsubishi UFJ Financial Group Inc.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+      "published_at": "2026-12-24T23:00:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "马克龙敦促伊朗停止对法敌对行动",
+      "summary": "据法新社报道，法国总统马克龙周四表示，他已敦促伊朗总统佩泽希齐扬立即停止针对法国的“敌对行动”。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-%E9%A9%AC%E5%85%8B%E9%BE%99%E6%95%A6%E4%BF%83%E4%BC%8A%E6%9C%97%E5%81%9C%E6%AD%A2%E5%AF%B9%E6%B3%95%E6%95%8C%E5%AF%B9%E8%A1%8C%E5%8A%A8",
+      "published_at": "2026-12-24T22:40:17+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Make it easier for women to have babies, says Bridget Phillipson",
+      "summary": "Minister for women and equalities says declining fertility rate is ‘bad for society’ and will make planning public services harder in long run Ministers must invest in better-paid parental leave, childcare and maternal",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates",
+      "published_at": "2026-12-24T22:25:57+08:00"
     },
     {
       "region": "中国",
@@ -130,20 +301,11 @@
     {
       "region": "中国",
       "category": "市场",
-      "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
-      "summary": "US stocks drifted higher ahead of the Christmas holiday, bolstered by a trade truce extension between the US and China that left the S&P 500 Index on track for its first back-to-back weekly gains since early September.",
+      "title": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends",
+      "summary": "US stocks finished higher Thursday ahead of the Christmas holiday, bolstered by a trade truce extension between the US and China that helped the S&P 500 Index deliver its first back-to-back weekly gains since early",
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends",
       "published_at": "2026-12-24T22:20:34+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "published_at": "2026-12-24T22:18:35+08:00"
     },
     {
       "region": "欧洲",
@@ -155,33 +317,6 @@
       "published_at": "2026-12-24T22:06:53+08:00"
     },
     {
-      "region": "美国",
-      "category": "科技",
-      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-      "published_at": "2026-12-24T22:01:14+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "It should be easier for women to have more babies, says minister – UK politics live",
-      "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Yesterday I did a Q&A with readers on the blog.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
-      "published_at": "2026-12-24T22:00:59+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-      "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-      "published_at": "2026-12-24T22:00:27+08:00"
-    },
-    {
       "region": "中国",
       "category": "经济",
       "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
@@ -189,15 +324,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
       "published_at": "2026-12-24T22:00:26+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Hydraulic system warning forces Hong Kong Airlines Sapporo flight to turn back",
-      "summary": "A Hong Kong Airlines flight bound for Sapporo has been forced to turn back after the crew received a hydraulic system warning. Flight HX691 took off at around 9am on Thursday and returned safely at around 10:20am.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/transport/article/3379288/hydraulic-system-warning-forces-hong-kong-airlines-sapporo-flight-turn-back",
-      "published_at": "2026-12-24T21:54:31+08:00"
     },
     {
       "region": "欧洲",
@@ -227,42 +353,6 @@
       "published_at": "2026-12-24T21:34:00+08:00"
     },
     {
-      "region": "美国",
-      "category": "科技",
-      "title": "Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
-      "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
-      "published_at": "2026-12-24T21:31:08+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-      "summary": "OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world ​for a group wedding.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
-      "published_at": "2026-12-24T21:10:13+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "What is a Santa rally and why does it happen?",
-      "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve Business live – latest updates A “Santa rally” drove the UK’s stock market towards a record high on Christmas Eve, the last",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
-      "published_at": "2026-12-24T21:09:06+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
-      "summary": "China agreed to extend a trade truce with the US, steadying ties for now even as its stern warnings over chip controls leave open the risk of a renewed showdown.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
-      "published_at": "2026-12-24T21:03:23+08:00"
-    },
-    {
       "region": "中国",
       "category": "科技",
       "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
@@ -270,15 +360,6 @@
       "source": "南华早报",
       "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
       "published_at": "2026-12-24T21:00:08+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "London’s legal poaching slows in sign of market peak",
-      "summary": "Partner hires fell in 2026 for the first time since 2020 despite the collapse of Weil, Gotshal & Manges",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
-      "published_at": "2026-12-24T21:00:07+08:00"
     },
     {
       "region": "欧洲",
@@ -291,12 +372,12 @@
     },
     {
       "region": "美国",
-      "category": "科技",
-      "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
-      "summary": "A Dutch court on Thursday ordered US tech giant Meta Platforms to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
-      "published_at": "2026-12-24T20:49:18+08:00"
+      "category": "社会",
+      "title": "乌克兰提议将三次停火不间断全面覆盖至明年1月初，俄方拒绝，且对美国监督“不知情”",
+      "summary": "12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261224-%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8F%90%E8%AE%AE%E5%B0%86%E4%B8%89%E6%AC%A1%E5%81%9C%E7%81%AB%E5%85%A8%E9%9D%A2%E8%A6%86%E7%9B%96%E8%87%B3%E6%98%8E%E5%B9%B41%E6%9C%88%E5%88%9D%EF%BC%8C%E4%BF%84%E6%96%B9%E6%8B%92%E7%BB%9D%EF%BC%8C%E4%B8%94%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%9B%91%E7%9D%A3-%E4%B8%8D%E7%9F%A5%E6%83%85",
+      "published_at": "2026-12-24T20:15:10+08:00"
     },
     {
       "region": "中国",
@@ -306,15 +387,6 @@
       "source": "德国之声",
       "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2026-12-24T20:12:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
-      "summary": "Official Chinese media have urged the public to mark December 24 as the anniversary of a major Chinese military victory against American forces in the Korean war, continuing a wartime remembrance campaign linked with",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date",
-      "published_at": "2026-12-24T20:00:08+08:00"
     },
     {
       "region": "中国",
@@ -333,78 +405,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261224-%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E5%9B%A0%E4%BD%95%E5%BB%B6%E9%95%BF-%E8%B4%9D%E6%A3%AE%E7%89%B9-%E5%9C%A8%E9%87%8D%E5%BB%BA%E5%85%B3%E9%94%AE%E4%BA%A7%E4%B8%9A%E7%9A%84%E8%BF%87%E7%A8%8B%E4%B8%AD%E9%81%BF%E5%85%8D%E4%B8%8D%E5%BF%85%E8%A6%81%E7%9A%84%E5%B9%B2%E6%89%B0",
       "published_at": "2026-12-24T18:51:55+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Police arrest 119 over scams totalling HK$120m, including fake concert tickets",
-      "summary": "Hong Kong police have arrested 119 people over 117 scam cases involving total losses of HK$120 million (US$15.3 million), including the sale of highly convincing fake tickets for concerts by K-pop band BigBang and",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379273/police-arrest-119-over-scams-totalling-hk120m-including-fake-concert-tickets",
-      "published_at": "2026-12-24T18:31:22+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "施泰因迈尔：德国民主比想象中更强大",
-      "summary": "即将卸任的德国总统施泰因迈尔在任内最后一次圣诞致辞中警告，仇恨和愤怒正在毒化社会气氛。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/施泰因迈尔：德国民主比想象中更强大/a-80291635?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-24T18:26:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "德国文化部长呼吁TikTok组建欧洲合资企业 欧洲投资者至少持股51%",
-      "summary": "德国文化与媒体事务国务部长魏默（Wolfram Weimer）要求TikTok在2027年第一季度前明确表态，是否愿意商讨将其欧洲业务的多数控制权移交给欧洲投资者的事宜。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德国文化部长呼吁tiktok组建欧洲合资企业-欧洲投资者至少持股51/a-80291627?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-24T18:26:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "孟加拉国购20架中国战机",
-      "summary": "据法新社报道，孟加拉国军方周四宣布，已签署采购20架中国战斗机的合同。这是达卡与北京防务关系不断加强的最新迹象。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B4%AD20%E6%9E%B6%E4%B8%AD%E5%9B%BD%E6%88%98%E6%9C%BA",
-      "published_at": "2026-12-24T18:21:11+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "网络攻击倍增 欧洲央行吁民众在家储备现金",
-      "summary": "随着人工智能技术助长网络犯罪，欧洲中央银行（ECB）12月21日罕见呼吁民众在家中储备适量现金，以备电子支付系统中断时使用。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/网络攻击倍增　欧洲央行吁民众在家储备现金/a-80291575?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-24T18:17:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "韩国法院加重统一教会领袖刑期",
-      "summary": "据法新社报道，韩国一个上诉法院周四裁定，将被监禁的韩国统一教会领袖韩鹤子的刑期增加4个月。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261224-%E9%9F%A9%E5%9B%BD%E6%B3%95%E9%99%A2%E5%8A%A0%E9%87%8D%E7%BB%9F%E4%B8%80%E6%95%99%E4%BC%9A%E9%A2%86%E8%A2%96%E5%88%91%E6%9C%9F",
-      "published_at": "2026-12-24T18:09:53+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
-      "summary": "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test • The best heated clothes airers Aside from hugging a fluffy hot-water bottle , sipping the Christmas",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
-      "published_at": "2026-12-24T18:00:15+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Hong Kong student housing investment boom set to continue in 2027 amid sustained demand",
-      "summary": "Hong Kong’s student accommodation investment boom is expected to extend into 2027, with investors continuing to acquire hotels for conversion into dormitories, although rising property prices and refurbishment costs are",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/property/hong-kong-china/article/3379242/hong-kong-student-housing-investment-boom-set-continue-2027-amid-sustained-demand",
-      "published_at": "2026-12-24T18:00:12+08:00"
     }
   ]
 }
