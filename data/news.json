@@ -1,6 +1,339 @@
 {
-  "updated_at": "2026-12-25T17:59:34+08:00",
+  "updated_at": "2026-12-25T23:00:33+08:00",
   "items": [
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T22:55:53+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+      "summary": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "published_at": "2026-12-25T22:52:59+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+      "summary": "Sheikh Hasina, ⁠who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+      "published_at": "2026-12-25T22:46:57+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore",
+      "summary": "An anonymous wealthy businessman took on the role of Secret Santa, bringing about $10,000 to give out in Baltimore. Steve Hartman goes on the road for this story.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/secret-santa-delivers-nearly-10000-in-cash-to-strangers-in-baltimore/",
+      "published_at": "2026-12-25T22:42:22+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Giving bikes to kids in need",
+      "summary": "Texan John Carona recently set a new Guinness World Record, giving 1,000 bicycles away in an hour to children in need.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/",
+      "published_at": "2026-12-25T22:26:29+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Three Manhattan Subway Lines Suspended Overnight",
+      "summary": "The outage affected the 1, 2 and 3 trains over 80 blocks until early Friday morning. The problem was caused when power to the third rail went out.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html",
+      "published_at": "2026-12-25T22:23:52+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Adorable pygmy hippo born just days before Christmas at Virginia zoo",
+      "summary": "The Metro Richmond Zoo in Virginia welcomed a male pygmy hippo calf just days before Christmas.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/adorable-pygmy-hippo-born-just-days-before-christmas-at-virginia-zoo/",
+      "published_at": "2026-12-25T22:22:26+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
+      "summary": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
+      "published_at": "2026-12-25T22:20:21+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
+      "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
+      "published_at": "2026-12-25T22:19:27+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+      "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+      "published_at": "2026-12-25T22:17:36+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Winter storm hinders travel with snow, rain, flooding",
+      "summary": "Thousands of flights were canceled or delayed on Christmas Eve amid a widespread winter storm system. Michael George and Tony Sadiku have more on the weather.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/winter-storm-hinders-travel-with-snow-rain-flooding/",
+      "published_at": "2026-12-25T22:08:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T22:01:20+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+      "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+      "published_at": "2026-12-25T22:00:56+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "published_at": "2026-12-25T22:00:54+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "Can China-Russia ties survive a shifting balance of power?",
+      "summary": "China and Russia’s celebrated strategic partnership could be put to the test by Beijing’s rising clout and a shrinking military gap, a Chinese observer has warned.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
+      "published_at": "2026-12-25T22:00:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+      "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+      "published_at": "2026-12-25T22:00:08+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+      "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+      "published_at": "2026-12-25T21:12:57+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "特朗普：将在未来几周决定是否对古巴军事干预",
+      "summary": "古巴和美国是长期的敌对关系，华盛顿几十年来一直致力于破坏古巴共产主义政府的稳定。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261225-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B0%86%E5%9C%A8%E6%9C%AA%E6%9D%A5%E5%87%A0%E5%91%A8%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E5%AF%B9%E5%8F%A4%E5%B7%B4%E8%BF%9B%E8%A1%8C%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84",
+      "published_at": "2026-12-25T21:07:02+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "德国一教区取消向选择党州政府送新年祝福活动",
+      "summary": "新政府上台，旧传统被打破。随着极右翼德国选择党（AfD）执掌德国东部萨安州，当地天主教会表示不再安排传统的“三王颂歌”队伍到访州政府，以避免这一活动被政治利用。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/德国一教区取消向选择党州政府送新年祝福活动/a-80295726?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-25T21:07:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "今年德国百强企业营收增长 汽车业拖累整体利润",
+      "summary": "咨询公司安永（EY）周五（12月24日）发表的分析报告显示，去一年，德国大型企业的营收显著增长，但利润却略有下滑，汽车行业的危机拖累了整体表现。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/今年德国百强企业营收增长-汽车业拖累整体利润/a-80295900?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-25T21:07:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "俄当局宣布克里米亚大桥公路恢复通车只限轻型车辆",
+      "summary": "克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，多次遭乌克兰袭击，自11月起一直处于封闭状态。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E4%BF%84%E5%BD%93%E5%B1%80%E5%AE%A3%E5%B8%83%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%E5%85%AC%E8%B7%AF%E6%81%A2%E5%A4%8D%E9%80%9A%E8%BD%A6%E5%8F%AA%E9%99%90%E8%BD%BB%E5%9E%8B%E8%BD%A6%E8%BE%86",
+      "published_at": "2026-12-25T21:05:35+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+      "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Neil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+      "published_at": "2026-12-25T21:00:54+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+      "summary": "Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion The “tale of two halves” in the British property market is forecast to carry on into 2027, with prices in",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "published_at": "2026-12-25T21:00:53+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "Hong Kong’s catering sector set to earn HK$670m over Christmas Eve, Christmas Day",
+      "summary": "Hong Kong’s catering sector is forecast to net HK$670 million (US$85.5 million) over Christmas Eve and Christmas Day this year, as crowds of revellers braved a cold snap and packed the festive hotspots on Friday.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day",
+      "published_at": "2026-12-25T20:52:44+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "特朗普说数周内决定是否动武 古巴称已高度战备",
+      "summary": "美国总统特朗普表示，将在未来几周内决定是否有必要对古巴动武，并强调古巴不能拥有任何可能威胁美国的武器。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/特朗普说数周内决定是否动武-古巴称已高度战备/a-80295738?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-25T20:52:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议",
+      "summary": "在俄罗斯入侵乌克兰近五年之际，莫斯科并不打算延长此次（第一阶段）停火，以衔接在美国斡旋下达成的另外两次停火——即12月31日至1月2日的新年停火，及1月6日至8日的东正教圣诞节停火。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E4%BF%84%E4%B9%8C%E8%8A%82%E6%97%A5%E5%81%9C%E7%81%AB%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5%E6%8E%A5%E8%BF%91%E5%B0%BE%E5%A3%B0-%E5%8F%8C%E6%96%B9%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E5%8F%8D%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE",
+      "published_at": "2026-12-25T20:03:11+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "published_at": "2026-12-25T20:00:01+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "只谈和平 不提普京：德国前总理施罗德圣诞讲话引争议",
+      "summary": "德国前总理施罗德在平安夜发表视频讲话，呼吁通过外交途径结束俄乌战争。然而，在谈及这场持续多年的战争时，他既没有提及俄罗斯，也没有提及俄罗斯总统普京。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/只谈和平-不提普京：德国前总理施罗德圣诞讲话引争议/a-80295363?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-25T19:18:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "韶山不再欢迎新「红卫兵」们了，毛泽东诞辰纪念日处于高度戒备之下",
+      "summary": "12月25日圣诞节，我们为您介绍《费加罗报》亚洲通讯员的报道，这篇以《「打倒资本主义」：在韶山，毛泽东诞辰纪念日处于高度戒备之下》为题的报道称，小「红卫兵」们在韶山不再受到欢迎。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261225-%E9%9F%B6%E5%B1%B1%E4%B8%8D%E5%86%8D%E6%AC%A2%E8%BF%8E%E6%96%B0-%E7%BA%A2%E5%8D%AB%E5%85%B5-%E4%BB%AC%E4%BA%86%EF%BC%8C%E6%AF%9B%E6%B3%BD%E4%B8%9C%E8%AF%9E%E8%BE%B0%E7%BA%AA%E5%BF%B5%E6%97%A5%E5%A4%84%E4%BA%8E%E9%AB%98%E5%BA%A6%E6%88%92%E5%A4%87%E4%B9%8B%E4%B8%8B",
+      "published_at": "2026-12-25T19:07:31+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+      "summary": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+      "published_at": "2026-12-25T19:06:16+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "德国国有投资银行首席经济师：必须疏远中国 脱钩阵痛有利于欧洲正视依赖问题",
+      "summary": "德国复兴信贷银行(KfW)首席经济师舒马赫(Dirk Schumacher)在接受报业联盟《德国编辑部网络》采访时表示，欧洲应当动用惩罚性关税等更强硬手段来抵御中国的低价商品涌入。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/德国国有投资银行首席经济师：必须疏远中国-脱钩阵痛有利于欧洲正视依赖问题/a-80295125?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-25T18:44:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source",
+      "summary": "Former ByteDance AI chief Wu Yonghui has left the company and is now in the United States, a person familiar with the matter told the South China Morning Post.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+      "published_at": "2026-12-25T18:07:21+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Hong Kong stresses charging piles are safe after EV emits smoke in Fanling",
+      "summary": "Hong Kong authorities have voiced concern after an electric vehicle emitted smoke at a charging station on Thursday, while stressing that all charging piles across the city meet safety standards.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379352/hong-kong-stresses-charging-piles-are-safe-after-ev-emits-smoke-fanling",
+      "published_at": "2026-12-25T18:05:55+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+      "summary": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+      "published_at": "2026-12-25T18:00:54+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "China rebuts ‘economic winter’ narrative, defends full-year growth performance",
+      "summary": "China’s Communist Party mouthpiece has pushed back against the narrative of an “economic winter”, likening it to a deliberately manufactured “flu virus” aimed at undermining public confidence as the country wraps up a",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance",
+      "published_at": "2026-12-25T18:00:53+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+      "summary": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+      "published_at": "2026-12-25T18:00:49+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Ukrainian families honour fallen soldiers in Lviv cemetery on Christmas Eve",
+      "summary": "Relatives of fallen Ukrainian soldiers gathered at a Lviv cemetery on Christmas Eve, honouring loved ones amid a fragile Ukraine-Russia ceasefire.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/25/ukrainian-families-honour-fallen-soldiers-in-lviv-cemetery-on-christmas-eve",
+      "published_at": "2026-12-25T17:59:02+08:00"
+    },
     {
       "region": "中国",
       "category": "经济",
@@ -11,67 +344,13 @@
       "published_at": "2026-12-25T17:47:36+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Several UK festive swims cancelled over new water safety guidelines",
-      "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-      "published_at": "2026-12-25T17:45:58+08:00"
-    },
-    {
       "region": "中国",
-      "category": "社会",
-      "title": "Hong Kong shivers on Christmas Day as cold weather warning issued",
-      "summary": "Hong Kong’s forecaster issued a cold weather warning on Christmas Day and said temperatures in urban areas could drop to 9 degrees Celsius (48 Fahrenheit) on Sunday.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379346/hong-kong-shivers-christmas-day-cold-weather-warning-issued",
-      "published_at": "2026-12-25T17:42:54+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "长平观察：“习惯了”站在世界舞台中央",
-      "summary": "中国“汉语盘点”选出“智”与“人”，《人民日报》宣告中国“自信站在世界舞台中央”。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/长平观察：-习惯了-站在世界舞台中央/a-80294422?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-25T17:27:00+08:00"
-    },
-    {
-      "region": "美国",
       "category": "科技",
-      "title": "Danny Meyer on What it Takes to Scale a Restaurant",
-      "summary": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-what-it-takes-to-scale-a-restaurant-video",
-      "published_at": "2026-12-25T17:13:02+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Insurer AIA files police report over alleged dark web sale of 3m customers’ data",
-      "summary": "Insurance provider AIA Hong Kong has said it filed a police report over claims circulating online that the data of as many as three million of its customers are being sold on the dark web, saying it has found no",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data",
-      "published_at": "2026-12-25T17:04:24+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Three Manhattan Subway Lines Are Suspended, M.T.A. Says",
-      "summary": "The outage affected the 1, 2 and 3 trains over 80 blocks. The M.T.A.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html",
-      "published_at": "2026-12-25T17:03:35+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Time and a great healer: Italy’s oldest doctor still practising aged 102",
-      "summary": "Dr Antonio Castracane says he has patients that have been with him for more than 50 years and one, who is in her 70s, points out that he delivered her Entering Dr Antonio Castracane’s surgery is like stepping back in",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/society/2026/dec/25/italy-oldest-doctor-antonio-castracane",
-      "published_at": "2026-12-25T17:00:48+08:00"
+      "title": "日本2027年度防卫费猛增 达历史最高水平",
+      "summary": "日本政府在25日经内阁会议决定的2027年度预算案中，防卫费达到创历史新高的13兆3891亿日元（包括驻日美军重组经费等）。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+      "published_at": "2026-12-25T17:07:13+08:00"
     },
     {
       "region": "美国",
@@ -84,21 +363,12 @@
     },
     {
       "region": "中国",
-      "category": "社会",
-      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-      "published_at": "2026-12-25T16:50:57+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Missing man, 76, found dead on Lion Rock after 8-day search",
-      "summary": "A 76-year-old man who went missing from his residential care home eight days ago has been found dead on the hillside of Lion Rock.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/article/3379341/missing-man-76-found-dead-lion-rock-after-8-day-search",
-      "published_at": "2026-12-25T16:46:14+08:00"
+      "category": "经济",
+      "title": "圣诞玩具：中国依旧主导法国市场",
+      "summary": "法国迎来平安夜之际，据《解放报》经济版报道指出，随着上世纪80年代玩具制造业的外迁以及线上销售平台的兴起，北京在一个高速增长的行业中占据着压倒性优势。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E5%9C%A3%E8%AF%9E%E7%8E%A9%E5%85%B7-%E4%B8%AD%E5%9B%BD%E4%BE%9D%E6%97%A7%E4%B8%BB%E5%AF%BC%E6%B3%95%E5%9B%BD%E5%B8%82%E5%9C%BA",
+      "published_at": "2026-12-25T16:40:27+08:00"
     },
     {
       "region": "欧洲",
@@ -112,83 +382,11 @@
     {
       "region": "欧洲",
       "category": "市场",
-      "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+      "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
       "summary": "Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
       "published_at": "2026-12-25T16:04:38+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
-      "summary": "Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
-      "published_at": "2026-12-25T16:01:07+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-      "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-      "published_at": "2026-12-25T16:00:47+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-      "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-      "published_at": "2026-12-25T16:00:47+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Stealth-ready? China’s Shandong appears to have left dry dock after a year-long overhaul",
-      "summary": "China’s second aircraft carrier, the Shandong, appeared to leave dry dock earlier this week in a major step towards completing nearly a year of maintenance.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
-      "published_at": "2026-12-25T16:00:16+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Repair and insurance obstacles challenge Chinese EV makers overseas",
-      "summary": "Chinese electric-vehicle (EV) makers face challenges in their overseas expansion, as limited repair networks and a lack of historical insurance claims data could erode their advantage in international markets, according",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/china-business/article/3379261/repair-and-insurance-obstacles-challenge-chinese-ev-makers-overseas",
-      "published_at": "2026-12-25T16:00:11+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
-      "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T15:52:16+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
-      "summary": "South ⁠Korea’s customs agency ⁠said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated ‌860,000 people.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-      "published_at": "2026-12-25T15:14:47+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
-      "summary": "Our cartoonists look back at a year of covering a new PM and emerging tech threats – along with old favourites Trump and Farage If it has been a tumultuous year for writers, Guardian cartoonists have also been obliged",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai",
-      "published_at": "2026-12-25T15:00:47+08:00"
     },
     {
       "region": "中国",
@@ -207,204 +405,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
       "published_at": "2026-12-25T14:00:45+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-      "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-      "published_at": "2026-12-25T14:00:44+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
-      "summary": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-      "published_at": "2026-12-25T13:56:53+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
-      "summary": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday,",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
-      "published_at": "2026-12-25T13:30:06+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
-      "summary": "China will speed up government spending in 2027 as it seeks to make fiscal policy more effective, the Ministry of Finance said, after sluggish outlays turned government finances into a major drag on economic growth this",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
-      "published_at": "2026-12-25T13:20:41+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
-      "summary": "Three unwise men – Netanyahu, Orbán and Trump – got their electoral deserts, while populists lost out in Brazil and Serbia.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
-      "published_at": "2026-12-25T13:00:45+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-      "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-      "published_at": "2026-12-25T13:00:45+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-      "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
-      "published_at": "2026-12-25T13:00:09+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge",
-      "summary": "Hong Kong’s strong initial public offering (IPO) market in 2026 has not only brought bigger bonuses for bankers but also generated more money for charity, according to stock exchange data.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-      "published_at": "2026-12-25T13:00:08+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom",
-      "summary": "Thailand’s trade deficit widened to an all-time high for a second straight month and imports grew at a record pace, underscoring the scale of the global artificial intelligence investment boom reshaping the country’s",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
-      "published_at": "2026-12-25T12:14:17+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "published_at": "2026-12-25T10:26:05+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "中國旅遊體驗藏服 為何引發「文化挪用」論戰？",
-      "summary": "台灣近日有網紅前往中國旅遊、穿藏服擺拍，引發「文化挪用」等爭議。DW 採訪多名海外藏人以及台灣學者，試圖理解怎樣才算「文化挪用」？",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/中國旅遊體驗藏服-為何引發「文化挪用」論戰？/a-80291905?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-25T10:18:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "published_at": "2026-12-25T09:00:01+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "published_at": "2026-12-25T08:22:25+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
-      "summary": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-      "published_at": "2026-12-25T07:34:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
-      "summary": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
-      "published_at": "2026-12-25T06:38:22+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-25T05:56:13+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "中国国家副主席及防长分别会晤到访的沙特国防大臣",
-      "summary": "中国防长董军提出应推动两军关系提质增效，哈立德亲王则表示沙方愿同中方加强两军战略沟通。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/中国国家副主席及防长分别会晤到访的沙特国防大臣/a-80292939?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-24T23:39:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "荷兰法院下令停售Meta智能眼镜",
-      "summary": "荷兰一家法院裁定，Meta旗下配备摄像头的智能眼镜可能导致大规模、系统性侵犯个人隐私，下令立即停止在荷兰销售这款产品。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-24T21:52:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "孟加拉国订购20架中国战机",
-      "summary": "孟加拉国军方周四宣布，已与中方签署采购20架歼-10CE战机的协议。自前总理哈西娜2024年下台以来，孟加拉国与印度关系趋紧，中国则不断扩大在该国的经济和军事影响力。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/孟加拉国订购20架中国战机/a-80292176?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-24T20:12:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "施泰因迈尔：德国民主比想象中更强大",
-      "summary": "即将卸任的德国总统施泰因迈尔在任内最后一次圣诞致辞中警告，仇恨和愤怒正在毒化社会气氛。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/施泰因迈尔：德国民主比想象中更强大/a-80291635?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-24T18:26:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "德国文化部长呼吁TikTok组建欧洲合资企业 欧洲投资者至少持股51%",
-      "summary": "德国文化与媒体事务国务部长魏默（Wolfram Weimer）要求TikTok在2027年第一季度前明确表态，是否愿意商讨将其欧洲业务的多数控制权移交给欧洲投资者的事宜。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德国文化部长呼吁tiktok组建欧洲合资企业-欧洲投资者至少持股51/a-80291627?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-24T18:26:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "网络攻击倍增 欧洲央行吁民众在家储备现金",
-      "summary": "随着人工智能技术助长网络犯罪，欧洲中央银行（ECB）12月21日罕见呼吁民众在家中储备适量现金，以备电子支付系统中断时使用。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/网络攻击倍增　欧洲央行吁民众在家储备现金/a-80291575?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-24T18:17:00+08:00"
     }
   ]
 }
