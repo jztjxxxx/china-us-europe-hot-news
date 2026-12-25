@@ -35,6 +35,9 @@
 - 仍不可用：AP（403 / 连接被重置，Cloudflare 拦截）、
   Reuters（401）、The Times（返回 200 但内容是 "Verifying Device"
   机器人验证 HTML，不是 RSS）、RFI 经济（200 但 3 天内 0 条新鲜）。
+
+2026-12-25 新增 CBS News（main / politics / moneywatch /
+technology 四个频道，实测全部 200、条目新鲜，归美国栏）。
 """
 
 import html
@@ -67,6 +70,8 @@ FEEDS = [
     ("https://www.theguardian.com/us-news/rss", "卫报", "美国", None),
     ("https://rss.nytimes.com/services/xml/rss/nyt/US.xml", "纽约时报", "美国", None),
     ("https://www.npr.org/rss/rss.php?id=1001", "NPR", "美国", None),
+    ("https://www.cbsnews.com/latest/rss/main", "CBS", "美国", None),
+    ("https://www.cbsnews.com/latest/rss/politics", "CBS", "美国", "政治"),
     ("https://www.theguardian.com/world/europe-news/rss", "卫报", "欧洲", None),
     ("https://www.euronews.com/rss?format=mrss&level=theme&name=news", "Euronews", None, None),
     ("https://www.theguardian.com/world/rss", "卫报", None, None),
@@ -87,6 +92,8 @@ FEEDS = [
     ("https://www.theguardian.com/technology/rss", "卫报", "欧洲", "科技"),
     ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114", "CNBC", "美国", "市场"),
     ("https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910", "CNBC", "美国", "科技"),
+    ("https://www.cbsnews.com/latest/rss/moneywatch", "CBS", "美国", "经济"),
+    ("https://www.cbsnews.com/latest/rss/technology", "CBS", "美国", "科技"),
     ("https://www.scmp.com/rss/92/feed", "南华早报", "中国", "经济"),
     ("https://www.scmp.com/rss/36/feed", "南华早报", "中国", "科技"),
     ("https://www.euronews.com/rss?format=mrss&level=theme&name=business", "Euronews", "欧洲", "经济"),
@@ -511,6 +518,36 @@ def main():
                             c["region"] == region and c["category"] == cat,
                         ["政治", "社会"]):
                     break
+
+    # 补齐 4：每个有新鲜候选的来源至少 1 条，避免某个源被
+    # 纯时间贪心长期挤掉（来源多样性）。只换入 48 小时内的
+    # 条目，换出最旧的政治/社会（或同类）条目，且不突破
+    # 地区/分类上限。2026-12-25 加 CBS 时发现：圣诞节 CBS
+    # 更新慢，最新条目 4 小时前，整批 0 条入选，故加此保底。
+    fresh_cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
+    for source in sorted({c["source"] for c in deduped
+                          if c["_dt"] >= fresh_cutoff}):
+        if any(p["source"] == source for p in picked):
+            continue
+        cands = [c for c in deduped
+                 if c["source"] == source and c["_dt"] >= fresh_cutoff]
+        if not cands:
+            continue
+        cand = max(cands, key=lambda c: c["_dt"])
+        for victim in sorted(picked, key=lambda p: p["_dt"]):
+            if (victim["category"] not in ("政治", "社会")
+                    and victim["category"] != cand["category"]):
+                continue
+            rest = [p for p in picked if p is not victim]
+            if sum(1 for p in rest
+                   if p["region"] == cand["region"]) >= MAX_PER_REGION:
+                continue
+            if sum(1 for p in rest
+                   if p["category"] == cand["category"]) >= CATEGORY_MAX[cand["category"]]:
+                continue
+            picked.remove(victim)
+            picked.append(cand)
+            break
 
     picked.sort(key=lambda x: x["_dt"], reverse=True)
     for p in picked:
