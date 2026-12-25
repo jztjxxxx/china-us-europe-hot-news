@@ -85,6 +85,7 @@ python3 scripts/fetch_news.py
 | 金融时报（科技 / 市场 / 公司 / 全球经济） | `www.ft.com/rss/technology,markets,companies,global-economy` |
 | 彭博（市场 / 科技 / 经济） | `feeds.bloomberg.com/markets,technology,economics/news.rss` |
 | CNBC（综合 / 科技） | `search.cnbc.com/rs/search/combinedcms/view.xml` |
+| CBS News（综合 / 政治 / 经济 / 科技，2026-12-25 新增） | `www.cbsnews.com/latest/rss/main,politics,moneywatch,technology` |
 
 金融时报的 RSS 可正常抓取标题和一句话提要，全文在付费墙后，本站只做摘要聚合并链接原文。
 
