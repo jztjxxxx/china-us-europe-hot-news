@@ -1,41 +1,266 @@
 {
-  "updated_at": "2026-12-27T22:44:04+08:00",
+  "updated_at": "2026-12-28T03:56:49+08:00",
   "items": [
     {
       "region": "美国",
       "category": "社会",
-      "title": "Potential nor'easter could cause another holiday travel headache",
-      "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+      "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+      "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, CBS News political correspondents join Margaret Brennan.",
       "source": "CBS",
-      "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-      "published_at": "2026-12-27T22:40:44+08:00"
+      "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-27-2026/",
+      "published_at": "2026-12-28T03:46:44+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "This week on \"Sunday Morning\" (Dec. 27)",
-      "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-      "published_at": "2026-12-27T22:37:20+08:00"
+      "title": "NFL week 16 live: Browns v Ravens, Panthers v Steelers, Patriots v Jets and more – live",
+      "summary": "Updates from Sunday’s matches from 6pm GMT Denver Post casts doubt on Bryant fumble v Bills You can send thoughts to Graham on email FUMBLE! Panthers 0-0 Steelers 11:47, 1st quarter Worse to much better for the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
+      "published_at": "2026-12-28T03:40:16+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "Look Back at 2026: The year's top music",
-      "summary": "\"Sunday Morning\" checks out the top hits of the past year.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-music/",
-      "published_at": "2026-12-27T22:36:01+08:00"
+      "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+      "summary": "24-year-olds were engaged in New York last week Pitcher is Cy Young winner with Pittsburgh Pirates Gymnast was highest-paid female college athlete in US This will be a holiday season to remember for former ⁠LSU gymnast",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+      "published_at": "2026-12-28T03:31:43+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "How more public lands are being unlocked for development",
-      "summary": "The Trump administration is changing the ground rules for the use of public lands, while also limiting public input - from proposed data centers on federal land, to efforts at repealing the \"Roadless Rule\" governing",
+      "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+      "summary": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+      "published_at": "2026-12-28T03:29:13+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+      "summary": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+      "published_at": "2026-12-28T03:20:12+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T03:16:26+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+      "summary": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+      "published_at": "2026-12-28T03:07:38+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "published_at": "2026-12-28T03:07:38+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "published_at": "2026-12-28T02:52:02+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+      "summary": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+      "published_at": "2026-12-28T02:46:12+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
+      "summary": "The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
+      "published_at": "2026-12-28T02:38:12+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "巴黎百货商场BHV永久关闭，结束170年经营历史，建筑未来用途尚不明朗",
+      "summary": "周日（12月27日），巴黎百货商场BHV（Bazar de l'Hôtel de Ville，简称BHV）永久关闭，这座商场位于里沃利街，是玛黑区地标性建筑，拥有170年的悠久历史，早已成为了巴黎人生活的一部分。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261227-%E6%8B%A5%E6%9C%89170%E5%B9%B4%E5%8E%86%E5%8F%B2%E7%9A%84%E5%B7%B4%E9%BB%8Ebhv%E7%99%BE%E8%B4%A7%E5%95%86%E5%9C%BA%E5%91%A8%E6%97%A5%E8%B5%B7%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%AD%EF%BC%8C%E5%B8%82%E6%B0%91%E5%89%8D%E6%9D%A5%E5%91%8A%E5%88%AB",
+      "published_at": "2026-12-28T02:38:07+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
+      "summary": "Vasile Batiu, 40, was arrested on 24 December in connection with two incidents at Hasanah Centre, Stratford A man has been charged with two counts of racially aggravated criminal damage in connection with two separate",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
+      "published_at": "2026-12-28T02:34:35+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "CBS News national security experts on the current state of the AI threat",
+      "summary": "CBS News national security contributors Chris Krebs and Samantha Vinograd join our top national security correspondents, Nicole Sganga and Olivia Gazis, to discuss tech and AI as we look ahead to 2027.",
       "source": "CBS",
-      "url": "https://www.cbsnews.com/news/how-more-public-lands-are-being-unlocked-for-development/",
-      "published_at": "2026-12-27T22:33:19+08:00"
+      "url": "https://www.cbsnews.com/video/cbs-news-national-security-experts-on-the-current-state-of-the-ai-threat/",
+      "published_at": "2026-12-28T02:23:11+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+      "summary": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+      "published_at": "2026-12-28T02:07:13+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+      "summary": "The attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within the next two years.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+      "published_at": "2026-12-28T02:01:49+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "Secret Report Found Air Force Was Unprepared for Iran War",
+      "summary": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+      "published_at": "2026-12-28T01:48:19+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
+      "summary": "Britain’s biggest mobile phone company, Vodafone, said on Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+      "published_at": "2026-12-28T01:10:11+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+      "summary": "Russian attacks across Ukraine killed 12 people, officials said on Sunday, as neighbouring countries reported drone incursions and crashes.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+      "published_at": "2026-12-28T00:50:39+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Christmas Sunday Special",
+      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+      "published_at": "2026-12-28T00:44:22+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "published_at": "2026-12-28T00:40:22+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "How snacks are attempting a healthy makeover with a protein injection",
+      "summary": "Some experts worry consumers are paying a heavy premium to meet a need many don’t have There are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+      "published_at": "2026-12-28T00:20:42+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T00:09:39+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+      "summary": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+      "published_at": "2026-12-28T00:03:10+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "The changing art of social drinking",
+      "summary": "[The content of this article has been produced by our advertising partner.] Hong Kong is in the mood to party again.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/presented/news/hong-kong/topics/changing-art-social-drinking/article/3379094/changing-art-social-drinking",
+      "published_at": "2026-12-28T00:00:11+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
+      "summary": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon’s capital where a French rapper was set to perform, the office of the country’s prime minister said on Sunday.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+      "published_at": "2026-12-27T23:52:04+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+      "summary": "Strike action and train crew shortages expected to cause significant disruption, particularly on east coast mainline Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
+      "published_at": "2026-12-27T23:28:41+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+      "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+      "published_at": "2026-12-27T23:18:24+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Global house prices falling - but Italy bucks EU trend over last 15 years",
+      "summary": "Real global house prices have fallen for 16 consecutive quarters, a record since 2008. From 2010 to 2025, Italian nominal prices fell 2%, versus a 61% rise in the EU.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+      "published_at": "2026-12-27T22:58:07+08:00"
     },
     {
       "region": "中国",
@@ -45,24 +270,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261227-%E5%8D%A2%E7%A7%80%E7%87%95%E5%B1%95%E5%BC%80-%E5%90%AC%E5%8F%B0%E6%B9%BE%E4%B9%8B%E6%97%85-%E5%90%AF%E5%8A%A82028%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E5%B8%83%E5%B1%80-%E5%BC%BA%E8%B0%83%E5%94%AF%E6%9C%89%E5%9C%A8%E9%87%8E%E8%93%9D%E7%99%BD%E6%95%B4%E5%90%88%E6%89%8D%E6%9C%89%E6%9C%BA%E4%BC%9A",
       "published_at": "2026-12-27T22:23:30+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Good news you may have missed in 2026",
-      "summary": "There was much good news this past year that only managed to make smaller headlines. David Pogue catches us up on some of 2026's best underreported stories.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/good-news-you-may-have-missed-in-2026/",
-      "published_at": "2026-12-27T22:18:03+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Almanac: December 27",
-      "summary": "\"Sunday Morning\" looks back at historical events on this date.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/video/almanac-december-27-2026/",
-      "published_at": "2026-12-27T22:18:03+08:00"
     },
     {
       "region": "美国",
@@ -84,6 +291,15 @@
     },
     {
       "region": "中国",
+      "category": "政治",
+      "title": "民调：76%菲律宾人支持与美合作维护海域安全",
+      "summary": "中央社26日马尼拉专电，菲律宾最新民调显示，76%受访民众支持政府与美国合作维护菲律宾海域的安全，69%支持与日本合作，另有19%受访者认为应把台湾列为合作伙伴。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E6%B0%91%E8%B0%83-76-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E4%BA%BA%E6%94%AF%E6%8C%81%E4%B8%8E%E7%BE%8E%E5%90%88%E4%BD%9C%E7%BB%B4%E6%8A%A4%E6%B5%B7%E5%9F%9F%E5%AE%89%E5%85%A8",
+      "published_at": "2026-12-27T22:14:10+08:00"
+    },
+    {
+      "region": "中国",
       "category": "经济",
       "title": "中国消费为什么难以提振？",
       "summary": "法国《世界报》周日刊出驻北京特约记者哈罗德·蒂博的文章，题为《中国未能提振其居民消费》，指尽管北京在每一次重大政治会议上，均反复提及要提高消费在经济增长中的比重，因为这不仅是推动经济增长、消化产能的需要，也是其贸易伙伴长期的要求，但现实却是：中国出口持续增长、工业产能不断增加，但居民消费意愿始终未能同步提升。",
@@ -102,93 +318,12 @@
     },
     {
       "region": "欧洲",
-      "category": "政治",
-      "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-      "summary": "No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICO Reform UK has been reported to the data rights watchdog over claims it has harvested data from online",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
-      "published_at": "2026-12-27T22:00:54+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-      "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-      "published_at": "2026-12-27T22:00:53+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T22:00:47+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Just 10 pull-ups? US Navy Seal’s fitness test goes viral on Chinese social media",
-      "summary": "Ten pull-ups are enough to pass one part of the physical screening test for the US Navy Seals, one of the world’s most elite military forces.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/science/article/3379439/just-10-pull-ups-us-navy-seals-fitness-test-goes-viral-chinese-social-media",
-      "published_at": "2026-12-27T22:00:06+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "New England Braces for Heavy Rainstorm After Damaging Floods",
-      "summary": "More flooding is expected on Monday, potentially straining infrastructure and worrying residents in areas already soaked by storms.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/27/us/new-england-heavy-rainstorm-floods.html",
-      "published_at": "2026-12-27T21:58:30+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Spacewalkers make second attempt to disconnect jammed coolant line",
-      "summary": "Spacewalkers are attempting an improvised \"plan B\" to restore lost cooling to critical space station systems.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
-      "published_at": "2026-12-27T21:34:51+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-      "summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-      "published_at": "2026-12-27T21:25:20+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-      "summary": "Squeezed budgets and poor weather deterred people at all retail destinations, with high streets down 13% Almost 10% fewer people hit the shops on Boxing Day than last year, as UK household budgets remained stretched and",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-      "published_at": "2026-12-27T21:21:26+08:00"
-    },
-    {
-      "region": "欧洲",
       "category": "社会",
       "title": "巴黎标志性百货商店BHV在营业170年后永久关门",
       "summary": "巴黎标志性百货商店BHV玛黑店（BHV Marais）因未能获得足够有力的收购要约，周日晚将永久关闭，结束其170年的历史，这令最后一批在店内流连的顾客深感惋惜。",
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261227-%E5%B7%B4%E9%BB%8E%E6%A0%87%E5%BF%97%E6%80%A7%E7%99%BE%E8%B4%A7%E5%95%86%E5%BA%97bhv%E5%9C%A8%E8%90%A5%E4%B8%9A170%E5%B9%B4%E5%90%8E%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%A8",
       "published_at": "2026-12-27T20:55:18+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-      "published_at": "2026-12-27T20:44:01+08:00"
     },
     {
       "region": "中国",
@@ -200,24 +335,6 @@
       "published_at": "2026-12-27T20:35:00+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-      "summary": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-      "published_at": "2026-12-27T20:00:52+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "‘These jobs can’t be done by AI’: UK construction in crisis as sector hit by ageing workforce",
-      "summary": "With about a third of workers over 50 and many retiring in next decade, data suggests nearly 1.1m new workers will be needed by 2035 Sam knows he is one of the lucky ones.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
-      "published_at": "2026-12-27T20:00:51+08:00"
-    },
-    {
       "region": "中国",
       "category": "经济",
       "title": "Nearly 50% jump in mainland Chinese visitors to Hong Kong as Huanggang draws crowds",
@@ -225,15 +342,6 @@
       "source": "南华早报",
       "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379457/nearly-50-jump-mainland-chinese-visitors-hong-kong-huanggang-draws-crowds",
       "published_at": "2026-12-27T19:49:03+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-      "summary": "Strike action and train crew shortages expected to cause significant disruption, with east coast mainline particularly affected Rail passengers have been advised to avoid travelling on Sunday across northern England and",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-      "published_at": "2026-12-27T19:36:38+08:00"
     },
     {
       "region": "美国",
@@ -272,15 +380,6 @@
       "published_at": "2026-12-27T18:17:00+08:00"
     },
     {
-      "region": "美国",
-      "category": "经济",
-      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-      "summary": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-      "published_at": "2026-12-27T18:01:57+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "科技",
       "title": "How Ukraine Is Fighting Russia Around the World",
@@ -288,42 +387,6 @@
       "source": "纽约时报",
       "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
       "published_at": "2026-12-27T18:01:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
-      "summary": "An affordable, compact and capable model that’s the perfect first step towards manual espresso obsession • The best espresso machines for your home, tested Stilosa is Italian for stylish or elegant – so it’s strange",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
-      "published_at": "2026-12-27T18:00:49+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
-      "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
-      "published_at": "2026-12-27T18:00:48+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "The president is now in charge of picking the head of the Copyright Office",
-      "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-      "published_at": "2026-12-27T18:00:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
-      "summary": "All 57 OSCE states begin a silence procedure on a new chairmanship lineup of Norway, Azerbaijan, Austria and Armenia, with adoption pending December 31.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
-      "published_at": "2026-12-27T17:49:15+08:00"
     },
     {
       "region": "中国",
@@ -335,60 +398,6 @@
       "published_at": "2026-12-27T17:36:00+08:00"
     },
     {
-      "region": "中国",
-      "category": "经济",
-      "title": "China Completes Its US Trade-Barrier Investigations",
-      "summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
-      "published_at": "2026-12-27T17:31:17+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "东京举行要求释放被俄罗斯扣押的日本记者集会",
-      "summary": "12月26日，要求俄罗斯当局释放被拘押的《北海道新闻》记者今井裕纪的集会在东京池袋举行。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E4%B8%9C%E4%BA%AC%E4%B8%BE%E8%A1%8C%E8%A6%81%E6%B1%82%E9%87%8A%E6%94%BE%E8%A2%AB%E4%BF%84%E7%BD%97%E6%96%AF%E6%89%A3%E6%8A%BC%E7%9A%84%E6%97%A5%E6%9C%AC%E8%AE%B0%E8%80%85%E9%9B%86%E4%BC%9A",
-      "published_at": "2026-12-27T17:17:05+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元",
-      "summary": "路透社报道，中国财经媒体《财新》周六（12月26日）援引业内消息称，黑客利用人工智能技术，入侵中国50多家第三方支付机构的结算账户，个别企业账户资金被盗划数百万元人民币。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261227-%E4%B8%AD%E5%9B%BD50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E4%B8%9A%E6%8D%9F%E5%A4%B1%E6%95%B0%E7%99%BE%E4%B8%87%E5%85%83",
-      "published_at": "2026-12-27T17:08:04+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-      "summary": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-      "published_at": "2026-12-27T16:59:17+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "2027年，美中两国间的竞争能否维持脆弱的稳定平衡？",
-      "summary": "随着明年月美国民主党掌控国会，外界预期美国国会将推动加强对台湾的支持，并限制芯片出口。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/2027年，美中两国间的竞争能否维持脆弱的稳定平衡？/a-80295077?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-27T16:22:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "德国车企为何花大钱请员工离职？",
-      "summary": "德国汽车业正经历转型阵痛。在向电动汽车转型的过程中，不少车企面临人员过剩的问题。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/德国车企为何花大钱请员工离职？/a-80296142?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-27T16:22:00+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "市场",
       "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
@@ -396,15 +405,6 @@
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
       "published_at": "2026-12-27T16:19:36+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Israeli military kills Hezbollah commander, group says",
-      "summary": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
-      "published_at": "2026-12-27T15:53:10+08:00"
     }
   ]
 }
