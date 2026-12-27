@@ -1,32 +1,212 @@
 {
-  "updated_at": "2026-12-27T03:33:20+08:00",
+  "updated_at": "2026-12-27T10:44:57+08:00",
   "items": [
     {
-      "region": "美国",
+      "region": "中国",
       "category": "社会",
-      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-      "summary": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-      "published_at": "2026-12-27T03:19:27+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
-      "summary": "The US military shared little information when asked about a US warship spotted off the coast of Cuba, according to a US media report on Saturday.",
+      "title": "Hong Kong records coldest morning of winter so far",
+      "summary": "The Hong Kong Observatory recorded its lowest temperature so far this winter, at 8.8 degrees Celsius at its Tsim Sha Tsui headquarters on Sunday morning, with the city’s forecaster predicting a warmer New Year’s Eve",
       "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
-      "published_at": "2026-12-27T03:13:34+08:00"
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379427/hong-kong-records-coldest-morning-winter-so-far",
+      "published_at": "2026-12-27T10:29:42+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "China delivery rider adopts lost dog, makes it viral; owner demands pet back, share of profits",
+      "summary": "After a delivery rider in eastern China turned a lost dog into a viral star, the dog’s original owner resurfaced two years later, suing for both custody and a share of the earnings.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379426/china-delivery-rider-adopts-lost-dog-makes-it-viral-owner-demands-pet-back-share-profits",
+      "published_at": "2026-12-27T10:26:44+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "Saturday Sessions: Brandi Carlile plays \"You Without Me\"",
-      "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations.",
+      "title": "New York City's iconic Plaza Hotel to close for at least 4 years for repairs",
+      "summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs. Anna Schecter has more.",
       "source": "CBS",
-      "url": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-you-without-me/",
-      "published_at": "2026-12-27T02:59:18+08:00"
+      "url": "https://www.cbsnews.com/video/new-york-citys-iconic-plaza-hotel-to-close-for-at-least-4-years-for-repairs/",
+      "published_at": "2026-12-27T10:18:37+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Holiday sales up despite inflation worries",
+      "summary": "As inflation pushes prices higher, Visa estimates holiday sales grew 5% compared to the same time last year. Akiko Fujita reports.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/holiday-sales-up-despite-inflation-worries/",
+      "published_at": "2026-12-27T10:11:11+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+      "summary": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday, as sustained demand for artificial",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+      "published_at": "2026-12-27T10:08:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T10:07:06+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Health experts warn of \"tripledemic\" of flu, COVID-19 and RSV",
+      "summary": "The flu, a new variant of COVID-19 and the respiratory syncytial virus are all circulating simultaneously across the U.S. Katrina Kaufman has details.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/health-experts-warn-of-tripledemic-of-flu-covid-19-and-rsv/",
+      "published_at": "2026-12-27T10:06:06+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+      "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+      "published_at": "2026-12-27T10:05:49+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
+      "summary": "At least one person was killed and more than a dozen wounded as Russia renewed its attacks on Ukraine following the expiration of a two-day Christmas ceasefire. Kamal Afzali has more.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/",
+      "published_at": "2026-12-27T10:00:57+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "U.S. lawmakers warn Trump against military action in Cuba",
+      "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+      "published_at": "2026-12-27T09:59:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Escaping to the Chinese countryside to feel we have arrived",
+      "summary": "The movement of shang shan xia xiang – “up to the mountains and down to the countryside” – shaped millions of lives during the Cultural Revolution.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived",
+      "published_at": "2026-12-27T09:30:07+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+      "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "published_at": "2026-12-27T09:28:23+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+      "summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+      "published_at": "2026-12-27T08:43:01+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "published_at": "2026-12-27T07:30:51+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
+      "summary": "Having spent nearly two decades in the entertainment industry, veteran producer Xu Guodong thought he knew a runaway hit when he saw it.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+      "published_at": "2026-12-27T06:00:10+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注",
+      "summary": "长期以来，劳工议题一直是中国社会颇具争议的议题之一，往往能带来激烈的讨论，这次也不例外。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261226-%E5%8D%8E%E4%B8%BA22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E8%81%8C%E5%9C%BA%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E5%85%B3%E6%B3%A8",
+      "published_at": "2026-12-27T05:48:37+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "欧安组织成员国就未来四年轮值主席国安排达成共识",
+      "summary": "欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+      "published_at": "2026-12-27T05:31:36+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "The clock is ticking for Western tech to lock in a stake in China’s future",
+      "summary": "At the recent Zhuhai air show, China displayed the C919 and models of the developing C929, alongside the domestic engines designed for them: the CJ-1000A and the more powerful CJ-2000 series.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379037/clock-ticking-western-tech-lock-stake-chinas-future",
+      "published_at": "2026-12-27T05:30:06+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击",
+      "summary": "乌克兰总统泽连斯基周六(12月26日）表示，圣诞节停火刚一结束，俄军便再次对乌克兰发动导弹和无人机袭击，导致基辅至少3000栋住宅楼供暖中断。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E5%9F%BA%E8%BE%85%E6%95%B0%E5%8D%83%E6%A0%8B%E4%BD%8F%E5%AE%85%E6%A5%BC%E4%BE%9B%E6%9A%96%E4%B8%AD%E6%96%AD-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E8%AD%A6%E5%91%8A%E4%BF%84%E5%86%9B%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%89%8D%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB",
+      "published_at": "2026-12-27T05:24:18+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "波兰称一架俄罗斯无人机侵犯其领空并坠毁",
+      "summary": "波兰军方周六（12月26日）通报，一架俄罗斯无人机侵犯波兰领空，随后在波兰境内坠毁。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%B3%A2%E5%85%B0%E7%A7%B0%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BD%97%E6%96%AF%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A2%86%E7%A9%BA%E5%B9%B6%E5%9D%A0%E6%AF%81",
+      "published_at": "2026-12-27T05:21:31+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结",
+      "summary": "美国总统特朗普考虑是否对古巴采取军事行动之际，法新社周六(12月26日）对飞行数据的分析显示，过去24小时内，美军已从美国各地向邻近古巴的佛罗里达州多座基地调派近20架空中加油机。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6-%E7%BE%8E%E5%86%9B%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%9C%BA%E5%90%91%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E%E9%9B%86%E7%BB%93",
+      "published_at": "2026-12-27T05:17:30+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "published_at": "2026-12-27T05:04:40+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "published_at": "2026-12-27T04:05:20+08:00"
     },
     {
       "region": "中国",
@@ -66,48 +246,12 @@
     },
     {
       "region": "美国",
-      "category": "社会",
-      "title": "This week on \"Sunday Morning\" (Dec. 27)",
-      "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-      "published_at": "2026-12-27T02:07:36+08:00"
-    },
-    {
-      "region": "美国",
       "category": "市场",
       "title": "Christmas Saturday Special",
       "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York.",
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
       "published_at": "2026-12-27T01:51:31+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "published_at": "2026-12-27T01:51:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
-      "summary": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically injuring the other, the Bobigny prosecutor’s office told",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
-      "published_at": "2026-12-27T01:46:58+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-      "published_at": "2026-12-27T01:42:30+08:00"
     },
     {
       "region": "美国",
@@ -119,24 +263,6 @@
       "published_at": "2026-12-27T01:42:00+08:00"
     },
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "published_at": "2026-12-27T01:15:53+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T01:10:46+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "经济",
       "title": "Days may be numbered for Britain’s contentious post-Christmas fox hunts",
@@ -144,15 +270,6 @@
       "source": "南华早报",
       "url": "https://www.scmp.com/news/world/europe/article/3379415/days-may-be-numbered-britains-contentious-post-christmas-fox-hunts",
       "published_at": "2026-12-27T00:59:03+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Decadent holiday dishes with Chef Daniel Boulud",
-      "summary": "Chef Daniel Boulud has won multiple James Beard Awards and runs several Michelin-starred restaurants. He shares his story over French favorites and nostalgic holiday treats at New York City's Brasserie Boulud.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/video/decadent-holiday-dishes-with-chef-daniel-boulud/",
-      "published_at": "2026-12-27T00:57:12+08:00"
     },
     {
       "region": "欧洲",
@@ -164,22 +281,22 @@
       "published_at": "2026-12-27T00:45:35+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-      "summary": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-      "published_at": "2026-12-27T00:44:55+08:00"
-    },
-    {
       "region": "美国",
-      "category": "经济",
+      "category": "科技",
       "title": "Are flying cars ready to take off?",
       "summary": "Bay Area startup Alef wants to get flying cars up in the air. Itay Hod reports.",
       "source": "CBS",
       "url": "https://www.cbsnews.com/video/are-flying-cars-ready-to-take-off/",
       "published_at": "2026-12-27T00:40:46+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "The biggest headlines from 2026",
+      "summary": "Bradley Blackburn reflects on the biggest news stories that defined 2026.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/the-biggest-headlines-from-2026/",
+      "published_at": "2026-12-27T00:07:13+08:00"
     },
     {
       "region": "欧洲",
@@ -201,15 +318,6 @@
     },
     {
       "region": "美国",
-      "category": "市场",
-      "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
-      "summary": "More than a dozen US Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, Miami Herald reports, citing open-source flight-tracking data.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
-      "published_at": "2026-12-26T23:56:42+08:00"
-    },
-    {
-      "region": "美国",
       "category": "科技",
       "title": "King Charles Warns of A.I. Dangers in Christmas Address",
       "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
@@ -227,15 +335,6 @@
       "published_at": "2026-12-26T23:45:22+08:00"
     },
     {
-      "region": "美国",
-      "category": "科技",
-      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-      "published_at": "2026-12-26T23:35:16+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "经济",
       "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
@@ -246,30 +345,12 @@
     },
     {
       "region": "美国",
-      "category": "社会",
-      "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-      "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-      "published_at": "2026-12-26T23:10:21+08:00"
-    },
-    {
-      "region": "欧洲",
       "category": "政治",
-      "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-      "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
-      "published_at": "2026-12-26T23:00:25+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Massive missions and family play-alongs: 15 great games to binge on into next year",
-      "summary": "From 2026’s future classics such as GTA VI and 007: First Light to family fun with Mario and Rayman – plus some epic quests – here’s all the gaming guaranteed to keep you going till reality bites ● The best film and TV",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
-      "published_at": "2026-12-26T23:00:25+08:00"
+      "title": "美舰现身古巴近海 古巴小学生练习防空避难",
+      "summary": "一艘美国军舰圣诞前夕出现在古巴近海，被游轮乘客拍下。美国媒体披露，五角大楼正评估多种军事选项，但特朗普尚未决定是否动武。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/美舰现身古巴近海-古巴小学生练习防空避难/a-80298354?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-26T23:06:00+08:00"
     },
     {
       "region": "欧洲",
@@ -279,24 +360,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
       "published_at": "2026-12-26T23:00:24+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Thai prime minister Anutin visits Hong Kong’s Che Kung Temple on private trip",
-      "summary": "Thailand’s prime minister has visited Hong Kong’s Che Kung Temple during a private Christmas trip to the city.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip",
-      "published_at": "2026-12-26T22:42:32+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "从削减经费到施压媒体 AfD上台后公民社会如何抵抗？",
-      "summary": "二战结束以来，德国首次出现由极右翼政党执掌联邦州政府的局面。在萨克森-安哈尔特州，选择党政府冻结对多个民间组织的资助，面对政治环境的变化，独立媒体、教会和地方民间组织如何抵抗威权化倾向，守住民主空间？",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/从削减经费到施压媒体-afd上台后公民社会如何抵抗？/a-80298303?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-26T22:40:00+08:00"
     },
     {
       "region": "中国",
@@ -327,75 +390,12 @@
     },
     {
       "region": "中国",
-      "category": "社会",
-      "title": "毛泽东诞辰韶山人潮涌入中国青年高喊“革命无罪、造反有理”",
-      "summary": "中共已故领导人毛泽东诞辰133周年。据中央社消息，在其故乡湖南韶山，毛泽东广场昨晚人潮汹涌，大批民众挥舞红旗、合唱红歌及高喊“人民万岁”、“毛主席万岁”等口号；",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261226-%E6%AF%9B%E6%B3%BD%E4%B8%9C%E8%AF%9E%E8%BE%B0%E9%9F%B6%E5%B1%B1%E4%BA%BA%E6%BD%AE%E6%B6%8C%E5%85%A5%E4%B8%AD%E5%9B%BD%E9%9D%92%E5%B9%B4%E9%AB%98%E5%96%8A-%E9%9D%A9%E5%91%BD%E6%97%A0%E7%BD%AA-%E9%80%A0%E5%8F%8D%E6%9C%89%E7%90%86",
-      "published_at": "2026-12-26T20:40:13+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "《沙丘3》设计师灵感来自达赖喇嘛服装踩红线 中国首映无预警取消",
-      "summary": "好莱坞科幻史诗大片《沙丘3》原定于31日在中国上映，但近日传出多场试映会遭取消，能否如期上映仍不明朗。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD/20261226-%E6%B2%99%E4%B8%983-%E8%AE%BE%E8%AE%A1%E5%B8%88%E7%81%B5%E6%84%9F%E6%9D%A5%E8%87%AA%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E6%9C%8D%E8%A3%85%E8%B8%A9%E7%BA%A2%E7%BA%BF-%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%98%A0%E6%97%A0%E9%A2%84%E8%AD%A6%E5%8F%96%E6%B6%88",
-      "published_at": "2026-12-26T20:17:17+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "费加罗报：“一场徒劳的革命....前红卫兵丁学良的自白”",
-      "summary": "因为周末原因，今天出刊的法国主要报纸只有《解放报》和《费加罗报》，其中《解放报》为2026年回望特刊，报纸盘点了35件年度国际大事件，从美伊轰炸伊朗，德黑兰封锁霍尔木兹海峡、委内瑞拉总统马杜罗被美国特种部队突袭绑架至美国受审、以及席卷数十个国家的青年抗议浪潮等影响世界地缘政治重要事件，其中涉及中国的两大事件入选，一是被称为“新雅尔塔”的美中俄元首深圳三方峰会，另一件是“AI教父”英伟达总裁黄仁勋涉疑似中国间谍门婚外情事件。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261226-%E4%B8%80%E5%9C%BA%E5%BE%92%E5%8A%B3%E7%9A%84%E9%9D%A9%E5%91%BD-%E5%89%8D%E7%BA%A2%E5%8D%AB%E5%85%B5%E4%B8%81%E5%AD%A6%E8%89%AF%E7%9A%84%E8%87%AA%E7%99%BD",
-      "published_at": "2026-12-26T20:12:27+08:00"
-    },
-    {
-      "region": "中国",
       "category": "经济",
       "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
       "summary": "The project intends to improve trade links between China and Europe and reduce freight transit distances to the Caspian Sea ports.",
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
       "published_at": "2026-12-26T19:03:03+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "China hopes boosting childcare will address looming demographic crisis",
-      "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "published_at": "2026-12-26T18:00:18+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Chinese finger-dancer draws national fame as young fans rally behind viral act",
-      "summary": "A man in China who uses his nimble fingers to perform hand-shadow plays based on Chinese mythology and martial arts stories has become a social media sensation, with one of his videos garnering 14 million likes.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379389/chinese-finger-dancer-draws-national-fame-young-fans-rally-behind-viral-act",
-      "published_at": "2026-12-26T18:00:10+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Chinese robot lab raises hope of faster cancer drug tests using patients’ own tumour cells",
-      "summary": "A robot lab in China has kept tiny clusters of a patient’s own tumour alive to test and find the most effective cancer drugs in days.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells",
-      "published_at": "2026-12-26T18:00:08+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
-      "summary": "Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last",
-      "published_at": "2026-12-26T16:00:07+08:00"
     },
     {
       "region": "欧洲",
