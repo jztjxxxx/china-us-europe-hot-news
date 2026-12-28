@@ -1,41 +1,338 @@
 {
-  "updated_at": "2026-12-28T03:56:49+08:00",
+  "updated_at": "2026-12-28T11:08:06+08:00",
   "items": [
     {
       "region": "美国",
       "category": "社会",
-      "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
-      "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, CBS News political correspondents join Margaret Brennan.",
+      "title": "Potential nor'easter could cause another holiday travel headache",
+      "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
       "source": "CBS",
-      "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-27-2026/",
-      "published_at": "2026-12-28T03:46:44+08:00"
+      "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+      "published_at": "2026-12-28T11:01:26+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "How Hong Kong’s watchdog aims to tighten IPO oversight without killing market momentum",
+      "summary": "Hong Kong’s initial public offering (IPO) market roared back to the top tier of global fundraising hubs in 2026, yet a string of alleged share-rigging scandals has left regulators facing a delicate test: how to clean up",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
+      "published_at": "2026-12-28T11:00:09+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
+      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two economies.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "published_at": "2026-12-28T10:59:33+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T10:47:31+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+      "summary": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+      "published_at": "2026-12-28T10:45:57+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
+      "summary": "The gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
+      "published_at": "2026-12-28T10:43:06+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+      "summary": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+      "published_at": "2026-12-28T10:39:01+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "AIFC to host AIFC Connect: Hong Kong 2027 in partnership with HKEX",
+      "summary": "[The content of this article has been produced by our advertising partner.] The Astana International Financial Centre (AIFC), in partnership with Hong Kong Exchanges and Clearing Limited (HKEX), will host AIFC Connect:",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/presented/business/topics/aifc-connect-hong-kong-2027/article/3379425/aifc-host-aifc-connect-hong-kong-2027-partnership-hkex",
+      "published_at": "2026-12-28T10:33:30+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Japan executes killer behind care centre mass murder of 19",
+      "summary": "Japan on Monday executed two death row inmates, including a man convicted of a 2016 mass murder at a care centre near Tokyo, justice officials said.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379483/japan-executes-killer-behind-2016-care-centre-mass-murder-19",
+      "published_at": "2026-12-28T10:31:44+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Megaspeed Granted Until February to Process Criminal Charges",
+      "summary": "Singapore on Monday brought criminal charges against Megaspeed International Pte and granted the company’s request for an eight-week extension before the next court hearing.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+      "published_at": "2026-12-28T10:29:38+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "published_at": "2026-12-28T10:29:02+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+      "summary": "The Bank of Japan’s brief record of its latest policy meeting indicated several board members saw the weak yen as a risk factor for rising prices, signaling it was one reason the central bank raised rates.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting",
+      "published_at": "2026-12-28T10:16:08+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+      "summary": "President says domestically built cruise and ballistic missiles used in electronics factory attack; 11 killed across Ukraine.",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+      "published_at": "2026-12-28T10:12:43+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Maybank Singapore breach drains US$175,000 from 138 accounts",
+      "summary": "Singapore’s central bank is closely following up with the local arm of Malaysia’s largest bank after a cybersecurity breach led to S$227,000 (US$174,600) in unauthorised transfers from 138 customers’ accounts.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379480/maybank-singapore-breach-drains-us175000-138-accounts",
+      "published_at": "2026-12-28T10:04:30+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "After turbulent 2026, the global AI boom’s reality check for 2027: memory, money and megawatts",
+      "summary": "2026 saw Nvidia face its most turbulent test since the artificial intelligence boom began.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379441/after-turbulent-2026-global-ai-booms-reality-check-2027-memory-money-and-megawatts",
+      "published_at": "2026-12-28T10:00:05+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+      "published_at": "2026-12-28T09:54:58+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+      "summary": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+      "published_at": "2026-12-28T09:13:15+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+      "summary": "Speaking on “The Charlie Kirk Show,” the president’s son echoed JD Vance’s criticism of the Iran war while defending much of his father’s broader agenda.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+      "published_at": "2026-12-28T09:08:45+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "NFL week 16 live: Browns v Ravens, Panthers v Steelers, Patriots v Jets and more – live",
-      "summary": "Updates from Sunday’s matches from 6pm GMT Denver Post casts doubt on Bryant fumble v Bills You can send thoughts to Graham on email FUMBLE! Panthers 0-0 Steelers 11:47, 1st quarter Worse to much better for the",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
-      "published_at": "2026-12-28T03:40:16+08:00"
+      "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
+      "summary": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+      "published_at": "2026-12-28T08:48:02+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T08:45:30+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Why 100 teams carry on Catalonia's human tower tradition",
+      "summary": "Building the human towers of Catalonia, Spain, takes strength, courage, engineering, patience, all body types, and a willingness to tolerate bare feet and packed-in bodies.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/news/human-towers-catalonia-spain-60-minutes/",
+      "published_at": "2026-12-28T08:30:20+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "60 Minutes Transcript: Catalonia, Spain's human towers tradition",
+      "summary": "In Spain's Catalonia region, men and women of all ages gather to build \"castells,\" or human towers. The centuries-old tradition sees teams of hundreds join together to climb up toward the sky.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/news/centuries-old-tradition-of-building-human-towers-catalonia-spain-60-minutes-transcript/",
+      "published_at": "2026-12-28T08:30:18+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Hundreds build human towers, with a child at the top, as part of Catalan tradition | 60 Minutes",
+      "summary": "In Spain's Catalonia region, men and women of all ages gather to build \"castells,\" or human towers. The centuries-old tradition sees teams of hundreds join together to climb up toward the sky.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/human-towers-catalonia-tradition-60-minutes-video-2026-12-27/",
+      "published_at": "2026-12-28T08:30:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Donations pour in to help Ukraine's stolen children after 60 Minutes report | 60 Minutes",
+      "summary": "Donations poured in after 60 Minutes reported on Yale University's war crime investigation to find the Ukrainian children carried off to Russia. It's enough to fund the team's work for months more.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/donations-helping-ukraine-children-60-minutes-video-2026-12-27/",
+      "published_at": "2026-12-28T08:30:00+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
-      "summary": "24-year-olds were engaged in New York last week Pitcher is Cy Young winner with Pittsburgh Pirates Gymnast was highest-paid female college athlete in US This will be a holiday season to remember for former ⁠LSU gymnast",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
-      "published_at": "2026-12-28T03:31:43+08:00"
+      "title": "Buried treasure at the Basilica of Saint Mary in Minneapolis",
+      "summary": "Restorations at the Basilica of Saint Mary in Minneapolis, Minnesota, revealed buried treasure. Susan-Elizabeth Littlefield has the discovery details.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/buried-treasure-basilica-of-saint-mary-minneapolis/",
+      "published_at": "2026-12-28T08:26:41+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "A secret look at Italy's iconic Trevi Fountain",
+      "summary": "Rome's Trevi Fountain, one of the Italian capital's most iconic symbols, started charging admission this year to help control crowds. Chris Livesay goes inside a place tourists have never seen before.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/secret-look-italys-iconic-trevi-fountain/",
+      "published_at": "2026-12-28T08:21:47+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
-      "summary": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
-      "published_at": "2026-12-28T03:29:13+08:00"
+      "title": "Spacewalkers free jammed coolant line, proceed with pump swap out",
+      "summary": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
+      "published_at": "2026-12-28T08:17:28+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
+      "summary": "Gold fell at the start of a holiday-shortened week as the US dollar gained and investors tracked renewed clashes in the Middle East.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+      "published_at": "2026-12-28T08:06:55+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Mainland Chinese firms fundraising in US sinks to multi-year low amid bilateral uncertainty",
+      "summary": "The number of mainland Chinese firms seeking initial public offerings (IPOs) in the United States has dropped to a multi-year low, as bilateral uncertainties constrain fundraising activities and Hong Kong provides a",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/markets/article/3379344/mainland-chinese-firms-fundraising-us-sinks-multi-year-low-amid-bilateral-uncertainty",
+      "published_at": "2026-12-28T07:00:11+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "哈利·波特新剧圣诞节在全球100个国家同步推出，中国观众却还要再等一等",
+      "summary": "圣诞节和家人一起看一部电影或电视剧不失为一件温馨的乐事。这个圣诞，有一部剧让全球的观众都翘首以盼。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261227-%E5%93%88%E5%88%A9%C2%B7%E6%B3%A2%E7%89%B9%E6%96%B0%E5%89%A7%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%9C%A8%E5%85%A8%E7%90%83100%E4%B8%AA%E5%9B%BD%E5%AE%B6%E5%90%8C%E6%AD%A5%E6%8E%A8%E5%87%BA%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A7%82%E4%BC%97%E5%8D%B4%E8%BF%98%E8%A6%81%E5%86%8D%E7%AD%89%E4%B8%80%E7%AD%89",
+      "published_at": "2026-12-28T05:36:40+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "中国11月工业企业利润同比增长4.9% 增速大幅放缓",
+      "summary": "中国国家统计局周日（12月27日）公布的数据显示，11月中国规模以上工业企业利润同比增长4.9%，较10月的20.1%大幅放缓。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261227-%E4%B8%AD%E5%9B%BD11%E6%9C%88%E5%B7%A5%E4%B8%9A%E4%BC%81%E4%B8%9A%E5%88%A9%E6%B6%A6%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF4-9-%E5%A2%9E%E9%80%9F%E5%A4%A7%E5%B9%85%E6%94%BE%E7%BC%93",
+      "published_at": "2026-12-28T05:33:25+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "芬兰警方确认日前击落的飞行物为俄罗斯Kh-101巡航导弹",
+      "summary": "芬兰警方周日（12月27日）宣布，技术调查结果证实，芬兰23日在本国领空击落的不明飞行物确为俄罗斯Kh-101型巡航导弹。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261227-%E8%8A%AC%E5%85%B0%E8%AD%A6%E6%96%B9%E7%A1%AE%E8%AE%A4%E6%97%A5%E5%89%8D%E5%87%BB%E8%90%BD%E7%9A%84%E9%A3%9E%E8%A1%8C%E7%89%A9%E4%B8%BA%E4%BF%84%E7%BD%97%E6%96%AFkh-101%E5%B7%A1%E8%88%AA%E5%AF%BC%E5%BC%B9",
+      "published_at": "2026-12-28T05:29:24+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "美国芯片出口限制下 中国AI企业加快采用华为芯片",
+      "summary": "随着美国持续收紧对华先进芯片出口限制，深度求索（DeepSeek）、月之暗面（Moonshot）等中国人工智能企业正加强与国内芯片供应商的合作，加快采用华为芯片开展人工智能技术研发，以减少对美国芯片的依赖。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261227-%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E9%99%90%E5%88%B6%E4%B8%8B-%E4%B8%AD%E5%9B%BDai%E4%BC%81%E4%B8%9A%E5%8A%A0%E5%BF%AB%E9%87%87%E7%94%A8%E5%8D%8E%E4%B8%BA%E8%8A%AF%E7%89%87",
+      "published_at": "2026-12-28T05:26:27+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "法国人工智能企业Mistral证实曾遭网络攻击 已加强平台安全防范",
+      "summary": "法国人工智能企业Mistral周日(12月27日）证实，该公司今年11月曾遭到网络攻击，相关入侵活动在数小时内得到控制。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261227-%E6%B3%95%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BC%81%E4%B8%9Amistral%E8%AF%81%E5%AE%9E%E6%9B%BE%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E5%B7%B2%E5%8A%A0%E5%BC%BA%E5%B9%B3%E5%8F%B0%E5%AE%89%E5%85%A8%E9%98%B2%E8%8C%83",
+      "published_at": "2026-12-28T05:23:47+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "特朗普宣布拟全面禁止从美国向索马里汇款",
+      "summary": "美国总统特朗普周日(12月27日）宣布，他将下令禁止从美国向索马里汇款，特朗普并指责一些“诈骗分子”将部分汇款转入“罪犯、恐怖分子和激进圣战分子”手中。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261227-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E6%8B%9F%E5%85%A8%E9%9D%A2%E7%A6%81%E6%AD%A2%E4%BB%8E%E7%BE%8E%E5%9B%BD%E5%90%91%E7%B4%A2%E9%A9%AC%E9%87%8C%E6%B1%87%E6%AC%BE",
+      "published_at": "2026-12-28T05:20:50+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "published_at": "2026-12-28T05:12:10+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+      "summary": "Mistral AI suffered a “security incident” in November that affected some of the French artificial intelligence startup’s so-called sandboxes, the company said.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+      "published_at": "2026-12-28T03:46:03+08:00"
     },
     {
       "region": "美国",
@@ -65,42 +362,6 @@
       "published_at": "2026-12-28T03:07:38+08:00"
     },
     {
-      "region": "美国",
-      "category": "政治",
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-      "published_at": "2026-12-28T03:07:38+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-      "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-      "published_at": "2026-12-28T02:52:02+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-      "summary": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-      "published_at": "2026-12-28T02:46:12+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
-      "summary": "The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
-      "published_at": "2026-12-28T02:38:12+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "社会",
       "title": "巴黎百货商场BHV永久关闭，结束170年经营历史，建筑未来用途尚不明朗",
@@ -108,33 +369,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261227-%E6%8B%A5%E6%9C%89170%E5%B9%B4%E5%8E%86%E5%8F%B2%E7%9A%84%E5%B7%B4%E9%BB%8Ebhv%E7%99%BE%E8%B4%A7%E5%95%86%E5%9C%BA%E5%91%A8%E6%97%A5%E8%B5%B7%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%AD%EF%BC%8C%E5%B8%82%E6%B0%91%E5%89%8D%E6%9D%A5%E5%91%8A%E5%88%AB",
       "published_at": "2026-12-28T02:38:07+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
-      "summary": "Vasile Batiu, 40, was arrested on 24 December in connection with two incidents at Hasanah Centre, Stratford A man has been charged with two counts of racially aggravated criminal damage in connection with two separate",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
-      "published_at": "2026-12-28T02:34:35+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "CBS News national security experts on the current state of the AI threat",
-      "summary": "CBS News national security contributors Chris Krebs and Samantha Vinograd join our top national security correspondents, Nicole Sganga and Olivia Gazis, to discuss tech and AI as we look ahead to 2027.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/video/cbs-news-national-security-experts-on-the-current-state-of-the-ai-threat/",
-      "published_at": "2026-12-28T02:23:11+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-      "summary": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-      "published_at": "2026-12-28T02:07:13+08:00"
     },
     {
       "region": "欧洲",
@@ -146,121 +380,13 @@
       "published_at": "2026-12-28T02:01:49+08:00"
     },
     {
-      "region": "中国",
-      "category": "政治",
-      "title": "Secret Report Found Air Force Was Unprepared for Iran War",
-      "summary": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
-      "published_at": "2026-12-28T01:48:19+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
-      "summary": "Britain’s biggest mobile phone company, Vodafone, said on Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
-      "published_at": "2026-12-28T01:10:11+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-      "summary": "Russian attacks across Ukraine killed 12 people, officials said on Sunday, as neighbouring countries reported drone incursions and crashes.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-      "published_at": "2026-12-28T00:50:39+08:00"
-    },
-    {
       "region": "美国",
-      "category": "市场",
-      "title": "Christmas Sunday Special",
-      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
-      "published_at": "2026-12-28T00:44:22+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
-      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-      "published_at": "2026-12-28T00:40:22+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "How snacks are attempting a healthy makeover with a protein injection",
-      "summary": "Some experts worry consumers are paying a heavy premium to meet a need many don’t have There are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
-      "published_at": "2026-12-28T00:20:42+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T00:09:39+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
-      "summary": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-      "published_at": "2026-12-28T00:03:10+08:00"
-    },
-    {
-      "region": "中国",
       "category": "政治",
-      "title": "The changing art of social drinking",
-      "summary": "[The content of this article has been produced by our advertising partner.] Hong Kong is in the mood to party again.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/presented/news/hong-kong/topics/changing-art-social-drinking/article/3379094/changing-art-social-drinking",
-      "published_at": "2026-12-28T00:00:11+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
-      "summary": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon’s capital where a French rapper was set to perform, the office of the country’s prime minister said on Sunday.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
-      "published_at": "2026-12-27T23:52:04+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-      "summary": "Strike action and train crew shortages expected to cause significant disruption, particularly on east coast mainline Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-      "published_at": "2026-12-27T23:28:41+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-      "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-      "published_at": "2026-12-27T23:18:24+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Global house prices falling - but Italy bucks EU trend over last 15 years",
-      "summary": "Real global house prices have fallen for 16 consecutive quarters, a record since 2008. From 2010 to 2025, Italian nominal prices fell 2%, versus a 61% rise in the EU.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
-      "published_at": "2026-12-27T22:58:07+08:00"
+      "title": "美国对古巴施压升级 古巴总统誓言绝不投降",
+      "summary": "几个月来，美国与古巴的关系日趋紧张。特朗普政府不断加大对古巴的经济制裁力度，并威胁采取军事行动。",
+      "source": "德国之声",
+      "url": "https://www.dw.com/zh/美国对古巴施压升级-古巴总统誓言绝不投降/a-80301523?maca=chi-rss-chi-all-1127-xml-mrss",
+      "published_at": "2026-12-27T23:35:00+08:00"
     },
     {
       "region": "中国",
@@ -272,24 +398,6 @@
       "published_at": "2026-12-27T22:23:30+08:00"
     },
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-      "published_at": "2026-12-27T22:17:41+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-      "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-      "published_at": "2026-12-27T22:15:01+08:00"
-    },
-    {
       "region": "中国",
       "category": "政治",
       "title": "民调：76%菲律宾人支持与美合作维护海域安全",
@@ -297,114 +405,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E6%B0%91%E8%B0%83-76-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E4%BA%BA%E6%94%AF%E6%8C%81%E4%B8%8E%E7%BE%8E%E5%90%88%E4%BD%9C%E7%BB%B4%E6%8A%A4%E6%B5%B7%E5%9F%9F%E5%AE%89%E5%85%A8",
       "published_at": "2026-12-27T22:14:10+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "中国消费为什么难以提振？",
-      "summary": "法国《世界报》周日刊出驻北京特约记者哈罗德·蒂博的文章，题为《中国未能提振其居民消费》，指尽管北京在每一次重大政治会议上，均反复提及要提高消费在经济增长中的比重，因为这不仅是推动经济增长、消化产能的需要，也是其贸易伙伴长期的要求，但现实却是：中国出口持续增长、工业产能不断增加，但居民消费意愿始终未能同步提升。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261227-%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E4%BB%A5%E6%8F%90%E6%8C%AF",
-      "published_at": "2026-12-27T22:04:11+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-      "summary": "Is a recession on the cards – and where next for house prices?",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-      "published_at": "2026-12-27T22:00:56+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "巴黎标志性百货商店BHV在营业170年后永久关门",
-      "summary": "巴黎标志性百货商店BHV玛黑店（BHV Marais）因未能获得足够有力的收购要约，周日晚将永久关闭，结束其170年的历史，这令最后一批在店内流连的顾客深感惋惜。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261227-%E5%B7%B4%E9%BB%8E%E6%A0%87%E5%BF%97%E6%80%A7%E7%99%BE%E8%B4%A7%E5%95%86%E5%BA%97bhv%E5%9C%A8%E8%90%A5%E4%B8%9A170%E5%B9%B4%E5%90%8E%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%A8",
-      "published_at": "2026-12-27T20:55:18+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "墙外文摘：一场抢夺习近平认证的竞赛",
-      "summary": "1128选举之后，国民党内围绕2028年组队权的冲突已表面化。有评论指出，郑丽文能给北京鲜明的统一叙事，蓝白合则能把反民进党情绪变成选票。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/墙外文摘：一场抢夺习近平认证的竞赛/a-80300819?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-27T20:35:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Nearly 50% jump in mainland Chinese visitors to Hong Kong as Huanggang draws crowds",
-      "summary": "The number of mainland Chinese visitors spending Christmas in Hong Kong jumped nearly 50 per cent over the past three days compared with the same period a year ago, with the redeveloped Huanggang Port among the most",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379457/nearly-50-jump-mainland-chinese-visitors-hong-kong-huanggang-draws-crowds",
-      "published_at": "2026-12-27T19:49:03+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Hydropower crunch opens new faultline in US-Canada relations",
-      "summary": "New England utilities cry foul after prolonged drought and extreme cold hit Canadian supplies of electricity",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1",
-      "published_at": "2026-12-27T19:00:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
-      "summary": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
-      "published_at": "2026-12-27T18:39:55+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
-      "summary": "根据美国人口普查局（U.S. Census Bureau）官方网页公布的贸易数据，今年前十个月，美国从台湾进口的货物商品总额已经超过2480亿美元，同期从中国进口的货物商品总额超过2470亿美元。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-27T18:38:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "中国11月工业利润增速骤降：电子业利润翻倍，汽车业下滑28.5%",
-      "summary": "中国11月工业企业利润增速降至4.9%，远低于10月的20.1%。人工智能热潮推动电子制造业利润翻倍，汽车、家具等行业利润却大幅下滑，凸显中国经济复苏的不平衡。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/中国11月工业利润增速骤降：电子业利润翻倍，汽车业下滑28-5/a-80300566?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-27T18:17:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "科技",
-      "title": "How Ukraine Is Fighting Russia Around the World",
-      "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-      "published_at": "2026-12-27T18:01:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "AI黑客袭击中国逾50家支付机构",
-      "summary": "中国财新网报道称，黑客借助人工智能工具入侵与50多家第三方支付机构相关的结算账户，至少一家企业损失数百万元人民币。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-27T17:36:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-      "summary": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-      "published_at": "2026-12-27T16:19:36+08:00"
     }
   ]
 }
