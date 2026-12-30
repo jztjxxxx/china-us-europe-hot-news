@@ -1,41 +1,302 @@
 {
-  "updated_at": "2026-12-30T23:26:39+08:00",
+  "updated_at": "2026-12-31T05:34:25+08:00",
   "items": [
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "\"You milk them like cows,\" Gucci parent CEO says of big spenders",
-      "summary": "Shares of luxury-brand company Kering fell after a leaked video showed CEO Luca de Meo disparaging Gucci's top customers.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/kering-ceo-gucci-customers-leaked-video-backlash/",
-      "published_at": "2026-12-30T23:21:18+08:00"
+      "region": "中国",
+      "category": "科技",
+      "title": "China and EU can cooperate on clean tech – in Africa on African terms",
+      "summary": "In 2001, in what is now South Sudan, I watched children lay down their weapons. I was the Unicef official leading the demobilisation of 3,551 child soldiers.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3379706/china-and-eu-can-cooperate-clean-tech-africa-african-terms",
+      "published_at": "2026-12-31T05:30:08+08:00"
     },
     {
       "region": "美国",
       "category": "社会",
-      "title": "27 ways to change your life in 2027",
-      "summary": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
-      "published_at": "2026-12-30T23:18:47+08:00"
+      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "published_at": "2026-12-31T05:25:28+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video In London, the stock market is ending the year on the",
+      "region": "美国",
+      "category": "社会",
+      "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+      "summary": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+      "published_at": "2026-12-31T05:21:24+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+      "summary": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+      "published_at": "2026-12-31T05:20:50+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for",
       "source": "卫报",
-      "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "published_at": "2026-12-30T23:18:12+08:00"
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "published_at": "2026-12-31T05:20:02+08:00"
     },
     {
       "region": "美国",
       "category": "市场",
-      "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
-      "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+      "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "summary": "Investors weighed the minutes from the Federal Reserve's December meeting.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-      "published_at": "2026-12-30T23:17:29+08:00"
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "published_at": "2026-12-31T05:17:47+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+      "summary": "Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+      "published_at": "2026-12-31T05:14:43+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "US stocks slip after Fed minutes hint at further rate rises",
+      "summary": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+      "published_at": "2026-12-31T05:14:13+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Kering CEO apologises for saying Gucci’s biggest spenders were milked ‘like cows’",
+      "summary": "Luca de Meo, chief executive of the French fashion conglomerate Kering, apologised on Wednesday after outrage over his comparison of top-spending clients to “cows” sent the Gucci owners’ share price tumbling.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
+      "published_at": "2026-12-31T05:09:19+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "published_at": "2026-12-31T05:07:09+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
+      "summary": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T05:04:48+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate",
+      "summary": "A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html",
+      "published_at": "2026-12-31T05:04:44+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "published_at": "2026-12-31T05:02:40+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "纽时揭北京疑利用中国籍律师美人计接近驻京美国外交官",
+      "summary": "一名曾任职美国知名律师事务所的中国籍女律师，涉嫌利用工作关系接近美国驻北京外交官，并透过发展恋爱关系，替中国情报人员取得接触美国政府官员的机会。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E7%BA%BD%E6%97%B6%E6%8F%AD%E5%8C%97%E4%BA%AC%E7%96%91%E5%88%A9%E7%94%A8%E4%B8%AD%E5%9B%BD%E7%B1%8D%E5%BE%8B%E5%B8%88%E7%BE%8E%E4%BA%BA%E8%AE%A1%E6%8E%A5%E8%BF%91%E9%A9%BB%E4%BA%AC%E7%BE%8E%E5%9B%BD%E5%A4%96%E4%BA%A4%E5%AE%98",
+      "published_at": "2026-12-31T04:17:52+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "法国宪法委员会批准2027年预算，否决医疗“爽约费”并收紧外国人福利领取条件",
+      "summary": "法国宪法委员会周三（12月30日）裁定，2027年国家预算和社会保障预算的绝大部分条款符合宪法，仅否决了少数规定，其中包括针对未按预约时间就诊患者征收的“爽约费”。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261230-%E6%B3%95%E5%9B%BD%E5%AE%AA%E6%B3%95%E5%A7%94%E5%91%98%E4%BC%9A%E6%89%B9%E5%87%862027%E5%B9%B4%E9%A2%84%E7%AE%97%EF%BC%8C%E5%90%A6%E5%86%B3%E5%8C%BB%E7%96%97-%E7%88%BD%E7%BA%A6%E8%B4%B9-%E5%B9%B6%E6%94%B6%E7%B4%A7%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%A6%8F%E5%88%A9%E9%A2%86%E5%8F%96%E6%9D%A1%E4%BB%B6",
+      "published_at": "2026-12-31T04:17:39+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "SpaceX工程师秘密利用Anthropic人工智能模型训练Grok",
+      "summary": "路透社援引《纽约时报》周三的报道，称马斯克旗下太空探索技术公司（SpaceX）的工程师秘密使用人工智能公司Anthropic的模型训练聊天机器人Grok。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261230-spacex%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%A7%98%E5%AF%86%E5%88%A9%E7%94%A8anthropic%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83grok",
+      "published_at": "2026-12-31T04:03:59+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "因将古驰顶级客户比作“可不断挤奶的奶牛”，开云集团CEO公开道歉",
+      "summary": "法国奢侈品集团开云（Kering）首席执行官卢卡·德梅奥（Luca de Meo）周三就此前将古驰（Gucci）最富有的客户称为“疯子”，并称可以像“挤奶牛一样”从他们身上榨取利润的言论公开道歉。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261230-%E5%9B%A0%E5%B0%86%E5%8F%A4%E9%A9%B0%E9%A1%B6%E7%BA%A7%E5%AE%A2%E6%88%B7%E6%AF%94%E4%BD%9C-%E5%8F%AF%E4%B8%8D%E6%96%AD%E6%8C%A4%E5%A5%B6%E7%9A%84%E5%A5%B6%E7%89%9B-%EF%BC%8C%E5%BC%80%E4%BA%91%E9%9B%86%E5%9B%A2ceo%E5%85%AC%E5%BC%80%E9%81%93%E6%AD%89",
+      "published_at": "2026-12-31T04:02:53+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "California will ring in the New Year with heavy rain and snow",
+      "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+      "published_at": "2026-12-31T03:57:31+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "summary": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "published_at": "2026-12-31T03:49:34+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Ex-WilmerHale Lawyer Probed Over Chinese Espionage Allegation",
+      "summary": "Federal prosecutors are investigating a former WilmerHale lawyer for an alleged role in Chinese espionage efforts targeting US officials, according to a person briefed on the case.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
+      "published_at": "2026-12-31T03:29:36+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "published_at": "2026-12-31T03:02:34+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "21岁中国籍男子涉嫌利用AI攻击西班牙交管局，致部分服务中断超一周",
+      "summary": "西班牙内政部和国民警卫队周三（12月30日）表示，警方在巴塞罗那逮捕了一名中国籍男子。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261230-21%E5%B2%81%E4%B8%AD%E5%9B%BD%E7%B1%8D%E7%94%B7%E5%AD%90%E6%B6%89%E5%AB%8C%E5%88%A9%E7%94%A8ai%E6%94%BB%E5%87%BB%E8%A5%BF%E7%8F%AD%E7%89%99%E4%BA%A4%E7%AE%A1%E5%B1%80%EF%BC%8C%E8%87%B4%E9%83%A8%E5%88%86%E6%9C%8D%E5%8A%A1%E4%B8%AD%E6%96%AD%E8%B6%85%E4%B8%80%E5%91%A8",
+      "published_at": "2026-12-31T03:01:05+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
+      "summary": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
+      "published_at": "2026-12-31T02:51:08+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "法国气象局警告冬季风暴来袭，新年期间多地将遭遇强风和降水，铁路交通受阻",
+      "summary": "法国气象局周三（12月30日）警告称，风暴“埃里克”（Eric）将至，预计本周五，法国多地将遭遇强风和降水天气，导致部分列车停运，多地传统的新年冬泳活动也被迫取消。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%94%9F%E6%80%81/20261230-%E6%B3%95%E5%9B%BD%E6%B0%94%E8%B1%A1%E5%B1%80%E8%AD%A6%E5%91%8A%E5%86%AC%E5%AD%A3%E9%A3%8E%E6%9A%B4%E6%9D%A5%E8%A2%AD%EF%BC%8C%E6%96%B0%E5%B9%B4%E6%9C%9F%E9%97%B4%E5%A4%9A%E5%9C%B0%E5%B0%86%E9%81%AD%E9%81%87%E5%BC%BA%E9%A3%8E%E5%92%8C%E9%99%8D%E6%B0%B4%EF%BC%8C%E9%93%81%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%8F%97%E9%98%BB",
+      "published_at": "2026-12-31T02:20:25+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
+      "summary": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances?",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+      "published_at": "2026-12-31T02:08:23+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+      "summary": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+      "published_at": "2026-12-31T02:02:05+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "市场",
+      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "published_at": "2026-12-31T01:57:32+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T00:27:31+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+      "summary": "The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiatives Snap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+      "published_at": "2026-12-31T00:26:17+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "俄乌再交换700名战俘 俄停火前大规模空袭乌克兰",
+      "summary": "俄罗斯与乌克兰周三再度交换战俘，双方各释放350人，是美国斡旋下最新一轮换俘行动。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261230-%E4%BF%84%E4%B9%8C%E5%86%8D%E4%BA%A4%E6%8D%A2700%E5%90%8D%E6%88%98%E4%BF%98-%E4%BF%84%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%E4%B9%8C%E5%85%8B%E5%85%B0",
+      "published_at": "2026-12-31T00:18:59+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "经济",
+      "title": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
+      "summary": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
+      "published_at": "2026-12-31T00:02:53+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+      "summary": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a massive missile and drone attack on Ukraine, on the eve of the",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "published_at": "2026-12-31T00:02:46+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "政治",
+      "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+      "summary": "Russia and Ukraine exchanged 350 prisoners of war from each side on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+      "published_at": "2026-12-30T23:53:31+08:00"
     },
     {
       "region": "中国",
@@ -47,60 +308,6 @@
       "published_at": "2026-12-30T23:16:00+08:00"
     },
     {
-      "region": "美国",
-      "category": "市场",
-      "title": "Where investors see opportunity in commercial real estate in 2027",
-      "summary": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
-      "published_at": "2026-12-30T23:15:09+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
-      "summary": "Some celebrated the Trump administration’s military strike as they looked forward to potential economic openings Why has the US attacked Cuba, and what might happen next?",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy",
-      "published_at": "2026-12-30T23:13:56+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
-      "summary": "Ukraine and Russia swap hundreds more prisoners ahead of a holiday truce after airstrikes knock out power and water supplies in Kyiv.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-      "published_at": "2026-12-30T23:12:46+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-      "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-      "published_at": "2026-12-30T23:10:50+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T23:10:12+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "吉尔吉斯国会通过禁止外国人代孕 调查揭多名婴儿涉中国家庭",
-      "summary": "路透社报道，吉尔吉斯国会周三通过法案，禁止外国人在当地使用代孕服务。事件发生前，当局接连在首都比什凯克查获多名由代理孕母所生的婴儿，并展开刑事调查。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261230-%E5%90%89%E5%B0%94%E5%90%89%E6%96%AF%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E7%A6%81%E6%AD%A2%E5%A4%96%E5%9B%BD%E4%BA%BA%E4%BB%A3%E5%AD%95-%E8%B0%83%E6%9F%A5%E6%8F%AD%E5%A4%9A%E5%90%8D%E5%A9%B4%E5%84%BF%E6%B6%89%E4%B8%AD%E5%9B%BD%E5%AE%B6%E5%BA%AD",
-      "published_at": "2026-12-30T23:04:05+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "科技",
       "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
@@ -108,15 +315,6 @@
       "source": "卫报",
       "url": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
       "published_at": "2026-12-30T23:00:24+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
-      "summary": "Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impact When an Israeli arms manufacturer sold a UK drone engine factory that had repeatedly been targeted by",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
-      "published_at": "2026-12-30T23:00:23+08:00"
     },
     {
       "region": "中国",
@@ -129,93 +327,12 @@
     },
     {
       "region": "美国",
-      "category": "经济",
-      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-      "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
-      "published_at": "2026-12-30T22:56:48+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Exclusive discounts from CBS Mornings Deals",
-      "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/video/cbs-mornings-deals-123026/",
-      "published_at": "2026-12-30T22:53:07+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
-      "summary": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
-      "published_at": "2026-12-30T22:46:48+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Restaurant bankruptcies hit record high in 2026",
-      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-      "published_at": "2026-12-30T22:42:56+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Italian police detonate several tonnes of illegal fireworks – video",
-      "summary": "Italian border police seized several tonnes of illegal fireworks and detonated them on a pier at the southern port of Gioia Tauro in Calabria.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/world/video/2026/dec/30/italian-police-detonate-several-tonnes-of-fireworks-video",
-      "published_at": "2026-12-30T22:40:22+08:00"
-    },
-    {
-      "region": "美国",
       "category": "科技",
       "title": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
       "summary": "The maker of Jeep, Fiat and Peugeot is pulling out of its second North American battery venture this year as it scales back its electric vehicle ambitions amid efforts to return to profitability.",
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
       "published_at": "2026-12-30T22:38:32+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "CSN Unlocks $1.2 Billion Ahead of Cement Sale to China’s Huaxin",
-      "summary": "Brazilian steelmaker Cia. Siderurgica Nacional SA secured 6.7 billion reais ($1.2 billion) through transactions tied to the sale of its cement business, easing financial pressure on the heavily indebted conglomerate.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/csn-unlocks-1-2-billion-ahead-of-cement-sale-to-china-s-huaxin",
-      "published_at": "2026-12-30T22:21:27+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
-      "summary": "Intercontinental Exchange Inc.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
-      "published_at": "2026-12-30T22:16:54+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Cuba looks to Singapore’s chairmanship to deepen Asean ties",
-      "summary": "Cuba is looking to Singapore’s coming chairmanship of Asean to strengthen ties with Southeast Asia, its ambassador to the city state has said, two days after US air strikes on Havana.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/week-asia/politics/article/3379857/cuba-looks-singapores-chairmanship-deepen-asean-ties",
-      "published_at": "2026-12-30T22:07:49+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "中亚骆驼发现MERS病毒：乌鲁木齐三例的感染源头指向哈萨克斯坦？",
-      "summary": "据《解放报》12月29日报道，中东呼吸综合征冠状病毒（MERS-CoV）2025年末首次在中亚地区被发现。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E4%B8%AD%E4%BA%9A%E9%AA%86%E9%A9%BC%E5%8F%91%E7%8E%B0mers%E7%97%85%E6%AF%92-%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E4%B8%89%E4%BE%8B%E7%9A%84%E6%84%9F%E6%9F%93%E6%BA%90%E5%A4%B4%E6%8C%87%E5%90%91%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6",
-      "published_at": "2026-12-30T22:00:49+08:00"
     },
     {
       "region": "欧洲",
@@ -236,15 +353,6 @@
       "published_at": "2026-12-30T22:00:25+08:00"
     },
     {
-      "region": "美国",
-      "category": "经济",
-      "title": "Trump tracker: the latest data on US tariffs, trade and economy",
-      "summary": "Follow the latest impact of tariffs amid the president’s ongoing trade war",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
-      "published_at": "2026-12-30T21:50:52+08:00"
-    },
-    {
       "region": "中国",
       "category": "科技",
       "title": "China Issues New Rules to Curb Food Delivery Subsidy Competition",
@@ -252,60 +360,6 @@
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition",
       "published_at": "2026-12-30T21:23:24+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "Hong Kong student hostel complaints soar tenfold as alert raised over law loophole",
-      "summary": "Complaints about student hostels in Hong Kong have risen more than tenfold in the first 11 months of this year compared with 2023, the South China Morning Post has learned, with a lawmaker warning that a legal grey area",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3379852/hong-kong-student-hostel-complaints-soar-10-fold-alert-raised-over-law-loophole",
-      "published_at": "2026-12-30T21:20:17+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
-      "summary": "Industry lauds boom in revenue but is worried by fall in admissions as habits change and cost of living crisis bites The latest instalments in the Avengers and Dune franchises are poised to round out a barnstorming year",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
-      "published_at": "2026-12-30T21:00:22+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
-      "summary": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge ‘Labour must not abandon its 1.5m homes target.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
-      "published_at": "2026-12-30T21:00:22+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "促成古巴民主转型，但不追求“统领权”？",
-      "summary": "美国国务卿卢比奥强调，古巴人民有权选择自己的领导人和国家走向；美国并不想要统领和支配权。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/促成古巴民主转型，但不追求-统领权-？/a-80320780?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-30T20:56:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-      "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-      "published_at": "2026-12-30T20:31:35+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "法国总理称遭遇前所未有网络攻击浪潮 加速强化政府资安防护",
-      "summary": "法国总理勒科尔努（Sébastien Lecornu）周三表示，法国正面对一波“规模及强度前所未有”的网络攻击浪潮，并承诺加快强化政府资讯系统安全。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261230-%E6%B3%95%E5%9B%BD%E6%80%BB%E7%90%86%E7%A7%B0%E9%81%AD%E9%81%87%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E6%B5%AA%E6%BD%AE-%E5%8A%A0%E9%80%9F%E5%BC%BA%E5%8C%96%E6%94%BF%E5%BA%9C%E8%B5%84%E5%AE%89%E9%98%B2%E6%8A%A4",
-      "published_at": "2026-12-30T20:22:32+08:00"
     },
     {
       "region": "中国",
@@ -324,15 +378,6 @@
       "source": "金融时报",
       "url": "https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1",
       "published_at": "2026-12-30T20:21:46+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "British indie films miss out on £1bn cinema revival",
-      "summary": "Independent British releases, including Rose of Nevada and I Swear, made up just 6.8% of the UK box office",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/e2ae6b2b-227f-4280-964f-a90ed652b7c6",
-      "published_at": "2026-12-30T20:00:03+08:00"
     },
     {
       "region": "中国",
@@ -354,57 +399,12 @@
     },
     {
       "region": "中国",
-      "category": "社会",
-      "title": "《沙丘：第三部》如期登陆中国 首映礼曾因达赖喇嘛争议取消",
-      "summary": "美国科幻大片《沙丘：第三部》将于周四起在中国上映。尽管电影早前因涉及西藏精神领袖达赖喇嘛的争议，取消原定举行的中国首映礼，但官方资料显示，影片仍会按计划登陆中国院线。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E6%B2%99%E4%B8%98-%E7%AC%AC%E4%B8%89%E9%83%A8-%E5%A6%82%E6%9C%9F%E7%99%BB%E9%99%86%E4%B8%AD%E5%9B%BD-%E9%A6%96%E6%98%A0%E7%A4%BC%E5%9B%A0%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B%E4%BA%89%E8%AE%AE%E5%8F%96%E6%B6%88",
-      "published_at": "2026-12-30T19:52:13+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "Germany blames Russia for foiled arson attack on key defence supplier",
-      "summary": "Prosecutors say Moscow instructed two Latvian citizens to place explosives near a drone components manufacturer earlier this month",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
-      "published_at": "2026-12-30T19:51:18+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "台湾MyData平台遭攻击 近46万户户籍资料疑外泄",
-      "summary": "台湾政府的个人资料平台MyData遭黑客攻击，近46万户的户籍资料可能外泄。当局研判，黑客利用AI工具绕过身份验证，从11月初起少量多次读取资料，此前多次检测都没发现漏洞。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/台湾mydata平台遭攻击-近46万户户籍资料疑外泄/a-80320004?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-30T19:42:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "谷歌两款AI模型代码遭黑客窃取 专家忧技术外泄风险",
-      "summary": "美国科技巨头谷歌表示，一名身份不明的黑客近日入侵公司云端测试环境，取得并复制两款人工智能模型Gemini 4 Hydrogen及Carbon的部分程式代码。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261230-%E8%B0%B7%E6%AD%8C%E4%B8%A4%E6%AC%BEai%E6%A8%A1%E5%9E%8B%E4%BB%A3%E7%A0%81%E9%81%AD%E9%BB%91%E5%AE%A2%E7%AA%83%E5%8F%96-%E4%B8%93%E5%AE%B6%E5%BF%A7%E6%8A%80%E6%9C%AF%E5%A4%96%E6%B3%84%E9%A3%8E%E9%99%A9",
-      "published_at": "2026-12-30T19:27:07+08:00"
-    },
-    {
-      "region": "中国",
       "category": "经济",
       "title": "Pakistan central bank says financial firms may suspend online services over cyber risks",
       "summary": "Pakistan’s central bank warned of possible disruptions to digital banking and online payments on Wednesday as financial institutions beefed up cybersecurity following reports of problems accessing some of the country’s",
       "source": "南华早报",
       "url": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
       "published_at": "2026-12-30T19:13:45+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "政治",
-      "title": "就在空袭古巴前几个小时，特朗普“涉台”帖文为习近平送上新年大礼",
-      "summary": "大家好，欢迎收听法国报纸摘要，周三12月30日出刊的法国主流日报头版议题显得分散，但美国空袭古巴的后续则依然是各报国际版的关注焦点，据《费加罗报》报道，北京周二呼吁华盛顿停止对古巴的军事行动，并警告称这可能导致紧张局势升级。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261230-%E5%B0%B1%E5%9C%A8%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%89%8D%E5%87%A0%E4%B8%AA%E5%B0%8F%E6%97%B6%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE-%E6%B6%89%E5%8F%B0-%E5%B8%96%E6%96%87%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E9%80%81%E4%B8%8A%E6%96%B0%E5%B9%B4%E5%A4%A7%E7%A4%BC",
-      "published_at": "2026-12-30T18:56:46+08:00"
     }
   ]
 }
