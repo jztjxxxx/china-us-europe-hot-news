@@ -1,14 +1,293 @@
 {
-  "updated_at": "2026-12-30T05:53:39+08:00",
+  "updated_at": "2026-12-30T11:40:38+08:00",
   "items": [
     {
       "region": "美国",
       "category": "科技",
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "title": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
+      "summary": "Meta’s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other “provocative” language after The New York Times published excerpts from a private meeting he attended last",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+      "published_at": "2026-12-30T11:36:22+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+      "summary": "Fresh off hitting a record 1 trillion yuan (US$150 billion) in revenue this year, Huawei Technologies has vowed to bet big on AI computing infrastructure next year while bracing for intensifying global supply chain",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+      "published_at": "2026-12-30T11:30:22+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "published_at": "2026-12-30T05:51:52+08:00"
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "published_at": "2026-12-30T11:27:58+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "published_at": "2026-12-30T11:26:36+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "AI allegations against award-winning writer prompt literary magazine to remove stories",
+      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:24:48+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:24:29+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+      "summary": "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
+      "published_at": "2026-12-30T11:20:30+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "From Tung Chee-hwa to Zhu Rongji: a year of losses for Hong Kong, mainland China",
+      "summary": "Catch up on SCMP’s stories of the big names that died this year. If you would like to see more of our reporting, please consider subscribing.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china",
+      "published_at": "2026-12-30T11:20:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+      "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "published_at": "2026-12-30T11:15:14+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "published_at": "2026-12-30T11:07:50+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
+      "summary": "China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to 20,000 yuan (US$2,980) per car.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+      "published_at": "2026-12-30T11:00:16+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange",
+      "summary": "South Korean regulators blocked internet conglomerate Naver Corp.’s acquisition of the country’s largest cryptocurrency exchange, threatening to derail a deal that’s been valued at more than $10 billion.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+      "published_at": "2026-12-30T11:00:00+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+      "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+      "published_at": "2026-12-30T10:59:05+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "South Korea’s first home-grown helicopter missile flies closer to deployment",
+      "summary": "Hanwha Aerospace, one of South Korea’s biggest defence manufacturers, has begun shipping its first domestically developed anti-tank missile designed to arm the country’s light attack helicopters, bringing a home-grown",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379749/south-koreas-first-home-grown-helicopter-missile-flies-closer-deployment",
+      "published_at": "2026-12-30T10:52:23+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
+      "summary": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
+      "published_at": "2026-12-30T10:30:58+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T10:28:36+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar",
+      "summary": "Two Chinese chip companies made strong Hong Kong debuts on Wednesday, closing out the city’s initial public offering (IPO) calendar for the year after two other firms postponed their listings at the last minute.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+      "published_at": "2026-12-30T10:27:23+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+      "summary": "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+      "published_at": "2026-12-30T10:25:00+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "Hong Kong youth turn technology into climate solutions for the communities that need them most",
+      "summary": "[The content of this article has been produced by our advertising partner.] The Future Ecopreneur Programme asked non-profits what climate change means for the people they serve, then challenged young teams to build",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/presented/news/hong-kong/topics/future-ecopreneur-programme/article/3379564/hong-kong-youth-turn-technology-climate-solutions-communities-need-them-most",
+      "published_at": "2026-12-30T10:12:07+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T10:07:07+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "published_at": "2026-12-30T09:46:12+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T09:40:10+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Japanese stock market suffers worst year for listings in over a decade",
+      "summary": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+      "published_at": "2026-12-30T09:36:40+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Hong Kong illicit cigarette seizures could jump 20% as haul nears 700 million",
+      "summary": "Hong Kong customs officers have seized nearly 700 million illicit cigarettes between January and November, exceeding last year’s annual total, and expect the haul to grow by up to 20 per cent this year.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379720/hong-kong-illicit-cigarette-seizures-could-jump-20-haul-nears-700-million",
+      "published_at": "2026-12-30T08:30:07+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+      "summary": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+      "published_at": "2026-12-30T08:21:26+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "From local comfort food to global franchise: Chinese ‘malatang’ king’s South Korea test",
+      "summary": "At around 7pm on a recent Monday, more than half of the dozen tables were occupied at a Yangguofu Malatang restaurant in Yeoksam, an office-packed area in Seoul’s upmarket Gangnam district.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/china-business/article/3379534/local-comfort-food-global-franchise-chinese-malatang-kings-south-korea-test",
+      "published_at": "2026-12-30T08:00:14+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+      "summary": "The dollar is wrapping up its best year since 2024 and investors are positioned for more gains ahead on expectations of a hawkish Federal Reserve and strong economic growth.",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+      "published_at": "2026-12-30T07:57:14+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "台湾问题：“特朗普不断向中国让步，习近平取得重要外交胜利”",
+      "summary": "法国世界报网站周二刊出的文章表示，美国总统特朗普在台湾地位问题上不断向中国让步，习近平取得重要外交胜利。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261229-%E5%8F%B0%E6%B9%BE%E9%97%AE%E9%A2%98-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8D%E6%96%AD%E5%90%91%E4%B8%AD%E5%9B%BD%E8%AE%A9%E6%AD%A5%EF%BC%8C%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%96%E5%BE%97%E9%87%8D%E8%A6%81%E5%A4%96%E4%BA%A4%E8%83%9C%E5%88%A9",
+      "published_at": "2026-12-30T07:00:54+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "社会",
+      "title": "俄罗斯与乌克兰计划于12月30日和31日再次交换战俘",
+      "summary": "俄罗斯首席谈判代表弗拉基米尔·梅金斯基周二在通讯平台“电报（Telegram）”上表示，俄罗斯和乌克兰将于12月30日和31日再度交换战俘，人数为1400人。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261229-%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%8E%E4%B9%8C%E5%85%8B%E5%85%B0%E8%AE%A1%E5%88%92%E4%BA%8E12%E6%9C%8830%E6%97%A5%E5%92%8C31%E6%97%A5%E5%86%8D%E6%AC%A1%E4%BA%A4%E6%8D%A2%E6%88%98%E4%BF%98",
+      "published_at": "2026-12-30T06:56:47+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "UN Condemns U.S. Strikes while Miami cheers",
+      "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "published_at": "2026-12-30T06:11:00+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "published_at": "2026-12-30T06:09:49+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+      "published_at": "2026-12-30T05:57:03+08:00"
     },
     {
       "region": "欧洲",
@@ -18,15 +297,6 @@
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261229-%E7%BB%B4%E4%B9%9F%E7%BA%B3%E7%88%B1%E4%B9%90%E4%B9%90%E5%9B%A2%E6%8C%BA%E4%BF%84%E7%BD%97%E6%96%AF%E9%9F%B3%E4%B9%90%E5%AE%B6%E7%B4%A2%E5%B8%8C%E8%80%B6%E5%A4%AB%E6%8C%87%E6%8C%A5%E6%96%B0%E5%B9%B4%E9%9F%B3%E4%B9%90%E4%BC%9A%EF%BC%8C-%E4%B9%8C%E5%85%8B%E5%85%B0%E5%8F%8D%E5%AF%B9",
       "published_at": "2026-12-30T05:43:54+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Life goes on in Havana the day after",
-      "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
-      "source": "NPR",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-      "published_at": "2026-12-30T05:41:24+08:00"
     },
     {
       "region": "欧洲",
@@ -57,66 +327,12 @@
     },
     {
       "region": "中国",
-      "category": "政治",
-      "title": "中国一夜买入逾70万吨美国大豆 距2500万吨采购承诺目标更进一步",
-      "summary": "中国买家一夜之间向美国采购逾70万公吨黄豆，这是美国总统特朗普（Donald Trump）与中国国家主席习近平本月稍早会面后，中国首次大规模采购美国黄豆，也使北京进一步接近履行2500万公吨的年度采购承诺。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261229-%E4%B8%AD%E5%9B%BD%E4%B8%80%E5%A4%9C%E4%B9%B0%E5%85%A5%E9%80%BE70%E4%B8%87%E5%90%A8%E7%BE%8E%E5%9B%BD%E5%A4%A7%E8%B1%86-%E8%B7%9D2500%E4%B8%87%E5%90%A8%E9%87%87%E8%B4%AD%E6%89%BF%E8%AF%BA%E7%9B%AE%E6%A0%87%E6%9B%B4%E8%BF%9B%E4%B8%80%E6%AD%A5",
-      "published_at": "2026-12-30T05:34:32+08:00"
-    },
-    {
-      "region": "中国",
       "category": "社会",
       "title": "中国2026年航天发射99次创纪录 可重复使用火箭技术缩小与美国差距",
       "summary": "中国2026年共实施99次航天发射，创历史新高，其中商业航天发射占三分之二。中国商业航天企业蓝箭航天今年8月成功回收朱雀三号运载火箭第一级，进一步缩小了中美在可重复使用火箭技术领域的差距。",
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261229-%E4%B8%AD%E5%9B%BD2026%E5%B9%B4%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%8499%E6%AC%A1%E5%88%9B%E7%BA%AA%E5%BD%95-%E5%8F%AF%E9%87%8D%E5%A4%8D%E4%BD%BF%E7%94%A8%E7%81%AB%E7%AE%AD%E6%8A%80%E6%9C%AF%E7%BC%A9%E5%B0%8F%E4%B8%8E%E7%BE%8E%E5%9B%BD%E5%B7%AE%E8%B7%9D",
       "published_at": "2026-12-30T05:33:49+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "published_at": "2026-12-30T05:31:47+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-      "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-      "published_at": "2026-12-30T05:31:26+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-      "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-      "published_at": "2026-12-30T05:30:47+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Hacker Steals Google Gemini AI Code",
-      "summary": "Alphabet Inc.'s Google says a hacker breached its cloud-testing environment and stole copies of code for Google's Gemini 4 Hydrogen and Gemini 4 Carbon models. No customer or training data was accessed.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
-      "published_at": "2026-12-30T05:30:17+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Hong Kong’s legal system is the best response to US chip curbs",
-      "summary": "Hong Kong appears in the newest US export control law, and not by implication or through the usual formula of “China, including Hong Kong”.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379561/hong-kongs-legal-system-best-response-us-chip-curbs",
-      "published_at": "2026-12-30T05:30:09+08:00"
     },
     {
       "region": "欧洲",
@@ -128,67 +344,13 @@
       "published_at": "2026-12-30T05:28:10+08:00"
     },
     {
-      "region": "美国",
-      "category": "社会",
-      "title": "1 dead, 5 injured after Sikh temple shooting in Northern California",
-      "summary": "Investigators say there's no indication the Sikh community was intentionally targeted in Sunday's mass shooting at a temple in Northern California.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
-      "published_at": "2026-12-30T05:27:58+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Trump's ex-aide John McEntee raises far-right hopes for 2028 bid",
-      "summary": "John McEntee brushed off questions about hate speech at a raucous New York City rally.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/john-mcentee-trump-aide-far-right-maga-white-house-ambitions/",
-      "published_at": "2026-12-30T05:25:18+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
-      "summary": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-      "published_at": "2026-12-30T05:23:49+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "J&J moves forward with $5.5 billion talc settlement",
-      "summary": "Johnson & Johnson said it will make an initial $3 billion payment early next year under a prior settlement over claims that its talc products can cause cancer.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/",
-      "published_at": "2026-12-30T05:23:01+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-      "summary": "Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-      "published_at": "2026-12-30T05:20:59+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "科技",
       "title": "Tech Life",
       "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T04:30:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "社会",
-      "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-      "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-      "published_at": "2026-12-30T04:07:37+08:00"
     },
     {
       "region": "欧洲",
@@ -200,94 +362,13 @@
       "published_at": "2026-12-30T03:48:10+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-      "summary": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-      "published_at": "2026-12-30T03:39:46+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "Mexican author of vampire novel that allegedly inspired murder denounces arrest",
-      "summary": "A Mexican horror author has said “a lesson has to be learned” after he was detained over allegations that his vampire novel resulted in a real-life murder.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/americas/article/3379729/mexican-author-vampire-novel-allegedly-inspired-murder-denounces-arrest",
-      "published_at": "2026-12-30T03:30:05+08:00"
-    },
-    {
       "region": "美国",
       "category": "经济",
-      "title": "How high could the Federal Reserve push interest rates in 2027?",
-      "summary": "Some economists question whether higher interest rates can actually tame inflation, while others warn of harm to the job market.",
+      "title": "Inside a new defense startup as U.S. engages in its own arms race",
+      "summary": "At Mach Industries, employees are working nights and weekends to develop weapons that could fundamentally change how the U.S. wages war.",
       "source": "CBS",
-      "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
-      "published_at": "2026-12-30T03:29:14+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
-      "summary": "Deal ends Green’s 14-year run with Golden State Wizards also land Porziņģis, Moody and first-round pick Davis traded for third time in less than two years The Golden State Warriors have agreed to acquire 10-time NBA",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
-      "published_at": "2026-12-30T02:40:51+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-      "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
-      "published_at": "2026-12-30T01:50:04+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-      "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-      "published_at": "2026-12-30T01:31:00+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
-      "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027.",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
-      "published_at": "2026-12-30T01:30:03+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "‘Doomspending’ gives the US economy a bittersweet boost",
-      "summary": "Lower-income households now lead total credit and debit card spending growth despite consumer pessimism",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8?syn-25a6b1a6=1",
-      "published_at": "2026-12-30T01:28:31+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "世界上最后几个共产主义国家",
-      "summary": "法新社12月28日巴黎讯：除古巴外（美国周一对该国发动了袭击），全球尚有四个共产主义国家：中国、老挝、越南和朝鲜。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261229-%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%90%8E%E5%87%A0%E4%B8%AA%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%9B%BD%E5%AE%B6",
-      "published_at": "2026-12-30T01:12:41+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Is $20,000 in credit card debt enough to consider bankruptcy?",
-      "summary": "Bankruptcy could offer a way out of $20,000 in credit card debt, but there are trade-offs to weigh before filing.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/is-20000-credit-card-debt-enough-to-consider-bankruptcy/",
-      "published_at": "2026-12-30T01:01:57+08:00"
+      "url": "https://www.cbsnews.com/news/new-defense-startup-us-weapons-stockpile-questions/",
+      "published_at": "2026-12-30T03:41:23+08:00"
     },
     {
       "region": "欧洲",
@@ -318,93 +399,12 @@
     },
     {
       "region": "欧洲",
-      "category": "政治",
-      "title": "普京称俄导弹“误入”芬兰领空且事件系“意外”",
-      "summary": "俄罗斯总统普京承认，上周一枚俄罗斯巡航导弹进入芬兰领空，但强调这是技术故障造成的“意外事件”。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/普京称俄导弹-误入-芬兰领空且事件系-意外/a-80316499?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-30T00:19:00+08:00"
-    },
-    {
-      "region": "欧洲",
       "category": "经济",
       "title": "Discount retailer Poundstretcher on brink of administration",
       "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T00:18:28+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-      "summary": "Three years after council’s claim led to widespread cuts, revelation that financial projections were wrong has left residents horrified Des Conway recalls the moment Nottingham’s Labour-run city council decided to in",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
-      "published_at": "2026-12-30T00:00:02+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "社会",
-      "title": "少一根充电线丢了冠军 赛方事后补改中文清单",
-      "summary": "中国选手陈霖在深圳100跑山赛百公里组第一个冲过女子组终点，却因充电宝没有配充电线被取消成绩。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/少一根充电线丢了冠军-赛方事后补改中文清单/a-80316226?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2026-12-29T23:25:00+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
-      "summary": "Chinese artificial intelligence developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the company said on",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
-      "published_at": "2026-12-29T21:30:10+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-      "summary": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
-      "published_at": "2026-12-29T20:53:48+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "市场",
-      "title": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
-      "summary": "Chinese energy management company Guangzhou Haote Energy Saving Technology will begin taking investor orders on Wednesday ahead of what could be Hong Kong’s first stock debut of 2027, according to people familiar with",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-      "published_at": "2026-12-29T20:25:28+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
-      "summary": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in a move that could",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
-      "published_at": "2026-12-29T19:30:25+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "Hong Kong home prices fall for second straight month in November as rents hit record high",
-      "summary": "Hong Kong home prices fell for a second consecutive month in November, extending the downward momentum in the residential market as higher borrowing costs and abundant new-home supply weigh on buying sentiment going",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
-      "published_at": "2026-12-29T19:00:08+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "经济",
-      "title": "China retreat? Booking.com halts domestic hotel bookings for mainland customers",
-      "summary": "Global online travel platform Booking.com plans to stop accepting reservations for accommodation in mainland China from new mainland customers from January 1, as the firm focuses on cross-border travel amid fierce local",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/business/china-business/article/3379642/china-retreat-bookingcom-halts-domestic-hotel-bookings-mainland-customers",
-      "published_at": "2026-12-29T17:00:09+08:00"
     }
   ]
 }
