@@ -1,6 +1,222 @@
 {
-  "updated_at": "2027-01-02T05:46:50+08:00",
+  "updated_at": "2027-01-02T11:38:08+08:00",
   "items": [
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+      "summary": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/congressional-democrats-vow-to-curb-trumps-use-of-military-force.html",
+      "published_at": "2027-01-02T11:37:19+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+      "summary": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html",
+      "published_at": "2027-01-02T11:34:51+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Hong Kong police flag fake website mimicking force’s anti-deception centre",
+      "summary": "Hong Kong police have warned the public about a fake website impersonating the force’s Anti-Deception Coordination Centre to steal personal information.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380103/hong-kong-police-flag-fake-website-mimicking-forces-anti-deception-centre",
+      "published_at": "2027-01-02T11:28:34+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died",
+      "summary": "A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "published_at": "2027-01-02T11:13:48+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "summary": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "published_at": "2027-01-02T11:13:26+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "Trump says he will hold a news conference Saturday morning.",
+      "summary": "Trump says he will hold a news conference Saturday morning.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+      "published_at": "2027-01-02T11:11:08+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+      "summary": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "published_at": "2027-01-02T11:10:07+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+      "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "published_at": "2027-01-02T11:07:01+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "Cyclist fatally struck by crane truck in Tsing Yi industrial area",
+      "summary": "A cyclist has died after being run over by a heavy crane truck in an industrial area in Hong Kong’s New Territories.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3380102/cyclist-fatally-struck-crane-truck-tsing-yi-industrial-area",
+      "published_at": "2027-01-02T11:06:05+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "政治",
+      "title": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+      "summary": "Democratic lawmakers responded critically after President Trump announced that the U.S. launched a new wave of strikes against Iran with Israel on the first day of the new year.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/lawmakers-react-to-us-and-israels-new-strikes-on-iran/",
+      "published_at": "2027-01-02T10:48:32+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T10:33:52+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "US and Israel Reignite Iran Conflict",
+      "summary": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (Source: Bloomberg)",
+      "source": "彭博",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+      "published_at": "2027-01-02T10:18:57+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "科技",
+      "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+      "summary": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+      "published_at": "2027-01-02T10:00:19+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "市场",
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "published_at": "2027-01-02T09:47:44+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "经济",
+      "title": "Why Britain is in no position to lecture Hong Kong",
+      "summary": "Why does Britain still publish its six-monthly assessments of political developments in Hong Kong, and why do its anti-China politicians and pundits continue to champion disgraced newsman Jimmy Lai Chee-ying?",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3379557/why-britain-no-position-lecture-hong-kong",
+      "published_at": "2027-01-02T09:30:06+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "市场",
+      "title": "Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem",
+      "summary": "When Shanghai outlined its newest five-year plan, commodity pricing power – particularly that of strategically important gold – was placed on the centre stage alongside ambitions to create a global yuan asset hub.",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem",
+      "published_at": "2027-01-02T08:00:15+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "经济",
+      "title": "Explosions rock Tehran and other Iranian cities",
+      "summary": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
+      "source": "金融时报",
+      "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+      "published_at": "2027-01-02T07:02:04+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "中国电动飞机取得的突破，震动了全球航空业",
+      "summary": "法国世界报指出，11月14日，中国商飞（Comac）研发的CE-25A纯电动客机首次完成载人飞行。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20270101-%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E9%A3%9E%E6%9C%BA%E5%8F%96%E5%BE%97%E7%9A%84%E7%AA%81%E7%A0%B4%EF%BC%8C%E9%9C%87%E5%8A%A8%E4%BA%86%E5%85%A8%E7%90%83%E8%88%AA%E7%A9%BA%E4%B8%9A",
+      "published_at": "2027-01-02T07:01:05+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "社会",
+      "title": "印控克什米尔雪崩死亡人数升至72人，救援工作面临重重困难",
+      "summary": "印度军方称，印控克什米尔地区一处遭雪崩袭击的偏远村庄积雪深厚、气温严寒，给救援工作带来困难。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E5%8D%B0%E6%8E%A7%E5%85%8B%E4%BB%80%E7%B1%B3%E5%B0%94%E9%9B%AA%E5%B4%A9%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E5%8D%87%E8%87%B372%E4%BA%BA",
+      "published_at": "2027-01-02T06:49:05+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+      "summary": "The alarming consequences of offloading our cognitive tasks to machines.",
+      "source": "纽约时报",
+      "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "published_at": "2027-01-02T06:47:56+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "社会",
+      "title": "美国情报部门：古巴和尼加拉瓜依赖中国提供无人机技术",
+      "summary": "美国周五公布的一份解密情报报告表示，古巴在发展军用无人机系统方面，主要依赖中国。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20270101-%E7%BE%8E%E5%9B%BD%E6%83%85%E6%8A%A5%E9%83%A8%E9%97%A8-%E5%8F%A4%E5%B7%B4%E5%92%8C%E5%B0%BC%E5%8A%A0%E6%8B%89%E7%93%9C%E4%BE%9D%E8%B5%96%E4%B8%AD%E5%9B%BD%E6%8F%90%E4%BE%9B%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%80%E6%9C%AF",
+      "published_at": "2027-01-02T06:31:50+08:00"
+    },
+    {
+      "region": "美国",
+      "category": "科技",
+      "title": "A look back at how AI shaped 2026",
+      "summary": "Artificial intelligence was everywhere in 2026. CBS News' Mugo Odigwe looks back at some of the biggest AI stories of the past year, from Anthropic's IPO to Jensen Huang's Senate testimony.",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/video/a-look-back-at-how-ai-shaped-2026/",
+      "published_at": "2027-01-02T06:08:13+08:00"
+    },
+    {
+      "region": "欧洲",
+      "category": "科技",
+      "title": "罗马教宗新年元旦弥撒和他对人工智能的立场",
+      "summary": "罗马天主教教宗良十四世（Pope Leo XIV）2027年1月1日主持元旦弥撒时呼吁不要“崇拜权力”，无论是追求支配地位或科技进步，都无法满足人类对于和平与自由的渴望。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20270101-%E7%BD%97%E9%A9%AC%E6%95%99%E5%AE%97%E6%96%B0%E5%B9%B4%E5%85%83%E6%97%A6%E5%BC%A5%E6%92%92%E5%92%8C%E4%BB%96%E5%AF%B9%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%E7%AB%8B%E5%9C%BA",
+      "published_at": "2027-01-02T05:50:01+08:00"
+    },
+    {
+      "region": "中国",
+      "category": "政治",
+      "title": "为防非洲猪瘟传染 今年元旦起台湾禁用厨馀养猪",
+      "summary": "台湾的台中去年爆发首例非洲猪瘟案例后，政府逐步让厨馀养猪退场，并将于2027年年元旦起全面禁止厨馀养猪，如果违规使用厨馀首次最高可裁罚100万元台币。",
+      "source": "法国国际广播电台",
+      "url": "https://www.rfi.fr/cn/%E7%94%9F%E6%80%81/20270101-%E4%B8%BA%E9%98%B2%E9%9D%9E%E6%B4%B2%E7%8C%AA%E7%98%9F%E4%BC%A0%E6%9F%93-%E4%BB%8A%E5%B9%B4%E5%85%83%E6%97%A6%E8%B5%B7%E5%8F%B0%E6%B9%BE%E7%A6%81%E7%94%A8%E5%8E%A8%E9%A6%80%E5%85%BB%E7%8C%AA",
+      "published_at": "2027-01-02T05:46:32+08:00"
+    },
     {
       "region": "美国",
       "category": "经济",
@@ -9,78 +225,6 @@
       "source": "纽约时报",
       "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
       "published_at": "2027-01-02T05:45:26+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T05:44:49+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Brendan Dassey, Who Was Featured in ‘Making a Murderer’, Gets Commutation Nod",
-      "summary": "Brendan Dassey’s conviction as a teenager in 2007 was featured in “Making a Murderer.” He had been serving a life sentence without the possibility of parole until 2048.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html",
-      "published_at": "2027-01-02T05:32:59+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-      "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
-      "published_at": "2027-01-02T05:32:45+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "8 injured in NYC truck explosion; mayor says blast appears accidental",
-      "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
-      "published_at": "2027-01-02T05:29:09+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "At least 8 injured after box truck explodes in New York City, FDNY says",
-      "summary": "At least eight people were injured, including two in serious condition, after a box truck exploded in New York City's East Village on Friday, the New York City Fire Department said.",
-      "source": "CBS",
-      "url": "https://www.cbsnews.com/video/at-least-8-injured-after-box-truck-explodes-in-new-york-city-fdny-says/",
-      "published_at": "2027-01-02T05:28:51+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
-      "summary": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-      "published_at": "2027-01-02T05:20:29+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "市场",
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "published_at": "2027-01-02T05:01:48+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "Truck explosion in New York City injures eight people",
-      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T04:38:39+08:00"
     },
     {
       "region": "欧洲",
@@ -111,48 +255,12 @@
     },
     {
       "region": "欧洲",
-      "category": "政治",
-      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-      "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
-      "source": "纽约时报",
-      "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-      "published_at": "2027-01-02T02:56:39+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "社会",
-      "title": "古巴承认在遭美军轰炸设施内制造“防御性”无人机",
-      "summary": "古巴一名军方官员周五（1月1日）承认，古巴在本周一遭美国轰炸的设施内制造用于“防御”的空中无人机和无人艇。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20270101-%E5%8F%A4%E5%B7%B4%E6%89%BF%E8%AE%A4%E5%9C%A8%E9%81%AD%E7%BE%8E%E5%86%9B%E8%BD%B0%E7%82%B8%E8%AE%BE%E6%96%BD%E5%86%85%E5%88%B6%E9%80%A0-%E9%98%B2%E5%BE%A1%E6%80%A7-%E6%97%A0%E4%BA%BA%E6%9C%BA",
-      "published_at": "2027-01-02T02:40:53+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-      "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-      "published_at": "2027-01-02T02:31:22+08:00"
-    },
-    {
-      "region": "欧洲",
       "category": "社会",
       "title": "风暴“埃里克”来袭：法国两省发布最高级别红色预警，超40万户家庭停电",
       "summary": "2027年刚刚开年，法国便遭遇恶劣天气。风暴“埃里克”周五（1月1日）席卷法国大部分地区，尤其是西部沿海地区，带来狂风、暴雨以及山区降雪。",
       "source": "法国国际广播电台",
       "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E9%A3%8E%E6%9A%B4-%E5%9F%83%E9%87%8C%E5%85%8B-%E6%9D%A5%E8%A2%AD-%E6%B3%95%E5%9B%BD%E4%B8%A4%E7%9C%81%E5%8F%91%E5%B8%83%E6%9C%80%E9%AB%98%E7%BA%A7%E5%88%AB%E7%BA%A2%E8%89%B2%E9%A2%84%E8%AD%A6%EF%BC%8C%E7%BA%A640%E4%B8%87%E6%88%B7%E5%AE%B6%E5%BA%AD%E5%81%9C%E7%94%B5",
       "published_at": "2027-01-02T02:26:51+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "科技",
-      "title": "Virginia governor declares state of emergency to tackle cyber threats",
-      "summary": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-      "published_at": "2027-01-02T01:41:06+08:00"
     },
     {
       "region": "美国",
@@ -182,33 +290,6 @@
       "published_at": "2027-01-02T01:06:05+08:00"
     },
     {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
-      "summary": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spree after £72m donation If 2026 was",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
-      "published_at": "2027-01-02T01:05:16+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "经济",
-      "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
-      "summary": "Canadian Prime Minister Mark Carney faces another decision about whether he should retaliate against US tariffs after the White House opened up a new front in the trade battle between the two countries.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
-      "published_at": "2027-01-02T00:30:07+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "中国发布《人工智能法》草案 域外管辖与AI安全成焦点",
-      "summary": "据美联社报道，中国周五（1月1日）公布《中华人民共和国人工智能法（草案）》全文，并向社会公开征求意见。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20270101-%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%B8%83-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95-%E8%8D%89%E6%A1%88-%E5%9F%9F%E5%A4%96%E7%AE%A1%E8%BE%96%E4%B8%8Eai%E5%AE%89%E5%85%A8%E6%88%90%E7%84%A6%E7%82%B9",
-      "published_at": "2027-01-01T23:17:48+08:00"
-    },
-    {
       "region": "中国",
       "category": "科技",
       "title": "中国芯片产业仍高度依赖国外设备与技术",
@@ -216,33 +297,6 @@
       "source": "德国之声",
       "url": "https://www.dw.com/zh/中国芯片产业仍高度依赖国外设备与技术/a-80331883?maca=chi-rss-chi-all-1127-xml-mrss",
       "published_at": "2027-01-01T23:01:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "辞旧迎新之际，中美台三方互动寻找可能的平衡点",
-      "summary": "世界告别2026年，迈进2027年之际，台海议题在节日庆典中重回中美台三方互动的中心。",
-      "source": "法国国际广播电台",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20270101-%E8%BE%9E%E6%97%A7%E8%BF%8E%E6%96%B0%E4%B9%8B%E9%99%85%EF%BC%8C%E4%B8%AD%E7%BE%8E%E5%8F%B0%E4%B8%89%E6%96%B9%E4%BA%92%E5%8A%A8%E5%AF%BB%E6%89%BE%E5%8F%AF%E8%83%BD%E7%9A%84%E5%B9%B3%E8%A1%A1%E7%82%B9",
-      "published_at": "2027-01-01T22:59:40+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "政治",
-      "title": "中国称将反制美国汽车禁令 措施“适时公布”",
-      "summary": "中国商务部周五说，美国禁止中国汽车的法案“性质极其恶劣”，将“坚决采取反制措施”，但没有透露内容。",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2027-01-01T22:55:00+08:00"
-    },
-    {
-      "region": "美国",
-      "category": "市场",
-      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
-      "summary": "The precious metal could recover in the back half of next year if some of the current pressures abate.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
-      "published_at": "2027-01-01T22:12:09+08:00"
     },
     {
       "region": "中国",
@@ -264,30 +318,12 @@
     },
     {
       "region": "中国",
-      "category": "政治",
-      "title": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
-      "summary": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads",
-      "published_at": "2027-01-01T22:00:17+08:00"
-    },
-    {
-      "region": "中国",
       "category": "经济",
       "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
       "summary": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co.",
       "source": "彭博",
       "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
       "published_at": "2027-01-01T21:44:10+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "政治",
-      "title": "Ukraine to get first Swedish combat jets in February",
-      "summary": "Ukrainian President Volodymyr Zelensky said his country is set to receive its first Gripen fighter jets from Sweden in February, in his New Year’s address.",
-      "source": "南华早报",
-      "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
-      "published_at": "2027-01-01T21:01:00+08:00"
     },
     {
       "region": "欧洲",
@@ -326,13 +362,13 @@
       "published_at": "2027-01-01T20:26:00+08:00"
     },
     {
-      "region": "中国",
-      "category": "政治",
-      "title": "中国拟立法防AI失控 极端情况下可下令销毁",
-      "summary": "中国公布人工智能法草案并公开征求意见。草案要求企业防范AI失控，包括自主逃逸和操纵人类，违者可能被罚款；",
-      "source": "德国之声",
-      "url": "https://www.dw.com/zh/中国拟立法防ai失控-极端情况下可下令销毁/a-80331458?maca=chi-rss-chi-all-1127-xml-mrss",
-      "published_at": "2027-01-01T20:22:00+08:00"
+      "region": "欧洲",
+      "category": "经济",
+      "title": "A role in stone: British teenagers carve out futures in medieval building skills",
+      "summary": "Historic St Mary’s church in Beverley, in need of repairs, has turned to local students to fill a skills shortage The tap and tink of chisel on limestone is a very old sound in the Yorkshire market town of Beverley,",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/society/2027/jan/01/british-teenagers-carve-out-futures-in-medieval-building-skills-beverley",
+      "published_at": "2027-01-01T20:00:19+08:00"
     },
     {
       "region": "中国",
@@ -345,21 +381,12 @@
     },
     {
       "region": "欧洲",
-      "category": "科技",
-      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-      "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones,",
-      "source": "卫报",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
-      "published_at": "2027-01-01T19:00:17+08:00"
-    },
-    {
-      "region": "中国",
       "category": "经济",
-      "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
-      "summary": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
-      "published_at": "2027-01-01T18:53:21+08:00"
+      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, tribunal finds",
+      "summary": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such",
+      "source": "卫报",
+      "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+      "published_at": "2027-01-01T19:00:17+08:00"
     },
     {
       "region": "欧洲",
@@ -371,24 +398,6 @@
       "published_at": "2027-01-01T18:43:50+08:00"
     },
     {
-      "region": "中国",
-      "category": "经济",
-      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
-      "summary": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue.",
-      "source": "彭博",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
-      "published_at": "2027-01-01T18:06:54+08:00"
-    },
-    {
-      "region": "中国",
-      "category": "科技",
-      "title": "China calls on AI developers to ‘control extreme risks’",
-      "summary": "Beijing publishes draft of its first comprehensive law governing the technology",
-      "source": "金融时报",
-      "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-      "published_at": "2027-01-01T17:18:00+08:00"
-    },
-    {
       "region": "欧洲",
       "category": "经济",
       "title": "Energy bills are soaring - here are four things you can do",
@@ -396,15 +405,6 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-01T17:15:44+08:00"
-    },
-    {
-      "region": "欧洲",
-      "category": "经济",
-      "title": "It's now easier to end a subscription - here's how to do it",
-      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T16:59:50+08:00"
     }
   ]
 }
